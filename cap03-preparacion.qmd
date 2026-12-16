@@ -1,0 +1,147 @@
+# Preparación de las leches de quesería {#sec-preparacion}
+
+::: {.callout-note}
+## En este capítulo veremos:
+
+- Por qué es necesario estandarizar la leche antes de la coagulación.
+- Las técnicas de estandarización de las materias nitrogenadas y de la materia grasa, y su efecto sobre la composición.
+- El ajuste de los equilibrios salinos, del pH de cuajado y del contenido de lactosa.
+- Los tratamientos de estandarización biológica y las formas de siembra con fermentos lácticos.
+:::
+
+::: {.callout-tip}
+## En pocas palabras
+La leche cambia con la estación, la raza y la alimentación, pero el queso debe salir siempre igual. Antes de cuajarla, se ajustan la grasa y la proteína, se reducen los microbios con calor si hace falta y se añaden los fermentos que la acidificarán.
+:::
+```{=typst}
+#v(1em)
+```
+La leche recibida en la quesería es variable en composición y en flora microbiana. Para obtener una fabricación regular y reproducible es preciso ajustarla previamente. Esta preparación tiene dos vertientes: la **estandarización fisicoquímica**, que fija la composición y las condiciones de coagulación, y la **estandarización biológica**, que controla la flora e impone la acidificación deseada.
+
+## Estandarización fisicoquímica
+
+### Estandarización en materias nitrogenadas proteicas (MNP)
+
+El contenido en proteína de la leche determina el rendimiento y la firmeza del gel. Estandarizarlo permite compensar la variabilidad estacional y, en la industria, aumentar la concentración proteica de partida. Las técnicas disponibles se resumen en la @tbl-membranas y se distinguen por lo que retienen y lo que dejan pasar.
+
+| Técnica | Retiene | Deja pasar | Efecto sobre la leche |
+|:---|:---|:---|:---|
+| Evaporación / ósmosis inversa | todos los sólidos | agua | concentración global |
+| Nanofiltración | lactosa, proteínas, sales divalentes | agua, parte de sales monovalentes | concentración con desmineralización parcial |
+| Ultrafiltración | proteínas y grasa | agua, lactosa, sales solubles, NPN | enriquecimiento proteico |
+| Microfiltración | caseína micelar, bacterias | proteínas séricas, agua, lactosa, sales | enriquecimiento en caseína nativa |
+
+: Técnicas de concentración y estandarización proteica según su umbral de corte. {#tbl-membranas}
+
+La **eliminación de agua por evaporación o por ósmosis inversa** concentra la leche en su conjunto, sin modificar las proporciones relativas de los solutos. La **nanofiltración** retiene la lactosa y las proteínas pero deja pasar parte de las sales monovalentes, de modo que concentra y desmineraliza parcialmente. La **ultrafiltración** retiene las proteínas (caseínas y séricas) y la grasa, dejando pasar el agua, la lactosa y las sales solubles: eleva la relación proteína/lactosa y es la base de las tecnologías de fabricación a partir de retentados, como el procedimiento MMV, aplicado industrialmente a la elaboración de quesos frescos y de Feta. El enriquecimiento puede lograrse también por adición de retentado de **microfiltración**, obtenido por concentración de la caseína nativa micelar, que la separa de las proteínas séricas.
+
+### Estandarización en materia grasa de las leches
+
+#### Estandarización cuantitativa
+
+Consiste en ajustar el contenido graso de la leche al valor requerido por la fabricación, habitualmente definido por la relación materia grasa/proteína o por la materia grasa sobre extracto seco del queso. Se realiza por desnatado centrífugo parcial (menos frecuente es el desnatado total), seguido de la readición de la nata necesaria, lo que permite fijar con precisión el nivel de grasa. La nata puede proceder de compra externa, o del desnatado de leche de aprovisionamiento o compra, o del suero de fabricación. En centros de producción importantes y bien equipados, existen sistemas de estandarización en línea que realizan todo este proceso automáticamente en función de la consigna que se proporcione al sistema.
+
+#### Estandarización cualitativa
+
+Actúa sobre el estado físico de la materia grasa más que sobre su cantidad. La homogeneización reduce el tamaño de los glóbulos grasos y los recubre de caseína, lo que modifica su integración en el gel, la retención de agua y la sensibilidad a la lipólisis. Se emplea de forma selectiva, ya que puede favorecer defectos de sabor en algunos quesos.
+
+### Equilibrios salinos, ajuste del pH y contenido de lactosa
+
+#### Equilibrios salinos
+
+La aptitud de la leche a la coagulación depende del equilibrio del calcio y del fosfato entre la fase soluble y la fase coloidal, descrito en el capítulo dedicado a la leche (@sec-leche). La refrigeración desplaza este equilibrio hacia la fase soluble y reduce el calcio coloidal; los tratamientos térmicos lo desplazan en sentido contrario e insolubilizan parte del calcio soluble. En ambos casos disminuye la aptitud a la coagulación. Para restaurarla se recurre a la adición de cloruro cálcico en dosis reguladas, que refuerza la firmeza del gel y acorta el tiempo de coagulación.
+
+#### pH de cuajado
+
+El pH de la leche en el momento de añadir el cuajo condiciona la coagulación enzimática. Un pH ligeramente inferior al de la leche fresca acelera la acción del cuajo y refuerza la firmeza del gel. Este ajuste se consigue por preacidificación con fermentos o, en determinadas tecnologías, por acidificación directa, y se desarrolla en el capítulo sobre la coagulación (@sec-coagulacion).
+
+#### Lactosa
+
+El contenido de lactosa determina la capacidad de acidificación de la leche, ya que es el sustrato de las bacterias lácticas. En las tecnologías basadas en retentados de ultrafiltración, la concentración proteica se acompaña de una reducción relativa de la lactosa, lo que modifica la acidificación posterior y debe tenerse en cuenta al conducir la fabricación.
+
+## Estandarización biológica
+
+### Leches refrigeradas
+
+La refrigeración prolonga la conservación de la leche cruda pero favorece el desarrollo de flora psicrótrofa, capaz de producir enzimas termorresistentes. Además, el frío solubiliza parte del calcio y del fosfato coloidales, lo que degrada la aptitud a la coagulación. Un calentamiento moderado previo, o termización, permite recuperar en parte estas propiedades y reducir la carga microbiana.
+
+### Esquemas tecnológicos
+
+Según el tratamiento térmico aplicado, se distinguen fabricaciones con leche cruda, termizada o pasteurizada. La leche cruda conserva su flora nativa y su potencial aromático, pero exige un control sanitario estricto; la pasteurización aporta seguridad a costa de eliminar la flora natural, que debe reponerse mediante la siembra de fermentos. La elección del esquema condiciona el carácter del queso (@sec-leche-cruda).
+
+### Bacterias lácticas
+
+Las bacterias lácticas son el agente central de la fabricación: acidifican el medio, contribuyen al aroma y participan en la textura. Se agrupan según su temperatura óptima de crecimiento (@tbl-bacterias). Según la vía metabólica se distinguen las homofermentativas, que producen casi exclusivamente ácido láctico, y las heterofermentativas, que generan además compuestos aromáticos y gas. La velocidad y la intensidad de la acidificación dependen del tipo de fermento y de la tecnología (@fig-acidificacion).
+
+| Grupo | Especies representativas | Temperatura óptima | Función principal |
+|:---|---|---|---|
+| Mesófilas | *Lactococcus lactis*, *Leuconostoc* | 30–35 °C | acidificación y aroma |
+| Termófilas | *Streptococcus thermophilus*, *Lactobacillus* | 39–50 °C | acidificación rápida en pastas cocidas |
+
+: Grupos de bacterias lácticas empleadas en quesería. Temperaturas óptimas según Hill y Ferrer [@hillferrer2021, cap. 12]. {#tbl-bacterias}
+
+```{r}
+#| label: fig-acidificacion
+#| fig-width: 7
+#| fig-height: 4.6
+#| fig-cap: "Curvas de acidificación orientativas según la tecnología quesera y el tipo de fermento: evolución del pH durante las primeras 36 h (datos ilustrativos)."
+#| echo: false
+#| warning: false
+#| message: false
+
+library(tidyverse)
+
+curvas <- tribble(
+  ~tipo,                   ~fermento,   ~pH_final, ~t50, ~k,
+  "Coagulación láctica",   "Mesófilo",  4.40,      16,   0.30,
+  "Pasta blanda",          "Mesófilo",  4.80,       6,   0.60,
+  "Pasta prensada cocida", "Termófilo", 5.30,       6,   0.70
+)
+
+acidificacion <- curvas |>
+  group_by(tipo, fermento) |>
+  reframe(
+    tiempo_h = seq(0, 36, by = 0.25),
+    pH = 6.6 - (6.6 - pH_final) / (1 + exp(-k * (tiempo_h - t50)))
+  )
+
+ggplot(acidificacion, aes(tiempo_h, pH, colour = tipo, linetype = fermento)) +
+  geom_hline(yintercept = 4.6, linetype = "dotted", colour = "grey50") +
+  annotate("text", x = 0, y = 4.6, label = "pI caseínas ≈ 4,6",
+           hjust = 0, vjust = -0.5, size = 3, colour = "grey40") +
+  geom_line(linewidth = 0.9) +
+  scale_x_continuous(breaks = seq(0, 36, by = 4)) +
+  scale_y_continuous(breaks = seq(4.2, 6.6, by = 0.2),
+                     labels = scales::label_number(accuracy = 0.1, decimal.mark = ",")) +
+  scale_colour_manual(values = c("Coagulación láctica"   = "#0072B2",
+                                 "Pasta blanda"          = "#009E73",
+                                 "Pasta prensada cocida" = "#D55E00")) +
+  scale_linetype_manual(values = c("Mesófilo" = "solid", "Termófilo" = "22")) +
+  labs(x = "Tiempo desde la siembra (h)", y = "pH",
+       colour = "Tecnología", linetype = "Fermento") +
+  theme_bw() +
+  theme(legend.position = "bottom", legend.box = "vertical",
+        legend.key.width = unit(0.9, "cm"))
+```
+### Las diferentes formas de siembra
+
+#### Fermentos tradicionales
+
+Los fermentos tradicionales se mantienen por repicados sucesivos a partir de la propia fabricación o de lactosuero fermentado. Conservan una flora compleja y adaptada, responsable en buena medida del carácter de los quesos artesanos, pero su composición es difícil de controlar y su estabilidad, limitada.
+
+#### Cuba de fermentos
+
+En la fabricación semiindustrial, el fermento madre se propaga en una cuba dedicada a partir de un cultivo seleccionado, garantizando una cantidad y una actividad regulares para sembrar las cubas de fabricación. Exige rigor higiénico para evitar contaminaciones y ataques por bacteriófagos.
+
+#### Siembra directa
+
+La siembra directa emplea fermentos concentrados, liofilizados o congelados, que se añaden directamente a la leche de fabricación sin propagación previa. Aporta una gran regularidad y seguridad microbiológica y simplifica el trabajo, a costa de una menor diversidad de flora que los fermentos tradicionales.
+
+```{=typst}
+#v(3em)
+```
+
+::: {.callout-note}
+## Resumen
+La preparación de la leche condiciona la regularidad de la fabricación. La estandarización fisicoquímica ajusta las materias nitrogenadas (por evaporación, ósmosis inversa, nanofiltración, ultrafiltración o microfiltración) y la materia grasa, tanto en cantidad como en estado físico, además de corregir los equilibrios salinos, el pH de cuajado y el contenido de lactosa. La estandarización biológica controla la flora mediante el tratamiento térmico y la termización de las leches refrigeradas, y repone o impone la flora útil mediante la siembra de bacterias lácticas, en forma de fermentos tradicionales, de cuba o de siembra directa. El dominio de estas operaciones determina la aptitud de la leche a coagular y el carácter final del queso.
+:::

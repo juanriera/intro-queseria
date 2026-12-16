@@ -1,0 +1,14 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+/.quarto/
+/_freeze/
+/_jupyter/
+/_libro/
+/_capitulo_pdf/
+.ipynb_checkpoints/
+
+**/*.quarto_ipynb
+*_files/

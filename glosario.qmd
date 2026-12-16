@@ -1,0 +1,135 @@
+# Glosario {#sec-glosario}
+
+**Acidez titulable.** Cantidad total de ácidos presentes en la leche o en el suero, determinada por valoración con una base. En quesería se expresa habitualmente en grados Dornic (°D); 1 °D equivale a 0,1 g de ácido láctico por litro. No debe confundirse con el pH.
+
+**Actividad de agua (*a*~w~).** Medida del agua disponible para las reacciones químicas y el crecimiento microbiano. Varía entre 0 y 1 y disminuye con el desuerado, el salado y la desecación durante la maduración.
+
+**Afinado.** véase **maduración**.
+
+**Bacterias lácticas.** Bacterias que fermentan la lactosa a ácido láctico. Son responsables de la acidificación de la leche y de la cuajada, y contribuyen al aroma y a la textura del queso. Se dividen en mesófilas y termófilas según su temperatura óptima de crecimiento.
+
+**Bacteriófago.** Virus que infecta a las bacterias. En la quesería puede destruir los fermentos y detener la acidificación. No afecta a las personas.
+
+**Bactofugación.** Centrifugación de la leche a alta velocidad para eliminar bacterias y, sobre todo, esporas de *Clostridium*.
+
+**Caseína.** Principal grupo de proteínas de la leche, que representa alrededor del 80 % de sus proteínas. Se organiza en micelas y es la proteína que forma el queso. Comprende cuatro fracciones: αs1, αs2, β y κ.
+
+**Caseína κ (κ-caseína).** Fracción de la caseína situada en la superficie de la micela, que la estabiliza frente a la agregación. Su hidrólisis por el cuajo desencadena la coagulación enzimática.
+
+**Caseinomacropéptido.** Fragmento de la κ-caseína que libera el cuajo y que pasa al suero.
+
+**Cata.** Análisis técnico y estructurado de un queso mediante los sentidos, con un protocolo y un vocabulario definidos. A diferencia de la degustación, no expresa una preferencia personal.
+
+**Coagulación.** Transformación de la leche líquida en un gel por desestabilización de las micelas de caseína. Puede ser ácida (láctica), enzimática (por cuajo) o mixta.
+
+**Coágulo.** Gel formado en la coagulación, antes de cortarlo y separar el suero.
+
+**Corineformes.** Grupo de bacterias que crecen en la superficie de los quesos de corteza lavada, como las del género *Brevibacterium*. Contribuyen a su color anaranjado y a su aroma intenso.
+
+**Corteza florida.** Corteza cubierta de mohos blancos, como *Penicillium camemberti*, característica de quesos como el Camembert o el Brie.
+
+**Corteza lavada.** Corteza tratada durante la maduración con lavados de salmuera o de *morge*, que favorecen el desarrollo de bacterias de superficie de color anaranjado y aroma intenso.
+
+***Coulant(e)*.** Término francés que designa una pasta que fluye al cortar el queso. En exceso es un defecto de textura, debido a una proteólisis excesiva. Véase la @fig-camembert-corte.
+
+**Cuajada.** Masa de caseína, grasa y agua que resulta del desuerado del coágulo y que, tras el moldeado y el salado, se convierte en queso.
+
+**Cuajo.** Preparado enzimático que coagula la leche. El cuajo animal procede del abomaso de rumiantes lactantes y contiene quimosina y pepsina. Existen también coagulantes microbianos, vegetales y quimosina obtenida por fermentación.
+
+**Desmineralización.** Pérdida de calcio y fosfato de la micela o de la cuajada al descender el pH. Una cuajada muy desmineralizada da pastas frágiles; una poco desmineralizada, pastas firmes y elásticas.
+
+**Desuerado.** Separación del suero del coágulo. Fija la humedad, la mineralización y el pH de la cuajada.
+
+**Emulsión.** Mezcla de dos líquidos que no se disuelven entre sí, uno de ellos repartido en gotas dentro del otro. En la leche, la grasa forma una emulsión en el agua.
+
+**Enzima.** Proteína que acelera una reacción química concreta sin consumirse en ella. Las del cuajo coagulan la leche; las de la leche y las de los microorganismos intervienen en la maduración.
+
+**Estandarización.** Ajuste previo de la leche de quesería. La estandarización fisicoquímica fija su composición, en especial la relación entre grasa y proteína; la biológica controla su flora mediante tratamientos térmicos y la siembra de fermentos.
+
+**Extracto seco (ES).** Lo que queda de la leche o del queso tras eliminar el agua. El extracto seco magro (ESM) es el extracto seco sin la materia grasa.
+
+**Fermentos.** Cultivos de bacterias lácticas y, en su caso, de otros microorganismos, que se añaden a la leche para acidificarla y orientar la maduración. Los fermentos autóctonos se preparan con cepas aisladas de los quesos tradicionales de una zona.
+
+**Finos.** Partículas pequeñas de cuajada que se desprenden durante el corte y la agitación y se pierden con el suero, reduciendo el rendimiento.
+
+**Fosfato cálcico coloidal.** Fosfato cálcico asociado a las micelas de caseína, que actúa como cemento entre las fracciones de caseína. Se solubiliza al acidificarse la leche.
+
+**Grano.** Fragmento de coágulo obtenido por el corte. Su tamaño condiciona la salida del suero: cuanto más pequeño es el grano, más seca resulta la cuajada.
+
+**Grasa sobre extracto seco (GES).** Porcentaje de materia grasa referido al extracto seco del queso. Es el criterio legal para denominar un queso extragraso, graso, semigraso, semidesnatado o desnatado.
+
+**Heterofermentativas.** Bacterias lácticas que, además de ácido láctico, producen otros compuestos, como dióxido de carbono, etanol o ácido acético. Las **homofermentativas** producen casi exclusivamente ácido láctico.
+
+**Hinchazón.** Defecto causado por una producción indeseable de gas en el queso. La hinchazón precoz aparece en los primeros días y se debe a coliformes o levaduras; la tardía o butírica aparece tras varias semanas y la provoca *Clostridium tyrobutyricum*.
+
+**Hongo.** Término amplio que incluye mohos, levaduras y setas. Puede ser unicelular o multicelular.
+
+**HQD.** Véase *humedad del queso desgrasado (HFD)*.
+
+**Humedad del queso desgrasado (HFD).** Porcentaje de agua referido al queso sin su materia grasa. Se usa la sigla francesa HFD (*humidité du fromage dégraissé*), que es la habitual en la bibliografía técnica; en inglés es la MNFS (*moisture in the non-fat substance*). Es el criterio de la norma del Codex para denominar un queso extraduro, duro, firme o blando, en la que se denomina HSMG.
+
+**Lactosuero.** Fase líquida que se separa de la cuajada. Contiene agua, lactosa, sales solubles y proteínas séricas. También se llama suero.
+
+**Lipólisis.** Hidrólisis de la materia grasa que libera ácidos grasos. Moderada, contribuye al aroma; excesiva, provoca sabor a rancio.
+
+**Maduración.** Conjunto de transformaciones bioquímicas y microbianas que convierten la cuajada fresca en un queso con textura, sabor y aroma característicos. También se utiliza el término **afinado**, sobre todo en entornos relacionados con los quesos franceses.
+
+**Metilcetonas.** Compuestos volátiles que se forman a partir de los ácidos grasos. Son responsables en gran parte del aroma característico de los quesos azules.
+
+**Micela de caseína.** Agregado coloidal de las caseínas y fosfato cálcico, en suspensión en la fase acuosa de la leche. Su desestabilización da lugar a la coagulación.
+
+**Moho.** Tipo de hongo multicelular que crece en forma de filamentos llamados hifas. En quesería destacan *Penicillium camemberti* y *Penicillium roqueforti*.
+
+**Moldeado.** Colocación de la cuajada en moldes, donde los granos se sueldan, continúa el desuerado y el queso adquiere su forma.
+
+***Morge.*** Suspensión de flora de superficie en salmuera con la que se lavan los quesos de corteza lavada durante la maduración.
+
+**Ojos.** Aberturas redondeadas en la pasta del queso, producidas por el gas de las fermentaciones, como el dióxido de carbono de la fermentación propiónica en el Emmental.
+
+**Paracaseína.** Caseína que queda después de que el cuajo corte la κ-caseína. Forma la red de la cuajada enzimática.
+
+**Pasta.** Interior del queso. Las familias tecnológicas se designan por el tipo de pasta: blanda (sin prensar), prensada no cocida, prensada cocida (con el grano calentado a 50–56 °C), azul (con mohos internos) o hilada (estirada en agua caliente).
+
+**Pasteurización.** Tratamiento térmico de la leche que destruye los microorganismos patógenos, por ejemplo a 72 °C durante 15 s. Elimina también buena parte de la flora natural.
+
+**Perfil sensorial.** Conjunto de los atributos sensoriales de un queso, con el valor y el intervalo de aceptación de cada uno.
+
+**pH.** Medida de la acidez real (concentración de protones libres). La leche fresca tiene un pH de 6,6–6,7; el pH desciende durante la acidificación y condiciona la coagulación, el desuerado y la textura.
+
+**Plasmina.** Enzima propia de la leche que corta las caseínas. Resiste la pasteurización y actúa durante la maduración.
+
+**Poder tampón.** Capacidad de la leche, de la cuajada o del queso para resistir los cambios de pH. Cuanto mayor es, más ácido hace falta para que el pH baje.
+
+**Postacidificación.** Acidificación que se produce después del salado, cuando queda lactosa residual. Provoca exudación de suero y defectos de sabor y textura.
+
+**Prensado.** Aplicación de presión sobre la cuajada en el molde para expulsar el suero y cerrar la pasta.
+
+**Proteínas séricas.** Proteínas solubles de la leche, como la β-lactoglobulina y la α-lactalbúmina, que no coagulan con el cuajo y pasan al lactosuero. El calor intenso las desnaturaliza.
+
+**Proteólisis.** Degradación de las proteínas, sobre todo de las caseínas, en péptidos y aminoácidos. Es la transformación central de la maduración y determina la textura y buena parte del aroma.
+
+**Psicrótrofos.** Microorganismos capaces de crecer en la leche refrigerada. Algunos producen enzimas que resisten la pasteurización y causan defectos en el queso.
+
+**Punto isoeléctrico.** pH al que las caseínas pierden su carga neta y precipitan (pH ≈ 4,6). Es el fundamento de la coagulación ácida.
+
+**Rendimiento quesero.** Cantidad de queso obtenida a partir de una cantidad de leche. Se expresa en litros de leche por kilogramo de queso o, con más rigor, mediante los coeficientes de recuperación de la grasa y de la proteína.
+
+**Retentado.** Fracción que no atraviesa la membrana en una filtración. En la ultrafiltración de la leche contiene las proteínas y la grasa. La fracción que la atraviesa se llama **permeado**.
+
+**Rueda de aromas.** Representación gráfica que agrupa por familias los aromas que pueden reconocerse en un queso.
+
+**Salado.** Incorporación de sal al queso en seco, en salmuera o en masa. Aporta sabor, reduce la actividad de agua, selecciona la flora y completa el desuerado.
+
+**Siembra.** Adición de fermentos a la leche. Puede hacerse con fermentos tradicionales, mediante una cuba de fermentos o por siembra directa con fermentos concentrados.
+
+**Sinéresis.** Contracción de la red del gel, que expulsa el suero retenido en su interior. Es el mecanismo del desuerado.
+
+**Termización.** Tratamiento térmico moderado, menos intenso que la pasteurización, que reduce la carga microbiana de la leche conservando parte de su flora.
+
+**Termogelificación.** Formación de un gel por acción del calor sobre las proteínas séricas. Es la base de productos como el requesón.
+
+**Tiempo de coagulación (*r*).** Tiempo que transcurre entre la adición del cuajo y el inicio de la formación del gel.
+
+**Triglicéridos.** Moléculas que forman casi toda la grasa de la leche. Constan de glicerol y tres ácidos grasos, que se liberan en la lipólisis.
+
+**Ultrafiltración.** Técnica de filtración por membrana que retiene las proteínas y la grasa de la leche y deja pasar el agua, la lactosa y las sales solubles. Se emplea para concentrar la leche antes de la coagulación.

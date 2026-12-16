@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 30 735 510" font-family="Helvetica, Arial, sans-serif" font-size="16">
+  <defs>
+    <marker id="azul" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="4" refY="8" orient="auto"><path d="M0,0 L18,8 L0,16 Z" fill="#1f5fa8"/></marker>
+    <marker id="naranja" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="4" refY="8" orient="auto"><path d="M0,0 L18,8 L0,16 Z" fill="#c8501e"/></marker>
+  </defs>
+  <!-- cabeza, de perfil hacia la derecha -->
+  <path d="M222,540 C226,480 216,440 190,405 C150,360 128,300 130,230 C133,120 215,48 330,46 C430,45 492,92 500,160 C502,182 497,200 499,216 C508,244 532,272 543,292 C549,305 538,314 522,315 C512,316 506,318 506,324 C508,334 518,338 518,346 C518,351 510,353 504,353 C511,354 516,359 514,366 C512,374 502,377 502,386 C503,396 510,404 506,418 C500,436 476,444 450,446 C420,449 396,456 388,474 C381,492 384,516 386,540 Z" fill="#f6e3d3" stroke="#6b5344" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- encéfalo -->
+  <path d="M455,196 C478,170 472,120 430,95 C380,66 280,64 222,104 C165,145 152,215 178,262 C196,290 236,296 262,282 C276,296 290,300 300,290 C306,262 322,236 352,214 C385,200 420,206 455,196 Z" fill="#e9c9cf" stroke="#a9808a" stroke-width="1.8"/>
+  <g fill="none" stroke="#c9a1aa" stroke-width="1.8" stroke-linecap="round">
+    <path d="M205,160 C235,150 245,120 280,125"/><path d="M190,215 C225,225 240,195 275,205"/><path d="M300,95 C310,120 345,115 350,140"/><path d="M385,100 C385,130 420,130 425,155"/><path d="M290,170 C320,160 340,185 375,170"/><path d="M205,262 C225,250 245,262 262,250"/>
+  </g>
+  <!-- vías aéreas: fosas nasales, faringe, laringe y esófago -->
+  <path d="M526,313 C521,290 506,262 490,240 C480,226 462,221 440,221 L385,223 C352,226 326,244 317,276 C311,300 311,340 312,380 C313,420 316,480 317,540 L333,540 C333,500 333,470 334,446 L344,446 C346,480 347,510 347,540 L371,540 C371,505 370,475 364,446 C360,425 352,408 349,392 C346,376 348,362 351,352 C354,338 360,326 372,318 L500,313 C505,311 508,313 509,317 Z" fill="#dcebf5" stroke="#7d9db5" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M510,317.5 L525,314" stroke="#dcebf5" stroke-width="5"/>
+  <!-- boca (cerrada) -->
+  <path d="M494,352 C494,338 486,328 470,327 L400,327 C378,328 362,340 354,356 L349,392 C352,408 358,420 364,430 L420,410 L490,380 Z" fill="#dcebf5"/>
+  <!-- cornetes -->
+  <g fill="none" stroke="#9db8cb" stroke-width="5" stroke-linecap="round"><path d="M395,262 C425,256 455,258 480,268"/><path d="M390,289 C425,283 465,284 496,292"/></g>
+  <!-- paladar -->
+  <path d="M500,314 L400,316 C372,318 352,334 341,358 C338,366 345,370 350,363 C362,342 378,328 402,327 L478,327 C492,327 498,322 500,314 Z" fill="#e7b9a4" stroke="#a0705c" stroke-width="1.5"/>
+  <!-- dientes -->
+  <path d="M484,327 h9 l-2,16 h-5 Z M483,374 h9 l-2,-17 h-5 Z" fill="#fff" stroke="#9a9a9a"/>
+  <!-- lengua -->
+  <path d="M480,366 C474,352 450,352 425,354 C395,354 370,366 360,388 C356,404 360,420 368,432 C400,436 440,424 470,400 C480,390 484,378 480,366 Z" fill="#d98880" stroke="#a65a54" stroke-width="1.8"/>
+  <!-- epiglotis -->
+  <path d="M364,442 C356,430 348,418 343,408 C350,408 360,418 367,432 Z" fill="#e7b9a4" stroke="#a0705c" stroke-width="1.5"/>
+  <!-- queso -->
+  <path d="M408,353 L448,353 L448,338 L408,348 Z" fill="#f2c14e" stroke="#a87b12" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="438" cy="347" r="2.3" fill="#c99a2a"/><circle cx="426" cy="349" r="1.6" fill="#c99a2a"/>
+  <!-- epitelio y bulbo olfativo -->
+  <ellipse cx="415" cy="208" rx="26" ry="6.5" fill="#f2d16b" stroke="#a87b12" stroke-width="1.5"/>
+  <g stroke="#a87b12" stroke-width="1.5"><path d="M399,212 V224 M410,213 V224 M421,213 V224 M432,212 V224"/></g>
+  <path d="M390,225 H442" stroke="#d9a400" stroke-width="6" stroke-linecap="round"/>
+  <!-- vía ortonasal -->
+  <path d="M578,372 C556,350 528,330 517,304 C505,276 480,250 448,243" fill="none" stroke="#1f5fa8" stroke-width="4.5" marker-end="url(#azul)"/>
+  <!-- vía retronasal -->
+  <path d="M404,344 C380,346 352,372 336,378 C322,376 326,330 328,300 C332,268 350,248 376,243" fill="none" stroke="#c8501e" stroke-width="4.5" stroke-dasharray="11 6" marker-end="url(#naranja)"/>
+  <!-- rótulos -->
+  <g stroke="#555" stroke-width="1.1" fill="none">
+    <path d="M436,205 L566,150"/><path d="M444,226 L566,186"/><path d="M482,240 L566,226"/>
+    <path d="M448,347 L566,436"/><path d="M466,392 L566,470"/>
+    <path d="M112,330 L318,322"/><path d="M112,425 L350,416"/><path d="M112,490 L356,500"/><path d="M112,458 L322,462"/>
+  </g>
+  <g fill="#222">
+    <text x="300" y="150" text-anchor="middle" font-size="17">Encéfalo</text>
+    <text x="572" y="155">Bulbo olfatorio</text><text x="572" y="191">Epitelio olfativo</text><text x="572" y="231">Cavidad nasal</text>
+    <text x="572" y="441">Queso</text><text x="572" y="475">Lengua</text>
+    <g text-anchor="end"><text x="107" y="335">Nasofaringe</text><text x="107" y="430">Epiglotis</text><text x="107" y="463">Esófago</text><text x="107" y="495">Tráquea</text></g>
+  </g>
+  <g font-weight="bold"><text x="586" y="366" fill="#1f5fa8">Vía ortonasal</text><text x="586" y="386" fill="#1f5fa8" font-weight="normal">al inspirar</text>
+  <text x="107" y="255" text-anchor="end" fill="#c8501e">Vía retronasal</text><text x="107" y="275" text-anchor="end" fill="#c8501e" font-weight="normal">al espirar</text></g>
+  <path d="M112,260 L322,296" stroke="#c8501e" stroke-width="1.1"/>
+</svg>

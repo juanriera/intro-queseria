@@ -1,0 +1,21 @@
+# Créditos {.unnumbered}
+
+**Introducción a la tecnología quesera**\
+Juan Riera\
+2026
+
+## Licencia
+
+Esta obra se distribuye bajo licencia Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0), salvo las figuras en cuyo pie se indica otra licencia.
+
+Eres libre de compartir y adaptar el contenido de esta obra siempre que:
+
+- Cites al autor (Juan Riera).
+- No hagas un uso comercial de la obra ni de sus derivadas.
+- Distribuyas las obras derivadas bajo la misma licencia.
+
+Más información: <https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es>
+
+## Contacto
+
+talamera.com

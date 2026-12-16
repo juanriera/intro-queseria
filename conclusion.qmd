@@ -1,0 +1,11 @@
+# Conclusión {.unnumbered}
+
+A lo largo de este manual se ha mostrado que la tecnología quesera consiste en gobernar, sobre una materia prima naturalmente variable, un número reducido de operaciones: la coagulación, que forma el gel a partir de las micelas de caseína; el desuerado, que fija la humedad, la mineralización y el pH de la cuajada; y la maduración, que desarrolla la textura y el sabor. La enorme diversidad de quesos no procede de la multiplicación de las etapas, sino de la manera de combinarlas y encadenarlas.
+
+El hilo conductor de esa diversidad es el desacoplamiento entre las cinéticas de desuerado y de acidificación. Según se adelante la acidez o el desecado del grano, la cuajada retiene más o menos calcio y evoluciona hacia texturas frágiles y desmineralizadas o hacia texturas firmes y elásticas.
+
+Por eso la elaboración de un queso no consiste en aplicar rígidamente una receta, como en la cocina, sino en manejar los parámetros de control propios de cada tecnología (el pH de coagulación, el tratamiento del grano, la temperatura, la conducción de la acidificación) y ajustar sus valores según la situación para alcanzar los objetivos previstos de extracto seco, HFD, pH y mineralización.
+
+Comprender estos fundamentos tiene un doble valor. Por un lado, permite conducir la fabricación con regularidad y prevenir los accidentes y defectos, actuando sobre la calidad de la leche, la higiene y el control del proceso. Por otro, abre la puerta a la innovación: el dominio del desacoplamiento de las cinéticas y de la producción de aroma hace posible diseñar nuevas especialidades a partir de los mismos principios.
+
+Este conocimiento es, en definitiva, la base sobre la que se sostienen tanto la producción industrial regular como la elaboración artesana y la recuperación de variedades tradicionales. Su aprendizaje ordenado es el objetivo que ha guiado estas páginas.

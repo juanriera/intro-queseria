@@ -1,0 +1,215 @@
+# Del pasto al queso {#sec-introduccion}
+
+::: {.callout-note}
+## En este capítulo veremos:
+
+- Los dos métodos de conservación en los que se basa el queso, la desecación y el salado.
+- La influencia de los pastos y de la microbiota en el sabor del queso.
+- Las características de la leche de algunas razas bovinas y su aptitud quesera.
+- Qué aporta la pasteurización de la leche y de qué depende la seguridad de los quesos de leche cruda.
+:::
+
+```{=typst}
+#v(3em)
+```
+
+En este capítulo exploraremos los procesos fundamentales que contribuyen al desarrollo de las características del queso, en particular su textura y sabor. Para comprender mejor la diversidad de productos que se obtienen a partir de una única materia prima, la leche, analizaremos los métodos de elaboración que permiten esta transformación.
+
+Como veremos en el último capítulo (@sec-cata), la cata de un queso implica un análisis sensorial que nos ayuda a emitir un juicio informado. Tener un conocimiento básico sobre la tecnología quesera nos permite interpretar mejor el queso, comprendiendo tanto sus virtudes como sus posibles defectos.
+
+Desde el Neolítico, el queso ha representado una forma eficiente de conservar los nutrientes de la leche, la grasa y la proteína. Para lograr esta conservación, se han empleado dos métodos que son fundamentales en la preservación de alimentos:
+
+- Desecación, mediante la reducción del contenido de agua.
+- Salado, aplicado en distintas intensidades según la tradición y el tipo de queso.
+
+Históricamente, el uso de estos métodos para prolongar la vida útil del queso, con sus variaciones y adaptaciones locales, contribuyó al desarrollo de productos con sabores y aromas únicos y altamente atractivos. Como resultado, el queso dejó de ser simplemente un alimento de supervivencia para convertirse en un elemento central de la gastronomía y la cultura, estimulando el consumo y los intercambios comerciales. En muchas regiones, los quesos llegaron a servir como moneda de pago en intercambios comerciales y formaron parte de impuestos y tributos.
+
+Los principales procesos de fabricación del queso son la acidificación, la coagulación, la eliminación de agua y la maduración. Cada una de estas etapas afecta a las siguientes y funciona como un cruce ferroviario donde cada decisión determina un camino sin retorno. En otras palabras, los errores en las primeras fases de elaboración no pueden corregirse más adelante: si un queso no ha sido elaborado correctamente en sus primeras fases, ningún proceso de maduración podrá otorgarle las características que debió haber desarrollado desde el inicio.
+
+Estudiaremos cada una de estas etapas en los capítulos siguientes, pero antes veremos las etapas previas, que incluyen las características de la leche y los procesos de preparación para la elaboración; y veremos algunas diferencias entre los quesos de leche cruda y de leche pasteurizada.
+
+## La materia prima: la leche, las vacas y los pastos
+
+La leche aporta las materias primas esenciales del queso (proteínas, grasas y lactosa), que serán transformadas a lo largo del proceso de elaboración, junto con compuestos aromáticos precursores, que darán lugar a los perfiles sensoriales específicos del queso.
+
+Para obtener productos de alta calidad, es esencial considerar aspectos que influyen en la aptitud quesera de la leche, como su composición química, la genética del ganado, la alimentación y el manejo de los animales. La genética influye en la cantidad y tipo de proteínas presentes en la leche. Las caseínas, principales proteínas de la leche, son esenciales para la coagulación, pues forman la matriz estructural del queso al interactuar con el cuajo y los fermentos lácticos. La grasa contribuye a la textura y al desarrollo de aromas y sabores característicos, mientras que minerales como el calcio influyen en la firmeza y la estabilidad del gel durante la coagulación.
+
+### Los pastos naturales y su contribución al sabor del queso
+La alimentación del ganado, especialmente el consumo de pasto natural y la diversidad florística del pasto, tiene un impacto directo en la tipicidad y calidad del queso. La variedad de plantas, hierbas y flores que conforman la dieta de los animales aporta compuestos aromáticos únicos a la leche, que luego se reflejan en los perfiles sensoriales del queso. Los terpenos y otros metabolitos secundarios presentes en las plantas pasan a la leche y al queso, y permiten diferenciar los quesos según su origen geográfico y el ecosistema en el que se producen. La alimentación con pastos diversos ayuda a explicar por qué los quesos elaborados en regiones con una rica biodiversidad vegetal tienen características sensoriales únicas y mayor complejidad aromática.
+
+- **Diversidad botánica**: Los pastos con una alta variedad de especies herbáceas y florísticas generan una leche con mayor complejidad de sabores. Esto es evidente en quesos elaborados en zonas montañosas, sobre todo en terrenos de sustratos calizos, donde la flora aporta matices únicos por su mayor diversidad. En el Beaufort, por ejemplo, los quesos de pastos alpinos situados a más de 2.200 m resultaron más salados y ácidos, y de aroma más intenso y especiado, que los de altitudes medias [@coulon2004].
+
+- **Perfil graso**: La alimentación basada en pastos naturales favorece una mayor proporción de ácidos grasos insaturados, lo que mejora la textura y el sabor del queso. Un contenido adecuado en fibra digestible del forraje ingerido aumenta el tenor graso de la leche.
+
+- **Leguminosas**: La presencia de trébol en la ración aumenta la producción de leche, pero no su contenido en proteína: en ensayos con ensilados, el trébol blanco no lo modificó respecto a las gramíneas y el trébol rojo tendió a reducirlo ligeramente [@steinshamn2010].
+
+- **Pigmentación y color**: La presencia de carotenoides en ciertas plantas influye en el color de la leche y, por lo tanto, en el tono del queso, especialmente en variedades artesanales. Los quesos elaborados con leche de pasto de primavera son más amarillos que los de invierno [@coulon2004].
+
+Los aromas característicos de los quesos de montaña están influenciados por la vegetación que consume el ganado. Algunos de los componentes que se relacionan con ellos, de forma directa o indirecta, son:
+
+- **Terpenos**: Presentes en plantas aromáticas como el tomillo (*Thymus* sp.), el orégano (*Origanum vulgare*), la grama de olor (*Anthoxanthum odoratum*), la manzanilla (*Anthemis nobilis*) o la xistra (*Meum athamanticum*), pasan a la leche y al queso, y son más abundantes cuando el pasto es rico en dicotiledóneas. Su efecto sobre el sabor parece ser sobre todo indirecto: en el queso Abondance no contribuyeron directamente al aroma [@bugaud2001], y se plantea que actúen modificando la actividad de los microorganismos durante la maduración [@coulon2004]. Los terpenos son lipofílicos, lo que significa que tienden a disolverse en la fase grasa de la leche. Durante la coagulación, la grasa queda atrapada en la cuajada, reteniendo en ella estos compuestos aromáticos.
+
+- **Fenoles**: Derivados de ciertas hierbas y flores silvestres, contribuyen a matices ahumados y especiados. Algunos fenoles pueden interactuar con las caseínas, formando enlaces débiles que los mantienen en la estructura del queso. La coagulación enzimática favorece la retención de estos compuestos en la matriz proteica.
+
+- **Carotenoides**: Se encuentran en pastos ricos en flores amarillas y afectan el color y el perfil sensorial del queso.
+- **Ácidos grasos volátiles**: Generados a partir de la alimentación con pastos naturales, influyen en la intensidad del aroma y el sabor.
+- **Compuestos azufrados**: Procedentes de plantas como el ajo silvestre, pueden aportar notas picantes y complejas. El efecto se ha comprobado con ajo cultivado: al añadirlo a la ración de las vacas, la leche y el queso adquirieron aroma y sabor a ajo, más atenuados en el queso [@rossi2018].
+
+Durante la maduración del queso, los fenoles pueden liberarse lentamente, contribuyendo al desarrollo del aroma. La actividad microbiana también puede modificar estos compuestos, generando nuevos perfiles sensoriales. No todos los fenoles del queso proceden del pasto: el fenol y el *p*-cresol se forman también durante la maduración, a partir de la tirosina [@mcsweeney2000, p. 317].
+
+Estos componentes, junto con la microbiota específica de cada región, hacen que los quesos de montaña tengan perfiles sensoriales particulares.
+Ejemplos destacados de influencia de la composición vegetal en quesos tradicionales son los quesos Beaufort y Abondance, en los que la diversidad florística de los pastos alpinos contribuye a su sabor afrutado y su textura firme.
+
+Esa riqueza depende también del ganadero, y hay iniciativas que la premian. En Francia, los parques nacionales y los parques naturales regionales crearon en 2010 el concurso de las *prairies fleuries* (prados floridos), integrado después en el Concurso General Agrícola [@ofbconcurso]. Un jurado visita los prados poco antes de la siega y valora el equilibrio entre su producción de forraje y su diversidad de plantas; los ganadores locales pasan a una fase nacional, que se falla en el Salón de la Agricultura de París [@parcforets]. El concurso da valor a un prado como el de la @fig-prado: no es una parcela descuidada, sino un cultivo bien llevado, que alimenta al ganado, sostiene a los polinizadores y aporta carácter a la leche y al queso.
+
+![Prado de siega de manejo extensivo, con dos aprovechamientos al año. Conviven gramíneas, trébol, campanillas, margaritas y ranúnculos. Fotografía: [Dr. Briemle, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Frischwiese_bunt1.jpg), [CC BY-SA 2.0 DE](https://creativecommons.org/licenses/by-sa/2.0/de/deed.es).](imagenes/000/prado_florido.jpg){#fig-prado width=80%}
+
+Lo contrario empobrece el pasto:
+
+- **El monocultivo y la intensificación.** El abonado fuerte y los cortes frecuentes favorecen a unas pocas especies de crecimiento rápido, que desplazan a las demás [@hempel2025]. El efecto puede llegar al queso: en un ensayo, los de vacas alimentadas con heno de una sola gramínea (dactilo) resultaron más amargos y con más aromas a rancio y a moho que los de prados naturales, y los de ensilado de maíz fueron más blancos y, en general, peor valorados que los de hierba [@martin2005].
+- **La siega en verde.** Para ensilar, la hierba se corta antes de que maduren las semillas. Las plantas anuales no completan su ciclo y, año tras año, el prado pierde especies y, con ellas, mariposas y otros insectos [@oliveira2022, p. 17]. El perjuicio para el queso es, por tanto, indirecto y a largo plazo: un prado con menos especies pierde la diversidad botánica que enriquece el sabor. No se debe al ensilado en sí: cuando se comparó la misma hierba, de la misma parcela y segada el mismo día, conservada como heno o como ensilado, los quesos apenas se diferenciaron salvo en el color [@martin2005].
+- **El abandono.** Dejar de segar y de pastar tampoco conserva las flores: la diversidad de plantas disminuye, sobre todo en la montaña y al cabo de diez años [@hempel2025].
+
+El pasto influye también por otra vía: los microorganismos. Los de la leche cruda proceden de la piel y las mucosas de los animales, en contacto con las plantas y los suelos, y también de los utensilios, del ordeño y del ambiente de la quesería [@Mayo2023]. Los veremos en el capítulo siguiente (@sec-microorganismos-leche).
+
+### Influencia de las razas bovinas
+
+La calidad de la leche es un factor esencial en la producción de quesos, ya que influye directamente en el rendimiento, la textura y el sabor del producto final. Diversos aspectos determinan su aptitud quesera, incluyendo la composición química, la genética del ganado, la alimentación y el manejo de los animales.
+
+Las diferentes razas de vacas producen leche con características diferentes, algunas de las cuales son más adaptadas que otras a la fabricación de queso. La @tbl-razas indica las características de algunas razas.
+
+| Raza | Producción (litros/año) | Grasa (%) | Proteína (%) | Relación grasa/proteína |
+|:-----------------|:-------------:|:---------:|:---------:|:---------:|
+| Normanda | 6.000–7.000 | 4,2–4,5 | 3,4–3,6 | 1,24 |
+| Jersey | 4.500–6.000 | 5,0–6,0 | 3,8–4,2 | 1,38 |
+| Parda alpina (Suiza) | 6.000–8.000 | 3,9–4,3 | 3,3–3,6 | 1,19 |
+| Parda alpina (Asturias) | 1.300–2.300\* | 3,7 | 3,5 | 1,06 |
+| Frisona | 8.000–12.000 | 3,6–4,0 | 3,1–3,3 | 1,19 |
+| Abondance | 4.500–6.500 | 3,8–4,2 | 3,3–3,6 | 1,16 |
+| Tarine | 5.000–7.000 | 3,9–4,3 | 3,3–3,6 | 1,19 |
+| Montbéliarde | 7.000–9.000 | 3,8–4,2 | 3,3–3,6 | 1,16 |
+| Asturiana de la montaña | 1.000–1.700\* | 3,8–4,4 | 3,8–4,0 | 1,05 |
+
+: Características orientativas de la leche de algunas razas bovinas. La relación grasa/proteína se calcula con los valores medios de cada intervalo. (\*) Estimación, explicada en las notas. {#tbl-razas}
+
+Algunas notas a esta tabla:
+
+- La raza parda alpina suiza (llamada *ratina* en Asturias) es conocida por tener mayor proporción de la variante B de la caseína kappa (κ-caseína) que otras razas, lo que mejora la coagulación y el rendimiento quesero [@demarchi2008]. Esta variante se asocia a micelas más pequeñas y a un coágulo más firme [@guevara2014, p. 29]. En la parda italiana, la frecuencia de esta variante alcanzó el 59 % en 2005 [@zicarelli2021]. En Suiza se ha mantenido la selección lechera [@strodthoff2025]. En Asturias, donde ya en 1927 se defendía su introducción por la Diputación [@delavega2000], no se ha seguido una mejora comparable y la producción es menor. A falta de datos publicados de Asturias, los de la tabla son los de un rebaño de Aragón de vacas parda de montaña (la población española derivada de la parda alpina) y pirenaica, que producían 7,4 kg de leche por día de lactación [@mapa2019, pp. 55–56].
+- La raza frisona o Holstein, dominante en la producción lechera asturiana, tiene una producción elevada, pero menor contenido graso y proteico en comparación con otras razas.
+- La raza Jersey, que tiene un contenido en materia seca útil muy elevado, tiene una ratio de grasa/proteína excesivamente alta, que no está adaptada a la producción de los quesos más habituales sin un tratamiento previo de desnatado.
+- La vaca asturiana de la montaña o *Casina* tiene unas características muy semejantes a algunas razas de gran calidad utilizadas en Francia para la fabricación de queso, con una proporción de proteína muy alta en relación con la materia grasa [@menendez2003]; sin embargo, su producción lechera es muy baja; no se ha desarrollado su potencial mediante investigación y mejora genética, lo que sí ha sucedido, por ejemplo, en Francia, con las razas especializadas en leche para queso (Tarentaise o Tarine, Montbéliarde, Simmental).
+- Las producciones marcadas con asterisco se han estimado multiplicando la producción diaria media por una lactación de entre 180 días (destete a los seis meses) y 305 días (lactación normalizada). En la casina se ha tomado la media de los cuatro controles de Menéndez et al. [@menendez2003], 5,6 kg, que se interpreta como producción diaria. En ambos casos son vacas que crían a su ternero, por lo que los valores no equivalen a los de un control lechero.
+
+En otras especies de ganado, como cabras y ovejas, existen también diferencias marcadas en sus características; algunas están poco adaptadas para la producción de queso, en particular, las razas de alta producción lechera, como la *Saanen*, o las que producen una ratio de grasa/proteína demasiado alta.
+
+La @fig-razas muestra las diferencias entre la producción anual, la materia seca útil (MSU, suma de grasa y proteína) y la ratio de grasa/proteína de la leche producida por algunas de las razas bovinas más comunes. Veremos más adelante que los procesos de transformación quesera eliminan agua de la leche para formar el queso y retienen la mayor parte de la caseína y la grasa. El queso queda más rico en grasa respecto a la proteína que la leche, porque se pierden las proteínas séricas, pero la proporción de partida sigue condicionando la del producto final. Esto quiere decir que según la proporción deseada de estos dos ingredientes en el producto final, hay razas que pueden resultar más adecuadas al uso quesero; la no adaptación de la ratio MG/MP (cantidad de grasa/cantidad de proteína en la leche) obliga a tratamientos de desnatado o enriquecimiento en grasa y/o proteína, lo que no siempre es deseable, e incluso puede no estar permitido en determinados pliegos de condiciones de quesos tradicionales o con denominación de origen protegida.
+
+Además, para obtener una leche rica en componentes aromáticos es fundamental la alimentación basada en un pasto natural diverso, como hemos visto. Esto exige de las razas ganaderas una mayor rusticidad que la que se necesita para producción lechera intensiva, en la que los animales se mantienen en estabulación la mayor parte del tiempo. Por estas razones, en algunas denominaciones de origen, como **Beaufort** y otras, el pliego de condiciones define la raza del ganado apto para la producción del queso, y el tiempo mínimo de permanencia en pastos naturales.
+
+La **selección genética**, con estudios sobre variantes proteicas que pueden mejorar el rendimiento quesero, es fundamental para la mejora de la producción quesera de calidad, cuyas necesidades difieren de las de la producción lechera. Mientras que la producción lechera se enfoca en maximizar el volumen de leche obtenida por animal, la producción quesera requiere características específicas en la composición de la leche para optimizar el proceso de transformación. Factores como la cantidad y el tipo de caseínas presentes en la leche, la proporción entre grasa y proteína, y la concentración de minerales como el calcio tienen un impacto directo en la coagulación, la textura y el perfil sensorial del queso. Además de la genética, otros aspectos, como el **manejo del ganado**, incluyendo el **bienestar animal** y las condiciones de ordeño, afectan también la composición de la leche y su equilibrio mineral y microbiológico.
+
+```{r}
+#| label: fig-razas
+#| dev: png
+#| fig-cap: "Producción anual y relación grasa/proteína de la leche en diferentes razas de vacas. La superficie de cada imagen es proporcional a la materia seca útil (MSU), cuyo valor se indica junto al nombre; la de la parda alpina (Asturias) se ha desplazado de su posición, marcada con un punto. Elaboración propia con los valores medios de la @tbl-razas. Fotografías de Wikimedia Commons, recortadas: [asturiana de la montaña](https://commons.wikimedia.org/wiki/File:Vaca_casina.jpg), Arduengo, CC BY-SA 4.0; [Abondance](https://commons.wikimedia.org/wiki/File:Vache_d%27Abondance.jpg), ²°¹°°, dominio público; [Tarine](https://commons.wikimedia.org/wiki/File:Vache-tarentaise-et-le-lac-de-roseland-ferme--6614e1T650.jpg), BlackSlash73, CC BY-SA 3.0; [Montbéliarde](https://commons.wikimedia.org/wiki/File:Montbeliarde.jpg), groms78, CC BY-SA 3.0; [Normanda](https://commons.wikimedia.org/wiki/File:Pontivy_concours_bovin_Normande_portrait.jpg), A. Tsaag Valren, CC BY-SA 4.0; [Jersey](https://commons.wikimedia.org/wiki/File:Vache_de_race_Jersiaise_en_Mayenne_05.jpg), A. Tsaag Valren, CC BY-SA 4.0; [parda alpina](https://commons.wikimedia.org/wiki/File:Braunvieh_am_Simplonpass,_Schweiz.jpg), Olga Ernst, CC BY-SA 4.0; [frisona](https://commons.wikimedia.org/wiki/File:Vache_Prim%27Holstein,_Morbihan.jpg), A. Tsaag Valren, CC BY-SA 4.0. Esta figura se distribuye con licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+#| echo: false
+#| warning: false
+#| message: false
+#| fig-width: 7
+#| fig-height: 6.2
+#| fig-dpi: 300
+#| out-width: "84%"
+
+library(tidyverse)
+library(grid)
+library(png)
+
+# lado: posición de la etiqueta respecto a la imagen
+razas <- tribble(
+  ~raza, ~produccion, ~mg, ~mp, ~imagen, ~lado,
+  "Normanda", 6500, 4.35, 3.50, "normanda.png", "derecha",
+  "Jersey", 5250, 5.50, 4.00, "jersey.png", "derecha",
+  "Parda alpina (Suiza)", 7000, 4.10, 3.45, "parda-alpina.png", "derecha",
+  "Parda alpina\n(Asturias)", 1800, 3.70, 3.50, "parda-alpina.png", "derecha",
+  "Frisona", 10000, 3.80, 3.20, "frisona.png", "arriba",
+  "Abondance", 5500, 4.00, 3.45, "abondance.png", "izquierda",
+  "Tarine", 6000, 4.10, 3.45, "tarine.png", "izquierda",
+  "Montbéliarde", 8000, 4.00, 3.45, "montbeliarde.png", "abajo",
+  "Asturiana\nde la montaña", 1350, 4.10, 3.90, "asturiana-montana.png", "abajo"
+) |>
+  mutate(
+    mgmp = mg / mp,
+    msu = mg + mp,
+    diametro = 1.35 * sqrt(msu / max(msu)),   # en cm; superficie proporcional a la MSU
+    # la parda (Asturias) se desplaza para que no tape a la casina; una línea la une a su punto
+    x_img = if_else(str_detect(raza, "Asturias"), produccion + 900, produccion),
+    y_img = if_else(str_detect(raza, "Asturias"), mgmp + 0.045, mgmp),
+    etiqueta = paste0(raza, "\nMSU ", format(msu, nsmall = 2, decimal.mark = ",", trim = TRUE), " %")
+  )
+
+# Imagen circular centrada en las coordenadas de la raza, con su etiqueta
+medallon_raza <- function(x_img, y_img, imagen, diametro, etiqueta, lado, ...) {
+  r <- diametro / 2
+  d <- r + 0.12
+  dx <- switch(lado, derecha = d, izquierda = -d, 0)
+  dy <- switch(lado, arriba = d, abajo = -d, 0)
+  annotation_custom(
+    grobTree(
+      rasterGrob(readPNG(file.path("imagenes/000", imagen)),
+                 width = unit(diametro, "cm"), height = unit(diametro, "cm")),
+      circleGrob(r = unit(r, "cm"), gp = gpar(fill = NA, col = "#5B4636", lwd = 2)),
+      textGrob(etiqueta,
+               x = unit(0.5, "npc") + unit(dx, "cm"), y = unit(0.5, "npc") + unit(dy, "cm"),
+               hjust = switch(lado, derecha = 0, izquierda = 1, 0.5),
+               vjust = switch(lado, arriba = 0, abajo = 1, 0.5),
+               gp = gpar(fontsize = 9, lineheight = 0.95, col = "grey15"))
+    ),
+    xmin = x_img, xmax = x_img, ymin = y_img, ymax = y_img
+  )
+}
+
+ggplot(razas, aes(produccion, mgmp)) +
+  pmap(razas, medallon_raza) +
+  geom_segment(aes(xend = produccion + 0.62 * (x_img - produccion), yend = mgmp + 0.62 * (y_img - mgmp)), data = filter(razas, x_img != produccion),
+               colour = "#5B4636", linewidth = 0.6) +
+  geom_point(data = filter(razas, x_img != produccion), colour = "#5B4636", size = 2.6) +
+  scale_x_continuous(limits = c(700, 10600), breaks = seq(2000, 10000, 2000),
+                     labels = scales::label_number(big.mark = ".", decimal.mark = ",")) +
+  scale_y_continuous(limits = c(1.00, 1.40), breaks = seq(1.00, 1.40, 0.05),
+                     labels = scales::label_number(accuracy = 0.01, decimal.mark = ",")) +
+  labs(x = "Producción anual (litros)", y = "Relación grasa/proteína") +
+  theme_bw()
+```
+
+### Los tratamientos de la leche: ¿leche cruda o leche pasteurizada?
+
+Aunque apenas tiene efectos sobre las propiedades alimentarias y nutricionales, la pasteurización tiene un efecto muy importante en la pérdida de sabor y aroma en el queso, a causa de la reducción de la microbiota nativa y de la inactivación de enzimas proteolíticas y lipolíticas que actúan durante la maduración del queso. De hecho, uno de los valores principales de la gran diversidad en la microbiota láctea salvaje es la complejidad y riqueza de aromas que van a producir en la fase de maduración; a esa microbiota nativa se atribuye principalmente el sabor más intenso de los quesos de leche cruda, que maduran más deprisa y contienen más cantidad de la mayoría de los compuestos aromáticos [@montel2014, p. 142]. A cambio, la pasteurización, cuando está realizada y controlada correctamente, destruye los principales microorganismos patógenos de la leche y ofrece un margen de seguridad que facilita la distribución a gran escala.
+
+Aun así, hay quesos de leche cruda de gran prestigio que se distribuyen a gran escala. Por pliego de condiciones, el Comté y el Parmigiano Reggiano se elaboran con leche cruda [@pliegocomte; @disciplinareparmigiano]: del primero se comercializaron unas 65 000 toneladas en 2024 [@cnaol2025, p. 4] y del segundo se produjeron unos cuatro millones de piezas, con casi la mitad de las ventas fuera de Italia [@beverfood2025]. En Francia, en torno al 15 % de todos los quesos es de leche cruda [@Fox2017, p. 705], pero la proporción sube al 76 % del tonelaje en los que tienen denominación de origen protegida [@cnaol2025, p. 7]. En España también hay denominaciones que la exigen, como Idiazabal [@pliegoidiazabal].
+
+La seguridad de un queso, sea de leche cruda o pasteurizada, depende ante todo de la higiene en toda la cadena: la sanidad del ganado, el ordeño, la conservación de la leche, las instalaciones y el manejo del producto. En la leche cruda, además, la acidificación, el calentamiento de la cuajada y la maduración actúan como barreras sucesivas frente a los patógenos [@eugster2019, p. 49]. La pasteurización no sustituye a la higiene: también se contaminan quesos de leche pasteurizada, por un tratamiento defectuoso o por contaminación posterior [@montel2014, p. 137]. En Estados Unidos, de 90 brotes atribuidos al queso entre 1998 y 2011, 44 se debieron a quesos de leche pasteurizada y 38 a quesos de leche cruda [@gould2014], aunque estos últimos se consumen mucho menos [@jackson2018].
+
+El riesgo tampoco es igual en todos los quesos de leche cruda. Es mayor en las pastas blandas y en las prensadas no cocidas de maduración corta, y menor en las prensadas cocidas. Por eso la agencia francesa de seguridad alimentaria (Anses) recomienda que los niños pequeños, las embarazadas, los mayores de 65 años y las personas inmunodeprimidas eviten los quesos de leche cruda, salvo los de pasta prensada cocida, como el Gruyère o el Comté [@anses2026]. Mantener ese nivel de control exige inversiones que no siempre están al alcance de los pequeños fabricantes.
+
+Las diferencias de sabor entre los quesos de leche cruda y los de leche pasteurizada se forman durante la maduración. Por eso las trataremos en ese capítulo (@sec-leche-cruda), cuando ya conozcamos los microorganismos y las enzimas que intervienen en ella.
+
+## Procesos en la elaboración de un queso
+El objetivo de la fabricación de queso es la eliminación del agua de la leche para quedarse con las materias nobles desde el punto de vista alimenticio. Esto se consigue de dos formas:
+
+- Durante la fabricación, eliminando suero, lo que conlleva la pérdida de proteínas solubles, y algo de grasa y minerales.
+- Durante la maduración, eliminando agua por evaporación.
+
+La @fig-etapas resume las etapas y señala en cuáles se pierde agua.
+
+![Etapas de la elaboración de un queso. En azul, las etapas en las que el queso pierde suero o agua. Es un esquema general: no todos los quesos pasan por todas ellas. Elaboración propia.](imagenes/000/etapas_elaboracion.jpg){#fig-etapas width=88%}
+
+De la primera tratan los capítulos dedicados a la coagulación (@sec-coagulacion) y al desuerado (@sec-desuerado); de la segunda, el de la maduración (@sec-maduración). Antes conviene conocer con más detalle la materia prima, que es el objeto del capítulo siguiente.
+
+```{=typst}
+#v(0.5em)
+```
+
+::: {.callout-note}
+## Resumen
+El queso nació como una forma de conservar los nutrientes de la leche mediante la desecación y el salado. La composición química de la leche, la raza y la alimentación del ganado condicionan su aptitud quesera, y los pastos naturales y la microbiota de cada región aportan matices propios al sabor. La pasteurización aporta seguridad, pero reduce la complejidad aromática; la seguridad de cualquier queso, también la de los de leche cruda, depende de la higiene en toda la cadena. La fabricación del queso consiste en eliminar agua de la leche, primero con el suero y después por evaporación.
+:::

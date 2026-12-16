@@ -1,0 +1,192 @@
+# La cata de quesos {#sec-cata}
+
+::: {.callout-note}
+## En este capítulo veremos:
+
+- La diferencia entre una cata y una degustación.
+- El papel de cada sentido en la percepción del queso y la distinción entre gusto y sabor.
+- La descripción de los aromas mediante las ruedas de aromas.
+- Las condiciones básicas de una cata y las fases en que se desarrolla.
+- La diferencia entre elegir el queso preferido y comprobar si un queso se ajusta a su perfil.
+:::
+
+```{=typst}
+#v(3em)
+```
+
+El término **cata** proviene del verbo **catar**, que significa probar o examinar algo con atención, especialmente en el contexto de alimentos y bebidas. Su origen se encuentra en el latín *captare*, que significa *captar* o *percibir*. Con el tiempo, la palabra evolucionó en español para referirse a la degustación meticulosa de productos como el vino y el queso, donde se analizan sus características sensoriales, como el aroma, el sabor y la textura. Conocer la tecnología de un queso ayuda a interpretarlo: las diferencias en los procesos de obtención están detrás de sus características y, en algunos casos, de sus defectos.
+
+## Cata y degustación
+
+Las diferencias entre una cata y una degustación radican en su enfoque y propósito:
+
+- **Cata**: es un análisis técnico y estructurado de un producto, como el vino o el queso. Se sigue un protocolo específico y se utilizan términos precisos para describir sus características sensoriales. La cata busca evaluar objetivamente aspectos como el aroma, el sabor, la textura y la persistencia; en ningún caso expresaremos una preferencia personal o analizaremos en función de «me gusta» o «no me gusta».
+- **Degustación**: es una experiencia más informal y subjetiva, centrada en el disfrute del producto. No requiere conocimientos técnicos ni un procedimiento riguroso. Se trata de apreciar los sabores y compartir impresiones personales, sin necesidad de emitir un juicio técnico.
+
+En resumen, la cata es más analítica y profesional, mientras que la degustación es más relajada y placentera. Ambas son también una forma de apreciar la complejidad de estos productos y entender sus matices.
+
+## Los sentidos en la cata
+
+**Vista.** Nuestros ojos son los primeros en evaluar la calidad de los alimentos, percibiendo características como el color, el tamaño, la forma, la textura y la opacidad. En muchos casos, la apariencia de un producto nos da una idea previa sobre su sabor y textura, incluso antes de probarlo. Por eso el color puede engañar y alterar la percepción de la calidad (@fig-color).
+
+![Tres cuñas iguales salvo en el color. ¿Cuál parece más curada? ¿Cuál tendrá el sabor más intenso? Con el color solo no se puede saber: depende también de la leche, de la alimentación del ganado o de un colorante añadido. Elaboración propia.](imagenes/009/color_engana.jpg){#fig-color width=72%}
+
+**Olfato.** La intensidad de los olores depende de la volatilidad de las moléculas odoríferas, que aumenta con la temperatura. Las moléculas aromáticas llegan al epitelio olfativo, ubicado en la cavidad nasal, por dos vías: directamente al inhalarlas o de manera **retronasal**, cuando el alimento en la boca libera aromas que ascienden hacia la nariz [@shepherd2012, pp. 25–26] (@fig-vias-olfativas). La adaptación olfativa hace que, con el tiempo, dejemos de percibir ciertos olores con la misma intensidad.
+
+![Las dos vías del olfato. Por la vía ortonasal, las moléculas aromáticas entran por la nariz al inspirar; por la retronasal, las que libera el queso en la boca suben por la nasofaringe al espirar. Esquema simplificado. Elaboración propia.](imagenes/009/vias_olfativas.svg){#fig-vias-olfativas width=80%}
+
+**Gusto.** Se percibe en las papilas gustativas, que están principalmente en la lengua, pero también en el paladar y la garganta. Se basa en cinco sensaciones básicas: dulce, salado, ácido, amargo y **umami**. Esta última la producen sobre todo los compuestos de glutamato, presentes de forma natural en alimentos como el queso añejo.
+
+**Tacto.** Nos ayuda a percibir la textura, tanto en la piel como en la boca, a través de propiedades mecánicas, como la dureza, la adhesividad o la elasticidad, y de otras geométricas (como granulado o cristalino) y de humedad (como jugoso o seco).
+
+**Oído.** Aunque a menudo pasa desapercibido, el sonido complementa la información obtenida a través de otros sentidos.
+
+Los sentidos no actúan por separado: el cerebro integra sus señales, y el aspecto o el olor de un queso influyen en cómo percibimos su gusto y su textura. Por eso no basta con pedir al catador que no tenga en cuenta el color; si un atributo puede condicionar a los demás, hay que preverlo al preparar la cata [@stone2004, pp. 14 y 16–17].
+
+### ¿Gusto o sabor?
+
+En español usamos con frecuencia las dos palabras como equivalentes, pero, desde un punto de vista sensorial, conviene distinguirlas:
+
+- el **gusto** es la capacidad sensorial que nos permite percibir las cinco sensaciones básicas a través de las papilas gustativas;
+- el **sabor**, en cambio, es una experiencia más compleja que combina el gusto con otros factores, como el olfato, la textura y la temperatura de los alimentos.
+
+Un experimento sencillo demuestra la importancia del olfato en el sabor: si nos tapamos la nariz al comer un caramelo, solo percibimos su dulzor; al destaparla, percibimos el sabor completo. Lo mismo ocurre cuando estamos resfriados.
+
+## La descripción de los aromas
+
+Los sabores y aromas del queso se forman sobre todo durante la maduración, por la degradación de las grasas y de las proteínas (@sec-maduración). Las diferentes tecnologías de elaboración, unidas a las condiciones de maduración, van a producir un conjunto de componentes aromáticos que son específicos de cada queso.
+
+Para facilitar la interpretación de los diferentes aromas por los catadores, se recurre a las **ruedas de aromas y sabores**, como la propuesta en 1997 para los quesos de pasta dura y semidura [@berodier1997]. En ellas se agrupan conjuntos de aromas y sabores que pueden resultar fácilmente identificables por una persona entrenada. La rueda original se ha adaptado después [@agroscope2020] y agrupa los descriptores en ocho familias. La @tbl-aromas las resume con algunos ejemplos, y la @fig-rueda-aromas los representa en forma de rueda: el círculo interior contiene las familias y el exterior, los aromas concretos.
+
+| Familia | Ejemplos |
+|:-------------|:---------------------------------------------------|
+| Lácticos | leche fresca, nata, mantequilla, yogur, lactosuero ácido, corteza de queso |
+| Vegetales | hierba, heno, champiñón, sotobosque, patata, coliflor, ajo, cebolla |
+| Florales | miel, rosa, violeta |
+| Frutales | avellana, nuez, castaña, cítricos, piña, plátano, manzana, frutas fermentadas |
+| Tostados | ahumado, caramelo, cacahuete tostado, café, chocolate negro, vainilla, bizcocho |
+| Animales | caldo de carne, cuero, cuajar, establo, estiércol |
+| Especiados | clavo, nuez moscada, menta, pimienta |
+| Otros | amoniacal, butírico, propiónico, rancio, acético, pútrido, jabón, plástico |
+
+: Familias de aromas en el queso y algunos ejemplos. Adaptada de la rueda de Agroscope [@agroscope2020]. {#tbl-aromas}
+
+Es necesario definir una rueda de sabores particular para cada grupo tecnológico, o incluso para cada queso; muchos de ellos pueden coincidir entre familias, y otros serán específicos de un queso concreto. De la misma manera, el hecho de que aparezcan determinados sabores y aromas puede ser una referencia sensorial de un tipo de queso, mientras que otros pueden excluir a un queso de una categoría, como una DOP, y algunos pueden ser rasgos de identidad de un elaborador. El olor a amoniaco, por ejemplo, aparece en el Camembert muy maduro al final de su vida útil, como consecuencia de una fuerte proteólisis.
+
+![Ejemplo de rueda de aromas, con las familias y los ejemplos de la @tbl-aromas. Elaboración propia a partir de la rueda de los quesos de pasta dura y semidura de Agroscope [@agroscope2020].](imagenes/009/rueda_aromas.svg){#fig-rueda-aromas width=80%}
+
+## La realización de la cata
+
+### Condiciones
+
+Para que una cata sea válida, todos los catadores deben probar los quesos en circunstancias equivalentes:
+
+- **El lugar** debe ser tranquilo, bien iluminado y libre de olores extraños.
+- **Los catadores** deben evitar comer y masticar chicle al menos una hora antes. El tabaco y los resfriados alteran el olfato y el gusto.
+- **El grupo** es necesario porque ningún catador, por experto que sea, responde siempre igual, y la sensibilidad varía de una persona a otra. Por eso se trabaja con varios catadores y no con la opinión de uno solo [@stone2004, pp. 5 y 9].
+- **Las muestras** deben ser uniformes en tamaño, representar la misma porción del queso y presentarse a la misma temperatura, en recipientes iguales.
+- **La identificación** se hace con códigos de tres dígitos aleatorios, porque un código como «1» o «A» puede sugerir que una muestra es mejor.
+- **El orden de presentación** debe ser aleatorio y distinto para cada catador, ya que una muestra buena hace que la siguiente parezca peor, y al contrario.
+- **Entre muestras** se limpia el paladar con agua a temperatura ambiente y pan sin sabor.
+- **Durante la cata** no se comentan las impresiones, para no influir en los demás.
+
+### Fases
+
+La cata sigue un orden lógico: vista, olfato y gusto.
+
+1. **Fase visual.** Se observa el aspecto exterior, es decir, la corteza (color, textura, presencia de mohos) y la forma del queso; y el aspecto interior, con el color de la pasta, la presencia de ojos y la textura (homogénea, cremosa, quebradiza).
+2. **Fase olfativa.** Se valora la intensidad de los aromas (suaves, medios o intensos) y se identifica la familia a la que pertenecen.
+3. **Fase gustativa.** Se evalúan la textura en boca (cremosa, fundente, dura, granulosa), el equilibrio entre los gustos dulce, salado, ácido y amargo, y el **retrogusto** y la **persistencia**, es decir, las sensaciones que quedan en la boca después de tragar el queso y el tiempo que perduran.
+
+Cada atributo se evalúa por separado, evitando juicios globales. La cata es en parte subjetiva, y cada persona puede percibir los sabores y aromas de manera diferente; lo importante es aprender a describirlos de forma precisa, y eso se consigue con la práctica. Como orientación, se necesitan unas diez horas para aprender a usar los sentidos y otras tantas para aprender a expresar lo que se percibe [@stone2004, p. 15].
+
+## ¿El mejor queso o el queso correcto?
+
+Imaginemos que participamos en un jurado para elegir el mejor queso en un festival. Aquí podrían darse dos situaciones, según sean los productos presentados.
+
+Si son **quesos de autor**, no sujetos a ningún pliego de condiciones, los productos responden a lo que sus fabricantes han decidido presentar. Por lo tanto, el papel del jurado será decidir si el producto gusta o no gusta, y podrá añadir las razones en forma de comentarios. La forma más sencilla de hacerlo es ordenar los quesos por preferencia, asignando un 1 al preferido, y sumar las puntuaciones de todos los catadores: el valor más bajo corresponde al queso ganador. El método establece una clasificación simple, sin ninguna conclusión respecto a la magnitud de las diferencias. En sentido estricto, esto no es una cata analítica, sino una prueba de preferencia.
+
+Si son **quesos sujetos a un pliego de condiciones**, como los de una DOP, deberían tener un **perfil sensorial** perfectamente definido, con los intervalos de validez que haya decidido el consejo regulador. En este caso, la tarea del jurado tiene dos partes: verificar que el producto está dentro de las especificaciones y, una vez verificado, emitir un juicio sobre su aceptabilidad. No tendría sentido, por ejemplo, puntuar con un 10 un Emmental que no tenga los ojos característicos de la fermentación propiónica, tanto en número como en tamaño y posición. Al contrario, un Gruyère con grandes ojos nunca podrá ser bien puntuado, aunque su sabor y textura sean excelentes.
+
+Los dos casos corresponden a preguntas distintas, y cada pregunta requiere un tipo de prueba:
+
+- **Pruebas discriminativas**: ¿son distintos estos quesos? En la prueba triangular, por ejemplo, se presentan tres muestras, dos de ellas iguales, y hay que señalar la diferente.
+- **Pruebas descriptivas**: ¿cómo es este queso? Un grupo entrenado mide la intensidad de cada atributo. Es la base del perfil sensorial.
+- **Pruebas de aceptación o de preferencia**: ¿gusta este queso?, ¿cuál se prefiere? Es el caso de la ordenación de los quesos de autor.
+
+El perfil sensorial incluye los atributos principales del producto, cada uno con una escala, un valor ideal y un intervalo de aceptación. La @tbl-perfil muestra un ejemplo para un queso de pasta prensada.
+
+| Atributo | Valor 1 | Valor 10 |
+|:-----------------------------|:---------------------|:---------------------|
+| Ojos mecánicos | ausencia | abundancia |
+| Ojos de fermentación | ausencia | abundancia |
+| Color de la pasta | muy blanca | muy amarilla |
+| Intensidad del aroma | muy poco intenso | muy intenso |
+| Dureza de la pasta | muy blanda | muy dura |
+| Acidez | muy poco ácido | muy ácido |
+| Salado | soso | muy salado |
+| Picante | nada picante | muy picante |
+| Persistencia del sabor | nada persistente | muy persistente |
+| Olores o sabores anómalos | ausencia | presencia marcada |
+
+: Ejemplo de atributos para el perfil sensorial de un queso de pasta prensada, en una escala de 1 a 10. {#tbl-perfil}
+
+El resultado de la cata se representa sobre el perfil para ver de un vistazo qué atributos se apartan de él (@fig-perfil). En el ejemplo, el queso resulta demasiado ácido y poco persistente.
+
+```{r}
+#| label: fig-perfil
+#| fig-cap: "Perfil sensorial de un queso y resultado de una cata. La línea azul une los valores ideales; la banda, los intervalos de aceptación; los puntos son la media del grupo de cata, en rojo los que quedan fuera del intervalo. Datos ilustrativos."
+#| echo: false
+#| warning: false
+#| message: false
+#| fig-width: 7
+#| fig-height: 4.3
+
+library(tidyverse)
+
+perfil <- tribble(
+  ~atributo,                    ~ideal, ~min, ~max, ~cata,
+  "Ojos mecánicos",                  4,    3,    5,   4.4,
+  "Ojos de fermentación",            1,    1,    2,   1.3,
+  "Color de la pasta",               5,    4,    6,   5.3,
+  "Intensidad del aroma",            6,    5,    7,   5.4,
+  "Dureza de la pasta",              6,    5,    7,   6.5,
+  "Acidez",                          4,    3,    5,   6.2,
+  "Salado",                          5,    4,    6,   5.2,
+  "Picante",                         3,    2,    4,   2.6,
+  "Persistencia del sabor",          7,    6,    8,   5.1,
+  "Olores o sabores anómalos",       1,    1,    2,   1.2
+) |>
+  mutate(y = rev(row_number()),
+         estado = if_else(cata >= min & cata <= max, "Dentro del intervalo", "Fuera del intervalo"))
+
+ggplot(perfil, aes(y = y)) +
+  geom_ribbon(aes(xmin = min, xmax = max), fill = "#0072B2", alpha = 0.18, orientation = "y") +
+  geom_path(aes(x = ideal), colour = "#0072B2", linewidth = 0.9) +
+  geom_point(aes(x = cata, colour = estado), size = 2.8) +
+  scale_x_continuous(limits = c(1, 10), breaks = 1:10) +
+  scale_y_continuous(breaks = perfil$y, labels = perfil$atributo, minor_breaks = NULL) +
+  scale_colour_manual(values = c("Dentro del intervalo" = "grey25",
+                                 "Fuera del intervalo" = "#D7261E")) +
+  labs(x = "Puntuación", y = NULL, colour = "Media de la cata") +
+  theme_bw() +
+  theme(legend.position = "bottom", panel.grid.minor = element_blank())
+```
+
+Es conveniente acompañar la hoja de cata con una explicación de las características. En el caso de los ojos, por ejemplo, hay que distinguir dos tipos:
+
+- **Ojos mecánicos**: son las aberturas que quedan entre los granos de la cuajada en el moldeo y que permanecen una vez prensado el queso. Tienen forma y tamaño irregulares.
+- **Ojos de fermentación**: son los que produce el gas de las bacterias. Pueden ser deseados, como los de las bacterias propiónicas en el Emmental, o indicar una contaminación, como la hinchazón precoz por coliformes (@sec-defectos).
+
+También ayuda incluir una guía visual de la escala, para que todos los catadores puntúen con el mismo criterio (@fig-escala-ojos).
+
+![Ejemplo de guía visual para puntuar la presencia de ojos de fermentación en una escala de 1 a 10. Elaboración propia.](imagenes/009/escala_ojos.jpg){#fig-escala-ojos width=88%}
+
+```{=typst}
+#v(3em)
+```
+
+::: {.callout-note}
+## Resumen
+La cata es un análisis técnico del queso mediante los sentidos, y se distingue de la degustación en que no expresa preferencias personales. El sabor combina el gusto con el aroma, la textura y la temperatura, y los aromas se describen por familias con ayuda de las ruedas. Una cata exige muestras uniformes, codificadas y presentadas en orden aleatorio, y sigue siempre las mismas fases: visual, olfativa y gustativa. Los quesos de autor se ordenan por preferencia, mientras que los sujetos a un pliego de condiciones se comparan con un perfil sensorial definido. Cada pregunta requiere su prueba: discriminativa, descriptiva o de aceptación.
+:::

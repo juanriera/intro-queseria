@@ -1,0 +1,38 @@
+# Antes de empezar {.unnumbered}
+
+```{=typst}
+#set figure(numbering: n => {
+  let c = counter(heading).get().first()
+  if c == 0 { str(n) } else { numbering("1.1", c, n) }
+})
+```
+
+Para entender cómo se hace un queso no hace falta saber química, pero sí conocer unas pocas ideas que se repiten en todo el libro. Quien ya las conozca puede pasar directamente al capítulo 1.
+
+**La leche es una mezcla de tres mezclas.** La mayor parte es agua, pero lo que contiene no está repartido de la misma forma. La lactosa, que es el azúcar de la leche, está *disuelta*, como el azúcar en el café. La grasa forma gotitas diminutas que flotan sin disolverse, como el aceite en una vinagreta recién batida: es una *emulsión*. Y las caseínas, las proteínas que formarán el queso, están agrupadas en partículas tan pequeñas que no se posan en el fondo: es una *suspensión coloidal*. Hacer queso consiste en reunir la grasa y las caseínas, y dejar marchar casi toda el agua con lo que lleva disuelto, es decir, el suero.
+
+**Las proteínas son cadenas.** Una proteína es como un collar muy largo cuyas cuentas son los *aminoácidos*. Si el collar se rompe, los trozos se llaman *péptidos* (@fig-proteina). En la leche hay dos grupos de proteínas: las caseínas, que quedan en el queso, y las *proteínas séricas*, que se van en su mayor parte con el suero. Cuando se calienta mucho, una proteína sérica pierde su forma, se *desnaturaliza*, igual que la clara de un huevo al cocerla.
+
+![Una proteína es una cadena de aminoácidos. Las enzimas la cortan en péptidos; el calor hace que pierda su forma, pero no la corta. Esquema sin escala; las cadenas reales son mucho más largas. Elaboración propia.](imagenes/000/proteina.svg){#fig-proteina width=85%}
+
+**La micela es un ovillo con pelusa.** Las caseínas no están sueltas: miles de ellas forman una especie de ovillo, la *micela*, cientos de veces más pequeña que el grosor de un cabello. Una sal de calcio, el fosfato cálcico, actúa como cemento y mantiene el ovillo unido (@fig-micela-sencilla). Por fuera, la micela está cubierta por una pelusa de una caseína especial, la κ-caseína (se lee «kappa caseína»). Esa pelusa tiene carga eléctrica y hace que las micelas se repelan, como dos imanes enfrentados por el mismo polo. Por eso la leche es líquida.
+
+![Una micela de caseína, en corte. Esquema sin escala; la versión detallada está en la @fig-micela. Elaboración propia.](imagenes/000/micela.svg){#fig-micela-sencilla width=80%}
+
+**El pH mide la acidez, pero al revés.** Es una escala que, en la práctica, va de 0 a 14: el 7 es neutro y, *cuanto más bajo es el pH, más ácido es el producto*. La leche fresca está entre 6,6 y 6,8; un queso fresco de tipo láctico, en torno a 4,5. Las diferencias parecen pequeñas, pero no lo son: bajar una unidad de pH equivale a multiplicar la acidez por diez (@fig-ph). Por eso el quesero se preocupa por dos décimas.
+
+![La escala de pH y la zona que interesa en quesería. Los valores de los quesos corresponden al desmoldeo, antes de la maduración. Las referencias cotidianas son aproximadas. Elaboración propia.](imagenes/000/escala_ph.svg){#fig-ph width=90%}
+
+**Los fermentos acidifican la leche.** Las bacterias lácticas se alimentan de la lactosa y la transforman en ácido láctico. Eso es la *fermentación*, y por ella baja el pH.
+
+**Una enzima es una herramienta.** Es una proteína que hace una tarea muy concreta, muchas veces seguidas y sin gastarse. El cuajo contiene una enzima, la quimosina, que funciona como unas tijeras: corta la pelusa de las micelas. Otras enzimas cortan más tarde las proteínas (*proteólisis*) y las grasas (*lipólisis*) del queso, y de esos trozos nacen buena parte de la textura y del aroma. Las enzimas trabajan más o menos deprisa según la temperatura y el pH.
+
+**Cuajar es formar una red.** Si las micelas dejan de repelerse, se unen y forman una red que atrapa el agua y la grasa: un *gel*, parecido a un flan. Se puede conseguir de dos maneras (@fig-dos-geles). El ácido anula la carga que separa las micelas y, además, disuelve el cemento de calcio; el resultado es un gel frágil, como el del yogur. El cuajo corta la pelusa y conserva el calcio; el resultado es un gel elástico, capaz de encogerse.
+
+![Las dos maneras de cuajar la leche. Los puntos azules representan el fosfato cálcico. Casi todos los quesos combinan las dos. Esquema sin escala. Elaboración propia.](imagenes/000/dos_geles.svg){#fig-dos-geles width=85%}
+
+**Al encogerse, la red suelta agua.** Si se mete la cuchara en un yogur y se deja reposar, el hueco se llena de un líquido amarillento. Es suero, y el fenómeno se llama *sinéresis*. El quesero lo provoca cortando, agitando, calentando y prensando la cuajada: eso es el *desuerado*. Cuanto más suero sale, más seco es el queso y más tiempo puede conservarse.
+
+**Humedad y extracto seco suman cien.** El queso se compone de agua, la *humedad*, y de todo lo demás, el *extracto seco*. A veces interesa saber cuánta agua hay sin contar la grasa, porque el agua está con las proteínas y no con la grasa: es la *humedad del queso desgrasado*, que en el libro se abrevia HFD.
+
+Con esto basta para empezar. Las demás palabras técnicas se explican cuando aparecen o están en el glosario.

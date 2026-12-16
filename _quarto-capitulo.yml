@@ -1,0 +1,13 @@
+project:
+  type: default
+  output-dir: _capitulo_pdf
+
+format:
+  typst:
+    papersize: a4
+    margin:
+      x: 2.5cm
+      y: 2.5cm
+
+bibliography: referencias.bib
+csl: estilos/apa-es.csl 

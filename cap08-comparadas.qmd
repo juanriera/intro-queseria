@@ -1,0 +1,173 @@
+# Tecnologías comparadas de los grandes tipos de quesos {#sec-comparadas}
+
+::: {.callout-note}
+## En este capítulo veremos:
+
+- Los esquemas de fabricación de las grandes familias de quesos.
+- La relación entre cada familia quesera con sus parámetros tecnológicos característicos.
+- El interés nutricional y la calidad higiénica de los quesos.
+- Los determinantes de la textura y las perspectivas de evolución de la tecnología quesera.
+:::
+```{=typst}
+#v(3em)
+```
+Las grandes familias de quesos resultan de combinar de forma distinta las operaciones estudiadas en los capítulos anteriores. Este capítulo las compara a partir de su esquema de fabricación, resume su interés nutricional e higiénico y expone las perspectivas de evolución de la tecnología. La @tbl-comparativa sintetiza las diferencias esenciales entre familias.
+
+## Las grandes familias de quesos
+
+| Familia | Coagulación | Tratamiento del grano | Moldeado / prensado | Maduración |
+|:---|:---|:---|:---|:---|
+| Frescos | ácida | mínimo | drenaje por gravedad | ausente o corta |
+| Pasta blanda | mixta | corte grueso, sin cocción | autodesuerado, sin prensar | flora de superficie |
+| Pasta azul | enzimática o mixta | corte medio | poco prensado, picado | moho interno |
+| Prensada no cocida | mixta de predominio enzimático | corte medio | prensado | media-larga |
+| Prensada cocida | enzimática (cuajo) | corte fino, cocción | prensado fuerte | larga |
+| Pasta dura | enzimática (cuajo) | corte muy fino, cocción | prensado fuerte | muy larga |
+| Pasta hilada | mixta (ácida) | hilado en caliente | moldeado | corta |
+| Queso fundido | reelaboración | — | fusión con sales fundentes | — |
+
+: Esquema comparado de fabricación de las grandes familias de quesos. {#tbl-comparativa}
+
+### Quesos frescos
+
+La mayoría de los quesos frescos derivan de una coagulación de dominante ácida (una excepción es el queso de Burgos), con un desuerado espontáneo por gravedad y sin maduración o con una maduración muy corta. La **tecnología tradicional** parte de una leche acidificada por los fermentos hasta las proximidades del punto isoeléctrico. La **tecnología MMV**, basada en la ultrafiltración, coagula un retentado que retiene las proteínas séricas, lo que aumenta el rendimiento y modifica la textura. Desde el punto de vista **nutricional**, son quesos ricos en agua, con un aporte apreciable de proteína y de calcio y un contenido graso variable según la leche de partida.
+
+El queso de Burgos es un caso particular de queso fresco que no es ácido, ya que no lleva fermentos lácticos. Se cuaja exclusivamente con cuajo, y su pH es semejante al de la leche (6,6--6,8). 
+
+### Pastas blandas de corteza florida o lavada
+
+Estas pastas proceden de una coagulación mixta. El **moldeado** se realiza sin prensado, por autodesuerado en molde, de modo que conservan una humedad alta. La **maduración** depende de la flora de superficie: los mohos en las cortezas floridas (como el Camembert o el Brie) y la flora corineforme en las cortezas lavadas (como el Munster o el Époisses), que desarrolla aromas más intensos.
+
+### Pastas azules
+
+Las pastas azules se obtienen por coagulación enzimática o mixta, con un prensado escaso que deja una estructura abierta. Se siembran con *Penicillium roqueforti* y se pican para airear el interior, lo que permite el desarrollo del moho en las cavidades. La maduración es interna y combina una lipólisis marcada con la proteólisis. Son ejemplos el Roquefort y los asturianos Cabrales y Gamonéu; en este último el desarrollo del moho es natural, sin siembra ni picado.
+
+### Quesos de pasta prensada
+
+Los quesos de pasta prensada derivan de una coagulación de predominio enzimático con un desuerado activo. Las **pastas prensadas no cocidas** (PPNC) se elaboran con un corte medio, sin cocción del grano, y un prensado que da una humedad intermedia; son ejemplos el Manchego o el Gouda. Las **pastas prensadas cocidas** (PPC) emplean un corte fino y una cocción del grano que produce cuajadas muy desecadas, con una maduración larga que en algunas variedades incluye la fermentación propiónica; son ejemplos el Emmental, el Gruyère o el Comté.
+
+### Pastas duras
+
+Las pastas duras llevan al extremo la desecación, con un corte muy fino, cocción y una maduración muy prolongada que las dota de una larga conservación y una textura granulosa. Corresponden a los quesos de tipo Grana.
+
+### Pastas hiladas
+
+En las pastas hiladas, la cuajada se acidifica hasta un pH que la hace plástica y se hila estirándola en agua caliente, lo que orienta las fibras de para-caseína y da la textura filamentosa característica. Son ejemplos la Mozzarella y el Provolone.
+
+### Quesos fundidos
+
+Los quesos fundidos no se elaboran a partir de leche, sino por reelaboración: se funden quesos con sales fundentes (citratos y fosfatos) que secuestran el calcio y emulsionan la mezcla, obteniendo un producto estable y de textura homogénea.
+
+### Comparación de las familias
+
+La @fig-mapa-familias sitúa las familias de quesos según su humedad y su pH de desmoldeo, es decir, antes de la maduración. La posición de los azules es solo indicativa, porque forman un grupo muy diverso en humedad y en pH.
+
+```{r}
+#| label: fig-mapa-familias
+#| dev: png
+#| fig-cap: "Posición orientativa de las familias de quesos en el plano humedad–pH de desmoldeo (valores ilustrativos)."
+#| echo: false
+#| warning: false
+#| message: false
+#| fig-width: 7
+#| fig-height: 6
+#| fig-dpi: 300
+
+library(tidyverse)
+library(grid)
+library(png)
+
+familias <- tibble(
+  familia = c("Frescos", "Pasta blanda", "Pasta azul",
+              "Prensada no cocida", "Prensada cocida", "Pasta dura"),
+  humedad = c(75, 58, 50, 47.5, 40.5, 36),
+  pH = c(4.5, 4.8, 4.9, 5.2, 5.3, 5.25),
+  imagen = file.path("imagenes/008",
+                     c("frescos.png", "pasta-blanda.png", "pasta-azul.png",
+                       "prensada-no-cocida.png", "prensada-cocida.png", "pasta-dura.png")),
+  color = c("#4A9FD8", "#E8B33F", "#3F6FB5", "#7A9A3A", "#D9772B", "#A63D2F"),
+  lado = c(1, -1, -1, -1, 1, -1)         # etiqueta encima (1) o debajo (-1)
+)
+
+diametro <- 1.6                          # diámetro de las imágenes, en cm
+
+# Imagen circular con aro de color, centrada en las coordenadas del queso
+medallon <- function(humedad, pH, imagen, color, ...) {
+  annotation_custom(
+    grobTree(
+      circleGrob(r = unit(diametro / 2, "cm"), gp = gpar(fill = "white", col = NA)),
+      rasterGrob(readPNG(imagen), width = unit(diametro, "cm"), height = unit(diametro, "cm")),
+      circleGrob(r = unit(diametro / 2, "cm"), gp = gpar(fill = NA, col = color, lwd = 3.5))
+    ),
+    xmin = humedad, xmax = humedad, ymin = pH, ymax = pH
+  )
+}
+
+ggplot(familias, aes(humedad, pH)) +
+  geom_blank() +
+  pmap(familias, medallon) +
+  geom_text(aes(y = pH + lado * 0.1, label = familia),
+            size = 3.6, fontface = "bold", colour = "grey20") +
+  scale_x_continuous(limits = c(32, 80), breaks = seq(30, 80, 10)) +
+  scale_y_continuous(limits = c(4.35, 5.45), breaks = seq(4.4, 5.4, 0.2),
+                     labels = scales::label_number(accuracy = 0.1, decimal.mark = ",")) +
+  labs(x = "Humedad (%)", y = "pH de desmoldeo") +
+  theme_bw(base_size = 12) +
+  theme(
+    panel.background = element_rect(fill = "#FDF8EC"),
+    panel.grid.major = element_line(colour = "#EADFC6", linewidth = 0.4),
+    panel.grid.minor = element_blank(),
+    panel.border = element_rect(colour = "#B9A77F")
+  )
+```
+
+La @tbl-parametros-familias reúne los parámetros tecnológicos característicos de cada familia, desde la coagulación hasta el desmoldeo, y la composición del queso resultante.
+
+::: {#tbl-parametros-familias}
+![](imagenes/008/tabla-tecnologias-queso.svg){width=100% fig-alt="Tabla de parámetros tecnológicos de las pastas frescas enzimáticas y fermentadas, blandas, prensadas no cocidas, prensadas cocidas y duras."}
+
+Parámetros tecnológicos y composición de las grandes familias de quesos.
+:::
+
+## Calidad nutricional e higiénica
+
+### Interés nutricional
+
+El queso concentra los componentes de la leche, en proporción inversa a su humedad. Aporta proteínas de alto valor biológico, calcio y fósforo bien asimilables, materia grasa y vitaminas liposolubles. Las pastas prensadas, más secas, concentran estos nutrientes en mayor medida que los quesos frescos, más ricos en agua. La maduración, al hidrolizar las proteínas, mejora además la digestibilidad.
+
+### Calidad higiénica
+
+La calidad higiénica depende de la leche de partida y del proceso. Los principales riesgos microbiológicos son *Listeria monocytogenes*, que se desarrolla en frío y afecta sobre todo a las pastas blandas, *Salmonella*, *Escherichia coli* y *Staphylococcus aureus*. La elaboración con leche cruda conserva el carácter del queso pero exige un control riguroso, mientras que la pasteurización aporta seguridad. El respeto de las buenas prácticas de higiene, el control de la acidificación y la cadena de frío son las principales barreras frente a estos riesgos.
+
+## Perspectivas de evolución
+
+### Determinantes de la textura
+
+#### Contenidos y características de las proteínas y los lípidos
+
+La textura del queso depende en primer lugar de la relación entre las proteínas y los lípidos y de sus características. La proporción de caseína determina la densidad de la red, mientras que la materia grasa, dispersa en ella, modula su plasticidad.
+
+#### Control del pH de coagulación y de las cuajadas en el desmoldeo
+
+El pH en el momento de la coagulación y, sobre todo, el pH de la cuajada en el desmoldeo gobiernan el grado de mineralización y, con él, la textura final. Su control preciso es la principal palanca para diseñar texturas.
+
+#### Grado de mineralización de las cuajadas
+
+El calcio retenido en la cuajada determina la cohesión y la elasticidad de la pasta. Una cuajada mineralizada da texturas firmes y elásticas; una cuajada desmineralizada, texturas frágiles o untables.
+
+### Producción de aroma en fase líquida
+
+Una vía de desarrollo consiste en generar los compuestos aromáticos por fermentación dirigida en fase líquida, fuera de la matriz del queso, para incorporarlos después de forma controlada. Permite acelerar y estandarizar el perfil sensorial.
+
+### Ejemplos de desacoplamientos
+
+El dominio del desacoplamiento entre desuerado y acidificación permite crear especialidades que combinan rasgos de familias distintas. Así se elaboran **especialidades de tipo pasta prensada** con texturas y aromas modulados, y **especialidades de tipo pasta blanda untable**, que aprovechan una desmineralización controlada para obtener pastas fácilmente extensibles.
+
+```{=typst}
+#v(3em)
+```
+
+::: {.callout-note}
+## Resumen
+Las grandes familias de quesos (frescos, pastas blandas, azules, prensadas no cocidas y cocidas, duras, hiladas y fundidos) resultan de combinar de distinta forma la coagulación, el desuerado, el moldeado y la maduración. La comparación de sus esquemas de fabricación revela cómo pequeñas variaciones en el tipo de coagulación, el tratamiento del grano y la mineralización de la cuajada generan productos muy diferentes. Al interés nutricional del queso, concentrador de los componentes de la leche, se suma la exigencia de calidad higiénica frente a los principales patógenos. Las perspectivas de evolución pasan por el control fino de la textura, la producción dirigida de aroma y el aprovechamiento del desacoplamiento de las cinéticas para crear nuevas especialidades.
+:::

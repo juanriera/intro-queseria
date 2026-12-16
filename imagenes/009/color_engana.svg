@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" font-family="Libertinus Serif">
+<path d="M60 58L230 58L182.39999999999998 10.399999999999999Z" fill="#b9803a" stroke="#6b4a1e" stroke-width="1.6" stroke-linejoin="round"/><rect x="60" y="58" width="170" height="95" fill="#fbf6e3" stroke="#6b4a1e" stroke-width="1.6"/><rect x="223" y="58" width="7" height="95" fill="#b9803a" stroke="#6b4a1e" stroke-width="1"/>
+<text x="145" y="180" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">A</text>
+<path d="M295 58L465 58L417.4 10.399999999999999Z" fill="#b9803a" stroke="#6b4a1e" stroke-width="1.6" stroke-linejoin="round"/><rect x="295" y="58" width="170" height="95" fill="#f3d77c" stroke="#6b4a1e" stroke-width="1.6"/><rect x="458" y="58" width="7" height="95" fill="#b9803a" stroke="#6b4a1e" stroke-width="1"/>
+<text x="380" y="180" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">B</text>
+<path d="M530 58L700 58L652.4 10.399999999999999Z" fill="#b9803a" stroke="#6b4a1e" stroke-width="1.6" stroke-linejoin="round"/><rect x="530" y="58" width="170" height="95" fill="#e3a23a" stroke="#6b4a1e" stroke-width="1.6"/><rect x="693" y="58" width="7" height="95" fill="#b9803a" stroke="#6b4a1e" stroke-width="1"/>
+<text x="615" y="180" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">C</text>
+</svg>

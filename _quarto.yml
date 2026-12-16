@@ -1,0 +1,50 @@
+lang: es
+number-sections: false
+project:
+  type: book
+  output-dir: _book
+book:
+   title: "Introducción a la tecnología quesera"
+   author: "Juan Riera "
+   date: 2026-12-15
+   chapters:
+     - index.qmd
+     - presentacion.qmd
+     - antes-de-empezar.qmd
+     - cap00-introduccion.qmd
+     - cap01-leche.qmd
+     - cap02-generalidades.qmd
+     - cap03-preparacion.qmd
+     - cap04-coagulacion.qmd
+     - cap05-desuerado.qmd
+     - cap06-maduracion.qmd
+     - cap07-defectos.qmd
+     - cap08-comparadas.qmd
+     - cap09-cata.qmd
+     - conclusion.qmd
+   appendices:
+     - glosario.qmd
+execute:
+  engine: knitr
+  freeze: auto
+  echo: false  
+  dev: ragg
+format:
+#  html: default
+  typst:
+    toc-depth: 2
+    number-sections: true
+    include-in-header:
+      text: |
+        #show heading.where(level: 3): set heading(numbering: none)
+        #show heading.where(level: 4): set heading(numbering: none)
+        #show heading.where(level: 5): set heading(numbering: none)
+        #set par(spacing: 0.9em)
+        #show table.cell: set par(justify: false)
+        #show table.cell: set text(hyphenate: false)
+    typst-template-params:
+      supplement-chapter: "Capítulo"
+      supplement-part: "Parte"
+#  docx: default
+
+bibliography: referencias.bib

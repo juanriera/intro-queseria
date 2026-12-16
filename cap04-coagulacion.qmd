@@ -1,0 +1,143 @@
+# Coagulación {#sec-coagulacion}
+
+::: {.callout-note}
+## En este capítulo veremos:
+
+- Las modificaciones fisicoquímicas de la micela durante la coagulación por acidificación.
+- El mecanismo de la coagulación enzimática en sus dos fases y las enzimas coagulantes disponibles.
+- Los factores que gobiernan la coagulación por cuajo.
+- Los métodos de seguimiento de la coagulación y su fundamento.
+:::
+
+::: {.callout-tip}
+## En pocas palabras
+La leche pasa de líquido a gel cuando sus ovillos de proteína dejan de repelerse y se enganchan. Puede lograrlo el ácido, que da un gel frágil, o el cuajo, que da un gel elástico. Casi todos los quesos combinan los dos, y la proporción entre ambos decide en buena medida qué queso será.
+:::
+```{=typst}
+#v(1em)
+```
+La coagulación es la operación que transforma la leche líquida en un gel, al desestabilizar las micelas de caseína descritas en el capítulo dedicado a la leche (@sec-leche). Es la primera etapa propiamente formadora del queso y se produce por dos mecanismos (acidificación y acción enzimática) que pueden combinarse. De la naturaleza del gel obtenido dependen el desuerado posterior y las características de la cuajada.
+
+## Mecanismos de coagulación
+
+La acidificación y el cuajo dan geles muy distintos, como se aprecia a simple vista (@fig-geles).
+
+::: {#fig-geles layout-ncol=2}
+
+![](imagenes/004/foto_gel_lactico.jpg)
+
+![](imagenes/004/foto_prueba_corte.jpg)
+
+Aspecto de los dos geles extremos: a la izquierda, gel láctico, friable y sin cohesión; a la derecha, gel de cuajo en la prueba de corte, que se abre con bordes netos y deja salir un suero claro.
+:::
+
+### Coagulación por acidificación (isoeléctrica)
+
+#### Modificaciones fisicoquímicas de la micela durante la acidificación
+
+El descenso progresivo del pH, provocado por las bacterias lácticas o por adición directa de ácido, desencadena una secuencia de cambios en la micela. En primer lugar, solubiliza el **fosfato cálcico coloidal**, que abandona la micela y pasa a la fase soluble, de modo que la estructura se desmineraliza. Al mismo tiempo, la reducción del pH neutraliza las cargas negativas de las caseínas y disminuye la repulsión electrostática entre micelas. La capa superficial de κ-caseína, al perder su carga, deja de aportar estabilización estérica. A partir de pH ≈ 5,0–5,2 empieza a formarse el gel. Cuando el pH alcanza las proximidades del punto isoeléctrico (pH ≈ 4,6), las caseínas, totalmente desmineralizadas y sin repulsión, se agregan y forman una red: el gel ácido.
+
+#### Influencia de los parámetros de coagulación sobre las características de los geles
+
+La firmeza y la textura del gel ácido dependen de varios parámetros. La velocidad de acidificación condiciona la regularidad de la red: una acidificación lenta y homogénea da geles más ordenados. La temperatura de coagulación influye en la firmeza y en la sinéresis posterior. El tratamiento térmico previo de la leche tiene un efecto notable: la desnaturalización de las proteínas séricas, que entonces se incorporan a la red, aumenta la firmeza del gel y su capacidad de retención de agua, un efecto aprovechado en los productos de coágulo ácido. Por último, la concentración proteica de partida determina la densidad de la red.
+
+### Coagulación enzimática
+
+#### Enzimas coagulantes
+
+Las enzimas coagulantes hidrolizan de forma específica la κ-caseína. Se distinguen varios orígenes (@tbl-coagulantes). El cuajo animal, extraído del abomaso de rumiantes lactantes, contiene quimosina y pepsina. Los coagulantes microbianos proceden de hongos y aportan proteasas de sustitución. La quimosina obtenida por fermentación, producida por microorganismos recombinantes, ofrece una enzima pura y de actividad constante. Los coagulantes vegetales, como los extractos de flor de cardo (*Cynara cardunculus*), se emplean tradicionalmente en quesos de oveja de la península ibérica (como la Torta del Casar, el Queso de La Serena o el portugués Serra da Estrela) a los que confieren una proteólisis intensa y un ligero amargor característicos.
+
+| Tipo | Origen | Composición o ejemplo |
+|:---|:---|:---|
+| Cuajo animal | abomaso de rumiantes lactantes | quimosina y pepsina |
+| Coagulante microbiano | hongos (*Rhizomucor miehei*) | proteasas fúngicas |
+| Quimosina de fermentación | microorganismos recombinantes | quimosina pura |
+| Coagulante vegetal | flor de cardo (*Cynara cardunculus*) | proteasas vegetales |
+
+: Principales tipos de enzimas coagulantes. {#tbl-coagulantes}
+
+#### Modelización de la coagulación enzimática
+
+La coagulación por cuajo se describe en dos fases (@fig-quimosina). En la **fase enzimática o primaria**, la enzima hidroliza específicamente el enlace Phe105–Met106 de la κ-caseína, liberando el caseinomacropéptido a la fase acuosa y dejando la para-κ-caseína unida a la micela. Al eliminarse la capa estabilizadora, la micela queda desprotegida. En la **fase de agregación o secundaria**, las micelas desestabilizadas se unen entre sí en presencia de calcio y forman la red del gel. La agregación no comienza de forma apreciable hasta que se ha hidrolizado una fracción elevada de la κ-caseína, por lo que ambas fases se solapan parcialmente en el tiempo.
+
+![Representación esquemática de la coagulación enzimática de la leche: (a) micelas de caseína con la capa de κ-caseína intacta, atacadas por la quimosina; (b) micelas despojadas de κ-caseína, con el caseinomacropéptido liberado a la fase acuosa; (c) micelas de paracaseína en agregación. Adaptado de Fox et al. [@Fox2017, fig. 7.6a–c].](imagenes/004/quimosina_micelas.svg){#fig-quimosina width=100%}
+
+#### Factores de la coagulación por cuajo
+
+La coagulación enzimática está gobernada por varios factores; la reacción se acelera a medida que desciende el pH desde el valor natural de la leche. La **temperatura** óptima de la acción del cuajo se sitúa hacia 40–45 °C, pero se cuaja muy por debajo, hacia 31 °C, para favorecer a los fermentos mesófilos y porque el gel tiene mejor estructura a menor temperatura; la fase de agregación es especialmente sensible a ella y se detiene casi por completo por debajo de unos 15–18 °C, aunque la hidrólisis enzimática continúe, lo que permite disociar experimentalmente ambas fases. La **concentración de calcio** favorece la agregación, razón por la que la adición de cloruro cálcico refuerza y acelera la coagulación. Intervienen asimismo la **dosis de cuajo**, la **concentración de caseína** y el tratamiento térmico previo, ya que la desnaturalización de las proteínas séricas dificulta la agregación de las micelas.
+
+### Termogelificación
+
+La termogelificación es la formación de un gel por acción del calor, debida a la desnaturalización y agregación de las proteínas séricas. A diferencia de las caseínas, las proteínas del suero gelifican al calentarse, propiedad que se aprovecha en la elaboración de determinados productos a partir del lactosuero o de leches con alta proporción de proteínas séricas.
+
+## Seguimiento de la coagulación
+
+El control del momento de corte exige seguir la evolución de la firmeza del gel (@fig-cinetica-coagulacion). Para ello se dispone de métodos de distinto fundamento (@tbl-metodos).
+
+```{r}
+#| label: fig-cinetica-coagulacion
+#| fig-cap: "Evolución orientativa de la firmeza del gel durante la coagulación enzimática: tras el tiempo de coagulación (r), la firmeza aumenta hasta estabilizarse (datos ilustrativos)."
+#| echo: false
+#| warning: false
+#| message: false
+
+library(tidyverse)
+
+r <- 12
+coagulacion <- tibble(
+  tiempo_min = seq(0, 45, by = 1),
+  firmeza = ifelse(tiempo_min < r, 0,
+                   60 * (1 - exp(-0.09 * (tiempo_min - r))))
+)
+
+ggplot(coagulacion, aes(tiempo_min, firmeza)) +
+  geom_line(linewidth = 0.8, colour = "grey30") +
+  geom_vline(xintercept = r, linetype = "dashed", colour = "grey50") +
+  annotate("text", x = r + 1, y = 55, label = "italic(r)", parse = TRUE, hjust = 0, size = 4) +
+  labs(x = "Tiempo desde la adición del cuajo (min)", y = "Firmeza del gel (u. arb.)") +
+  theme_bw()
+```
+
+En la práctica, la evolución de la firmeza del gel puede registrarse con un lactodinamógrafo (@fig-lactodinamografo). El aparato sumerge un péndulo en una cubeta con leche y cuajo y hace oscilar el bloque calefactado que contiene las cubetas; mientras la leche está líquida, el péndulo apenas se mueve y el registro es un trazo único. Cuando se forma el gel, este arrastra al péndulo y el trazo se abre en dos ramas, cuya separación aumenta con la firmeza. El registro es, por tanto, la curva de la @fig-cinetica-coagulacion dibujada de forma simétrica y con el tiempo en el eje vertical. De él se obtienen el tiempo de coagulación (*r*), el tiempo desde el inicio de la gelificación hasta que la separación alcanza 20 mm (*k*~20~), la firmeza del gel a un tiempo fijo tras la adición del cuajo ($a_t$) y la firmeza máxima.
+
+### Método visual
+
+Es el método tradicional: el quesero observa el aspecto y la consistencia del gel, y aprecia el punto de corte mediante pruebas manuales sobre la superficie de la cuajada (@fig-gel-cuajo). Depende de la experiencia y no aporta una medida objetiva.
+
+![Gel de cuajo en la prueba de corte con el dedo: el gel se abre con bordes netos. Foto: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.](imagenes/004/prueba_corte_usda.jpg){#fig-gel-cuajo width=75%}
+
+### Métodos físicos
+
+Los **métodos reológicos** miden la firmeza del gel y el tiempo de coagulación a partir de su respuesta mecánica, y constituyen la referencia de laboratorio.
+
+![Lactodinamógrafo. (a) Principio de medida: mientras la leche es líquida el péndulo apenas se desplaza; cuando gelifica, el gel lo arrastra con la oscilación del bloque. (b) Trazados con el tiempo en el eje vertical, hacia abajo. En el trazado A se indican los parámetros: \* adición del cuajo; *r*, tiempo de coagulación; *k*~20~, tiempo desde el inicio de la gelificación hasta una anchura del trazo de 20 mm; *a*~t~, anchura del trazo a un tiempo fijo desde la adición del cuajo. El trazado B corresponde a una leche de coagulación lenta. Esquema cualitativo, sin escala. Elaboración propia.](imagenes/004/lactodinamografo.svg){#fig-lactodinamografo width="100%"}
+
+ Los **métodos de recuento de partículas** siguen la agregación progresiva de las micelas. El **método ultrasónico** registra la variación de la velocidad y la atenuación de los ultrasonidos al formarse la red. Los **métodos ópticos**, basados en la turbidez o la reflexión de la luz, permiten un seguimiento en línea mediante sensores instalados en la cuba.
+
+### Método químico
+
+Se fundamenta en el seguimiento de las reacciones asociadas a la coagulación, como la liberación del caseinomacropéptido durante la fase enzimática.
+
+### Método térmico
+
+Aprovecha la variación de las propiedades térmicas de la leche durante la transición de líquido a gel para detectar el avance de la coagulación.
+
+| Método | Fundamento |
+|:---|:---|
+| Visual | aspecto y consistencia del gel |
+| Reológico | firmeza y tiempo de coagulación |
+| Recuento de partículas | agregación de las micelas |
+| Ultrasónico | velocidad y atenuación de ultrasonidos |
+| Óptico | turbidez y reflexión de la luz |
+| Químico | reacciones asociadas a la coagulación |
+| Térmico | variación de propiedades térmicas |
+
+: Métodos de seguimiento de la coagulación. {#tbl-metodos}
+
+```{=typst}
+#v(3em)
+```
+::: {.callout-note}
+## Resumen
+La coagulación transforma la leche en gel por dos mecanismos. La coagulación ácida desmineraliza la micela al solubilizar el fosfato cálcico y neutraliza sus cargas, hasta la agregación en el punto isoeléctrico, dando geles frágiles y desmineralizados. La coagulación enzimática se desarrolla en dos fases: la hidrólisis específica de la κ-caseína por el cuajo, que libera el caseinomacropéptido, y la agregación de las micelas desprotegidas en presencia de calcio, dando geles mineralizados y firmes; está gobernada por el pH, la temperatura, el calcio, la dosis de cuajo y el tratamiento térmico previo. El seguimiento de la firmeza del gel, desde la apreciación visual hasta los métodos reológicos, ópticos o ultrasónicos, permite determinar el momento óptimo de corte.
+:::

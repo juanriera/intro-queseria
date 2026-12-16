@@ -1,0 +1,99 @@
+# Accidentes de quesería y defectos de los quesos {#sec-defectos}
+
+::: {.callout-note}
+## En este capítulo veremos:
+
+- Los factores de la leche cruda que perturban la coagulación y el desuerado.
+- Los principales defectos de textura y las hinchazones de los quesos, y sus causas.
+- Los defectos de aspecto y de corteza de origen fúngico o bacteriano.
+- Los defectos de sabor más frecuentes y su relación con la proteólisis y la lipólisis.
+:::
+```{=typst}
+#v(3em)
+```
+La regularidad de la fabricación depende del control de numerosos factores relativos a la leche, al proceso y a la maduración. Cuando alguno se desvía, aparecen accidentes de fabricación y defectos en el producto acabado. Este capítulo clasifica los más frecuentes, agrupados según la etapa en que se originan, y remite a los mecanismos descritos en los capítulos anteriores.
+
+## Defectos de coagulación y desuerado
+
+### Factores de inhibición y sustancias estimulantes de la leche cruda
+
+La leche cruda contiene factores que modulan el crecimiento de las bacterias lácticas y, con él, la acidificación (@tbl-inhibidores). Entre los **inhibidores naturales** figuran el sistema lactoperoxidasa, la lisozima y la lactoferrina, que ejercen una acción antimicrobiana. El **tratamiento térmico** inactiva parte de estos inhibidores y libera además sustancias estimulantes (péptidos y aminoácidos) que favorecen el desarrollo de los fermentos. Los **factores exógenos**, ajenos a la leche, son especialmente perjudiciales: los residuos de antibióticos, los restos de productos de limpieza y desinfección, y los bacteriófagos bloquean o ralentizan la acidificación.
+
+| Factor | Naturaleza | Efecto |
+|:---|:---|:---|
+| Sistema lactoperoxidasa | inhibidor natural | frena las bacterias lácticas |
+| Lisozima, lactoferrina | inhibidores naturales | acción antimicrobiana |
+| Antibióticos residuales | exógeno | bloquean la acidificación |
+| Restos de limpieza y desinfección | exógeno | inhiben los fermentos |
+| Bacteriófagos | exógeno | lisan las bacterias lácticas |
+
+: Factores que afectan al crecimiento de las bacterias lácticas en la leche cruda. {#tbl-inhibidores}
+
+### Factores que afectan a la coagulación y el desuerado
+
+#### Leches de mamitis
+
+Las leches de mamitis presentan un recuento elevado de células somáticas, un aumento de la actividad de la plasmina y una disminución de la caseína, junto con un desequilibrio salino. El resultado es una coagulación lenta, un gel débil, un desuerado deficiente y una pérdida de rendimiento.
+
+#### Leches refrigeradas
+
+La refrigeración prolongada favorece la flora psicrótrofa, capaz de producir proteasas y lipasas termorresistentes que persisten tras la pasteurización. Además, el frío solubiliza parte del calcio coloidal, lo que degrada la aptitud a la coagulación, como se expone en el capítulo sobre la preparación de las leches (@sec-preparacion).
+
+### Desuerado irregular
+
+Un desuerado irregular deja suero retenido en el interior de la cuajada, que se aprecia después en el queso como una zona de color y textura distintos (@fig-desuerado-irregular).
+
+![Queso tradicional (Gamonéu) con desuerado irregular: la cuajada retuvo suero en el interior, que aparece como una zona más amarilla y de textura distinta. Fotografía: Juan Riera.](imagenes/007/foto_gamoneu_desuerado_irregular.jpg){#fig-desuerado-irregular width=75%}
+
+## Defectos de maduración
+
+### Defectos de textura y de hinchazones
+
+Los defectos de textura resultan de un desuerado o una proteólisis mal conducidos, mientras que las hinchazones proceden de una producción de gas indeseable (@tbl-textura). Conviene distinguir dos hinchazones por su origen y su momento de aparición. La **hinchazón precoz** se manifiesta en los primeros días y se debe a la producción de gas por flora contaminante, como los coliformes o ciertas levaduras, que fermentan la lactosa o el citrato. La **hinchazón tardía o butírica** aparece tras varias semanas y la provoca *Clostridium tyrobutyricum*, que fermenta el lactato produciendo hidrógeno y dióxido de carbono, con grietas y olores desagradables. Afecta sobre todo a las pastas prensadas cocidas y duras de maduración prolongada, como el Emmental, el Comté o el Grana Padano, pero también puede aparecer en prensadas no cocidas, como el Gouda o el Manchego. Su prevención se basa en la calidad del forraje (evitando el ensilado, principal fuente de esporas), en la bactofugación o microfiltración de la leche y en la adición de nitrato o de lisozima.
+
+| Defecto | Causa principal |
+|:---|:---|
+| Pasta seca | desuerado excesivo, humedad baja |
+| Pasta *coulante* | proteólisis excesiva |
+| Queso sin aberturas | producción de gas insuficiente |
+| Queso con *lainures* | grietas producidas por el gas en una pasta poco plástica |
+| Queso demasiado abierto | exceso de aberturas |
+| Hinchazón precoz | gas por coliformes o levaduras |
+| Hinchazón tardía (butírica) | *Clostridium tyrobutyricum* |
+
+: Defectos de textura y hinchazones. {#tbl-textura}
+
+### Defectos de aspecto y de corteza
+
+Los defectos de aspecto afectan a la corteza y a la superficie del queso, y tienen origen fúngico o bacteriano (@tbl-aspecto). Algunos reciben nombres tradicionales descriptivos, como el «pelo de gato», debido a mohos filamentosos, o la «piel de sapo», que designa una corteza rugosa y grasienta. La **corteza cartonosa** resulta de una humedad relativa insuficiente que impide el desarrollo de la flora de superficie y reseca la corteza.
+
+| Defecto | Descripción o causa |
+|:---|:---|
+| Accidentes del «azul» | desarrollo de mohos azules indeseados |
+| «Pelo de gato» | moho filamentoso (*Mucor*) en la corteza |
+| «Piel de sapo» | corteza rugosa y grasienta |
+| Defectos de origen fúngico | mohos diversos indeseables |
+| Defectos bacterianos | coloraciones y manchas |
+| Corteza cartonosa | corteza seca y dura por humedad insuficiente |
+
+: Defectos de aspecto y de corteza. {#tbl-aspecto}
+
+### Defectos de sabor y aroma
+
+Los defectos sensoriales derivan sobre todo de una proteólisis o una lipólisis mal conducidas (@tbl-defectos-sabor). El **amargor** se debe a la acumulación de péptidos amargos cuando la proteólisis no progresa hasta los aminoácidos, favorecida por ciertas cepas, por un exceso de cuajo o por un pH inadecuado. El **gusto a rancio** procede de una lipólisis excesiva, que libera ácidos grasos, o de la oxidación de la materia grasa.
+
+| Defecto | Causa |
+|:---|:---|
+| Amargor | péptidos amargos por proteólisis incompleta |
+| Gusto a rancio | lipólisis excesiva u oxidación de la grasa |
+| Otros defectos de sabor | fermentaciones y contaminaciones anómalas |
+
+: Defectos de sabor y aroma. {#tbl-defectos-sabor}
+
+```{=typst}
+#v(3em)
+```
+::: {.callout-note}
+## Resumen
+Los defectos de los quesos se originan en las distintas etapas de la fabricación. En la coagulación y el desuerado, la leche cruda aporta inhibidores naturales y factores exógenos (antibióticos, bacteriófagos) que perturban la acidificación, mientras que las leches de mamitis y las refrigeradas degradan la aptitud a coagular. En la maduración aparecen defectos de textura, hinchazones precoces por coliformes e hinchazones tardías por *Clostridium tyrobutyricum*, defectos de aspecto y de corteza de origen fúngico o bacteriano, y defectos de sabor como el amargor y el gusto a rancio. El conocimiento de sus causas permite prevenirlos actuando sobre la calidad de la leche, la higiene y el control del proceso.
+:::

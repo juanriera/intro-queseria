@@ -1,0 +1,167 @@
+# Desuerado del coágulo {#sec-desuerado}
+
+::: {.callout-note}
+## En este capítulo veremos:
+
+- El mecanismo de sinéresis y en qué se diferencia el comportamiento al desuerado de los coágulos ácido, enzimático y mixto.
+- Los factores tecnológicos que gobiernan el desuerado y su efecto sobre la humedad y la textura del queso.
+- Las modalidades de desuerado con las características fisicoquímicas de las grandes clases de cuajada.
+- Cómo se expresa y se interpreta el rendimiento quesero.
+:::
+
+::: {.callout-tip}
+## En pocas palabras
+Desuerar es sacar el suero de la cuajada. La pregunta clave es qué ocurre antes. Si el suero sale antes de que la cuajada se acidifique, se conserva el calcio y el queso es elástico, como un Manchego o un Gruyère. Si se acidifica primero, el calcio se va con el suero y el queso es más frágil, como el Afuega'l Pitu o un queso láctico de cabra.
+:::
+```{=typst}
+#v(1em)
+```
+El desuerado es la etapa en la que el coágulo cede el lactosuero y se transforma en una cuajada de humedad controlada. Es una fase determinante porque fija tres variables que condicionan toda la evolución posterior del queso durante la maduración: el contenido de agua, el grado de mineralización de la pasta y su pH. Una misma leche puede dar lugar a familias de queso muy distintas según cómo se conduzca esta operación, de modo que el desuerado es, junto con la coagulación, el punto de bifurcación tecnológica que define la diversidad quesera.
+
+## Mecanismo del desuerado
+
+El desuerado se produce por **sinéresis**: la red proteica del gel se contrae y expulsa la fase acuosa retenida en su interior. La contracción se debe a la reorganización de los enlaces entre proteínas, que aproxima las cadenas y reduce el volumen ocupado por la red. La intensidad y la velocidad del fenómeno dependen de la naturaleza del coágulo (es decir, del equilibrio entre enlaces proteicos y grado de mineralización) y se ven favorecidas por el aumento de temperatura, el descenso del pH, la agitación y la aplicación de presión.
+
+### Coágulo ácido
+
+El gel ácido se forma por desmineralización progresiva de la micela hasta las proximidades del punto isoeléctrico (pH ≈ 4,6). La red resultante carece de fosfato cálcico coloidal y sus enlaces, de tipo electrostático e hidrófobo, son débiles y poco numerosos. Al faltar el calcio que actúa como puente entre las cadenas proteicas, la red no puede reorganizarse ni contraerse de forma apreciable: retiene el agua en una estructura porosa y desmineralizada en lugar de expulsarla. El desuerado es, por tanto, lento y espontáneo, y la cuajada conserva una humedad elevada.
+
+En la práctica, estos coágulos se drenan por gravedad, sin acción mecánica: la cuajada se deposita en moldes perforados o en telas y pierde suero a lo largo de varias horas, a veces con volteos suaves. Es la vía de los quesos frescos y de los quesos lácticos de pequeño formato, de pasta húmeda y textura frágil.
+
+### Coágulo enzimático (cuajo)
+
+El gel de cuajo conserva la mineralización de la micela; la red de paracaseinato cálcico es firme y marcadamente contráctil. El calcio y el fosfato coloidal mantienen los puentes entre las cadenas, de modo que la red puede reorganizarse y contraerse con energía y expulsar el suero. La sinéresis es, en consecuencia, activa, rápida y muy sensible tanto a la acción mecánica como a la térmica: cortando, agitando y calentando el grano se regula con precisión la cantidad de suero expulsada. Esta reactividad permite alcanzar cuajadas de humedad baja y explica que las pastas prensadas, como el Manchego o el Gruyère, se elaboren por esta vía.
+
+### Coágulo mixto
+
+La mayoría de las tecnologías combinan la acidificación por las bacterias lácticas y la acción del cuajo, dando lugar a coágulos mixtos. Su comportamiento al desuerado es intermedio y depende del peso relativo de cada mecanismo y de su cronología: cuanto antes se desarrolle la acidez respecto a la contracción por el cuajo, más se aproxima el comportamiento al del coágulo ácido y más desmineralizada resulta la cuajada.
+
+## Factores del desuerado
+
+El desuerado se regula actuando en tres niveles: sobre la leche antes de la coagulación, sobre las condiciones de coagulación y sobre el tratamiento físico de la cuajada en cuba.
+
+### Tratamientos tecnológicos de la leche
+
+El tratamiento térmico intenso desnaturaliza una parte de las proteínas séricas, sobre todo la β-lactoglobulina, que se asocia a la κ-caseína. Estas proteínas, que en otro caso se perderían con el suero, quedan retenidas en la cuajada, fijan agua y dificultan la contracción de la red. Por este motivo, a igualdad de tecnología, la leche sometida a pasteurización alta da quesos más húmedos que la leche cruda o termizada. La homogeneización disminuye el tamaño del glóbulo graso y aumenta su superficie recubierta de caseína, integrándolo en la red proteica; también frena la sinéresis y modifica el reparto de la grasa en la pasta. La concentración de la leche por ultrafiltración altera la relación agua/proteína de partida y, por tanto, el volumen de suero que hay que eliminar. La adición de cloruro cálcico, habitual en leche pasteurizada, refuerza la mineralización del gel y mejora su aptitud a la contracción.
+
+### Parámetros de coagulación
+
+La firmeza del gel en el momento del corte condiciona todo el desuerado posterior. Influyen el pH de coagulación, la concentración de calcio, la dosis de cuajo, la temperatura de coagulación y el tiempo que se deja endurecer el gel. Un gel más mineralizado se contrae con más fuerza, pero, cuanto más se endurece antes del corte, más despacio sale el suero y más húmeda queda la cuajada. En un Cheddar de bajo contenido en grasa, retrasar el corte de 25 a 65 minutos tras la adición del cuajo aumentó la humedad del queso y redujo la recuperación de grasa [@johnson2001]. Existe una ventana óptima de firmeza para el corte: un gel demasiado blando genera finos y pérdidas de rendimiento, mientras que un gel excesivamente firme dificulta un corte regular.
+
+### Tratamientos físicos en cuba
+
+Sobre el coágulo de cuajo, la conducción del desuerado descansa en tres operaciones combinadas: corte, agitación y calentamiento.
+
+#### Corte (troceado)
+
+El corte del gel, que se hace con liras (@fig-corte-lira), multiplica la superficie de exudación (@fig-corte-superficie). Cuanto más fino es el grano, mayor es la relación superficie/volumen y más intensa y rápida es la salida de suero: los granos finos conducen a pastas secas y los granos gruesos a pastas húmedas. Así, un queso de pasta blanda se corta en dados grandes, del tamaño de una nuez, mientras que una pasta prensada cocida se reduce a granos del tamaño de un grano de trigo o de maíz.
+
+![Superficie de desuerado y corte con liras. (a) Al dividir el lado del cubo por dos, el número de granos se multiplica por ocho y la superficie total se duplica. (b) Con dos liras, una de cuchillas verticales que se pasa dos veces (a lo largo y a lo ancho) y otra de cuchillas horizontales que se pasa una vez, se obtienen cubos; con tres cuchillas por lira, 64 cubos por cada cubo inicial, como en el panel (a). Elaboración propia.](imagenes/005/corte_cuajada_superficie.svg){#fig-corte-superficie width=100%}
+
+El corte debe ser limpio y regular. Un corte brusco, o un gel demasiado blando, rompe la cuajada y libera **finos** (partículas pequeñas que se pierden con el suero y reducen el rendimiento) además de grasa. Tras el corte, la superficie de los granos tiende a formar una película menos permeable, por lo que la agitación posterior es necesaria para mantener activa la exudación. El tamaño de grano es, en cualquier caso, la primera palanca de control de la humedad final.
+
+El tamaño uniforme del grano es clave para evitar variaciones en la concentración de lactosa, lo que podría generar irregularidades en la acidificación y afectar a la calidad del producto final. Si algunos granos son más grandes que otros, el contenido de suero varía, provocando diferencias en el desarrollo del sabor y la textura.
+
+::: {#fig-corte-lira layout-ncol=2}
+
+![](imagenes/005/corte_lira_usda.jpg)
+
+![](imagenes/005/agitacion_cuba_usda.jpg)
+
+A la izquierda, corte manual de la cuajada con una lira en una cuba abierta; detrás de la lira, el gel ya dividido en cubos. A la derecha, agitación manual: los cubos se mantienen en suspensión en el suero con una pala. Fotos: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.
+:::
+
+#### Agitación
+
+La agitación (@fig-corte-lira) mantiene los granos en suspensión, evita que se suelden prematuramente y favorece la sinéresis por el roce y por la renovación continua de la superficie de intercambio. Su intensidad y su duración regulan el desecado del grano y la uniformidad de la cuajada.
+
+#### Calentamiento
+
+El aumento de temperatura acelera la contracción de la red y refuerza el desuerado, al incrementar la movilidad de las cadenas proteicas y favorecer su reorganización. Cada familia emplea un régimen térmico característico: las pastas blandas no se calientan, las prensadas no cocidas trabajan en torno a 36–40 °C y las prensadas cocidas alcanzan la cocción del grano hacia 50–56 °C (como el Emmental, el Gruyère o el Comté), obteniendo cuajadas muy desecadas y de larga conservación. Un calentamiento demasiado rápido, sin embargo, deseca la superficie del grano antes que su interior y deja una humedad residual excesiva en el centro. Los valores son orientativos y dependen de la tecnología concreta.
+
+En la @tbl-parametros se resumen estas modalidades para las principales familias.
+
+| Familia    | Tamaño de grano | Calentamiento | Prensado |
+|:--------------|------------|---------------|-------------------|
+| P. blanda | grueso (~2 cm) | sin calentar / ligero | autodesuerado, sin prensar |
+| P. prensada no cocida | medio (0,5–1 cm) | 36–40 °C | moderado |
+| P. prensada cocida | fino (0,2–0,5 cm, grano de cereal) | 50–56 °C | fuerte |
+
+: Modalidades orientativas de tratamiento del grano según la familia tecnológica. {#tbl-parametros}
+
+### Moldeado y prensado
+
+En el molde (@fig-moldeo) continúa el desuerado por dos vías: la soldadura de los granos, que cierra la pasta, y la presión aplicada, que expulsa el suero intersticial. El papel principal del prensado es cerrar la superficie y formar la corteza, más que bajar la humedad: una vez cerrada la corteza, el suero sale con dificultad, de modo que cuanto antes se prensa y más alta es la presión, más humedad queda en el queso [@Walstra2006]. Por eso la presión se aumenta de forma escalonada, a menudo con volteos intermedios. En las pastas de coágulo ácido esta fase se reduce al autodesuerado en molde, sin presión mecánica.
+
+Debido a la fragilidad de la cuajada, en quesos como el Camembert o el Brie se emplea la técnica de moldeo *à la louche*, utilizando un cucharón para depositar con suavidad la cuajada en el molde. El extracto seco en estos quesos se alcanza mediante la pérdida gradual de suero provocada por el incremento de la acidez, una vez moldeados. Un manejo incorrecto en esta etapa será causa de defectos en la textura y la maduración.
+
+![Moldeo manual: los granos de cuajada se reparten con parte del suero en moldes cilíndricos perforados. Foto: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.](imagenes/005/moldeo_manual_usda.jpg){#fig-moldeo width=48%}
+
+### Acidificación
+
+La producción de ácido láctico por las bacterias lácticas acompaña al desuerado y solubiliza el fosfato cálcico coloidal de la red. El calcio solubilizado solo abandona la cuajada con el suero, de modo que el pH al que este sale determina el grado de desmineralización y, con él, la textura del queso. El **acoplamiento o desacoplamiento cinético** entre acidificación y desuerado es la clave de la diversidad quesera: si la acidez se desarrolla antes de completar el desuerado, la cuajada retiene el suero en estado desmineralizado y da pastas frágiles; si el desuerado precede al grueso de la acidificación, la pasta conserva más calcio y resulta más elástica.
+
+El contraste se aprecia bien en dos casos opuestos. En un queso láctico, la acidificación es lenta y prolongada y se completa antes de que la cuajada haya perdido apenas suero, de modo que la pasta resulta muy desmineralizada, ácida y frágil. En una pasta prensada, por el contrario, el grano se deseca por corte, agitación y calentamiento mientras la acidez es todavía moderada, de forma que la pasta retiene calcio y conserva elasticidad. La gestión de esta cronología, más que la elección del coágulo, es lo que distingue tecnológicamente a muchas familias.
+
+### Salado
+
+En algunas tecnologías el salado interviene ya en esta fase, en forma de salado en grano antes del moldeado. La sal ejerce una presión osmótica que provoca una sinéresis adicional y contribuye a desecar la cuajada, además de iniciar el control de la actividad de agua. Es el caso del Cantal, en el que se mezcla sal seca con la cuajada troceada antes del moldeado.
+
+
+## Características fisicoquímicas de las clases de queso tras el salado
+
+Las modalidades de desuerado descritas se traducen en cuatro grandes clases de cuajada, definidas por su pH, su mineralización y su extracto seco.
+
+### Cuajadas lácticas
+
+Proceden de coágulos ácidos drenados por gravedad. Son muy desmineralizadas, de pH próximo a 4,5, con extracto seco bajo y textura frágil y quebradiza. Sirven de base a los quesos frescos y a los quesos lácticos de pequeño formato.
+
+### Cuajadas mixtas de dominante láctica
+
+La acidez predomina sobre la acción del cuajo. Conservan algo más de mineralización que las lácticas y presentan pastas blandas. Corresponden a numerosos quesos de coágulo mixto y desuerado espontáneo, entre ellos las pastas blandas de corteza florida, como el Camembert o el Brie.
+
+### Cuajadas mixtas de predominio enzimático
+
+La contracción por el cuajo gobierna el desuerado, con una acidificación moderada. La mineralización es media y la textura semifirme y elástica. Es el dominio de las pastas prensadas no cocidas, como el Gouda, el Cantal o los quesos de tipo tomme.
+
+### Cuajada de dominante enzimática
+
+Derivan de coágulos de cuajo sometidos a corte, agitación y, en su caso, cocción. Son muy mineralizadas, de pH moderadamente ácido en el desmoldeo (en torno a 5,2--5,35) y extracto seco alto. Constituyen la base de las pastas prensadas cocidas, como el Emmental, el Gruyère o el Comté, que alcanzan la mayor mineralización, y de las pastas duras, como el Grana Padano, que alcanzan el mayor extracto seco de todas las familias.
+Cuando el coágulo de cuajo se moldea sin apenas tratamiento del grano y sin acidificación apreciable, como en el queso de Burgos, se obtiene en cambio una pasta fresca, húmeda y de pH próximo al de la leche.
+
+| Clase de cuajada | pH desmoldeo | Mineralización | EST (%) | Textura |
+|:-----------------|--------|--------|-------|:---------------|
+| Láctica | 4,3–4,6 | muy baja | 13–32 | frágil, quebradiza |
+| Mixta dom. láctica | 4,7–5,0 | baja | 37–45 | blanda |
+| Mixta dom. enzimática | 5,15–5,25 | media | 50–55 | semifirme, elástica |
+| Enzimática, cocida o dura | 5,20–5,35 | alta | 59–65 | firme, elástica |
+| Enzimática, fresca (Burgos) | 6,6–6,8 | alta | 30–45 | blanda, húmeda |
+
+: Características fisicoquímicas orientativas de las clases de cuajada tras el salado. {#tbl-clases}
+
+Los valores de la @tbl-clases son orientativos y deben ajustarse a cada tecnología concreta.
+
+## Rendimiento quesero
+
+El **rendimiento quesero** relaciona la cantidad de queso obtenida con la leche transformada. Su expresión más inmediata es el rendimiento bruto en **litros de leche por kilogramo de queso** (L/kg), un indicador de uso corriente en la explotación por su sencillez de cálculo.
+
+Este indicador presenta, sin embargo, inconvenientes que limitan su valor técnico. Depende fuertemente de la humedad del queso (un queso más húmedo incorpora más agua y reduce los L/kg sin que la transformación sea más eficiente) y de la composición de la leche, ya que una leche más rica en grasa y proteína rinde más queso por litro. Por ello no permite comparar fabricaciones entre sí ni evaluar la eficiencia real de la transferencia de los componentes de la leche a la cuajada. Es, en definitiva, un dato de gestión más que un parámetro tecnológico.
+
+Para medir la eficiencia de la fabricación se emplean los **coeficientes de recuperación** de la materia grasa (MG) y de la materia proteica (MP), que expresan la fracción de cada componente presente en la leche que queda retenida en el queso:
+
+$$ R_{MG} = \frac{\text{MG en el queso}}{\text{MG en la leche}} \times 100 \qquad R_{MP} = \frac{\text{MP en el queso}}{\text{MP en la leche}} \times 100 $$
+
+Ambos coeficientes se obtienen a partir de la masa de queso y de leche y de sus contenidos analíticos respectivos en grasa y proteína. A diferencia del rendimiento en L/kg, son independientes de la humedad del queso, por lo que permiten comparar elaboraciones y diagnosticar pérdidas. La recuperación de proteína refleja sobre todo el paso de las proteínas séricas al lactosuero, que no coagulan por vía enzimática y se pierden con el suero; por esta razón la recuperación de grasa alcanza en general valores altos, mientras que la de proteína es sensiblemente menor. Los valores concretos dependen de la tecnología y deben medirse en cada fabricación.
+
+Cuando no se conoce el valor de MP en el queso, normalmente porque no se realiza esta analítica en el producto, en vez del coeficiente de rendimiento $R_{MP}$  se suele utilizar el coeficiente o ratio $R_{ESM/MP}$, calculado como:
+
+$$ R_{ESM/MP} = \frac{\text{ESM en el queso}}{\text{MP en la leche}} \times 100 $$
+El valor de este coeficiente es más alto que el del coeficiente de recuperación de la MP $R_{MP}$ ya que el ESM incluye sales minerales, lactosa residual y algún otro componente minoritario además de la proteína MP; por esta razón, el valor de $R_{ESM/MP}$ puede ser mayor del 100 %. Para una tecnología concreta, en la que los tiempos de salado y los tiempos tecnológicos son relativamente constantes, el componente de lactosa + sales del ESM es bastante constante, por lo que las diferencias en el coeficiente ESM/MP reflejan razonablemente bien las diferencias en la retención de proteína entre diferentes elaboraciones. Por esta misma razón, no es correcto utilizar $R_{ESM/MP}$ para comparar resultados obtenidos en quesos de diferentes tecnologías.
+
+```{=typst}
+#v(3em)
+```
+::: {.callout-note}
+## Resumen
+El desuerado transforma el coágulo en cuajada por sinéresis y fija la humedad, la mineralización y el pH de la pasta. El coágulo de cuajo exuda de forma activa y responde al corte, la agitación y el calentamiento; el coágulo ácido apenas se contrae y se drena por gravedad. La cronología entre acidificación y desuerado determina el grado de desmineralización y, con él, la clase de cuajada (láctica, mixta o de cuajo) y su textura. La eficiencia de la fabricación se evalúa mediante los coeficientes de recuperación de la materia grasa y de la materia proteica (o ESM/MP), preferibles al rendimiento bruto en L/kg por ser independientes de la humedad del queso.
+:::

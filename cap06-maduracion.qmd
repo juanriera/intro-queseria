@@ -1,0 +1,228 @@
+# Maduración o afinado de los quesos {#sec-maduración}
+
+::: {.callout-note}
+## En este capítulo veremos:
+
+- Las técnicas de salado, el riesgo de postacidificación y el papel de la actividad de agua en el control de la maduración.
+- Los agentes de la maduración (enzimas de la leche, cuajo residual y flora microbiana) y sus sistemas enzimáticos.
+- Los factores que controlan la maduración: temperatura, pH, actividad de agua y atmósfera.
+- La evolución de los constituyentes de la cuajada y de la textura, y su influencia sobre el sabor de las distintas familias de quesos.
+- Las diferencias de sabor entre los quesos de leche cruda y los de leche pasteurizada.
+:::
+
+::: {.callout-tip}
+## En pocas palabras
+Un queso recién hecho sabe a poco. Durante semanas o meses, las enzimas y los microbios cortan sus proteínas y sus grasas en trozos cada vez más pequeños, y de ellos salen el aroma y la textura. El quesero no hace ese trabajo: lo dirige con la sal, la temperatura, la humedad y el aire de la cámara.
+:::
+```{=typst}
+#v(1em)
+```
+La maduración es el conjunto de transformaciones bioquímicas que convierten la cuajada fresca, insípida y de textura uniforme, en un queso con textura, sabor y aroma característicos. Se desarrolla bajo la acción de agentes enzimáticos y microbianos, en condiciones controladas de temperatura, humedad y atmósfera. Su duración va de unos días, en las pastas blandas, a varios meses o años, en las pastas prensadas cocidas.
+
+## Salado
+
+### Técnicas de salado
+
+El salado cumple varias funciones simultáneas: aporta gusto, reduce la actividad de agua, selecciona la flora microbiana, favorece la formación de la corteza y completa el desuerado por efecto osmótico. Se practica por tres vías principales (@tbl-salado): el salado en seco, aplicando sal sobre la superficie del queso; el salado en salmuera, por inmersión en un baño de agua salada (@fig-salmuera); y el salado en masa, incorporando la sal al grano antes del moldeado. La elección condiciona la cinética de penetración de la sal y el gradiente de concentración entre la corteza y el centro. La salmuera se emplea a concentraciones desde un 12 % hasta la saturación (26,3 % de cloruro sódico) y a temperaturas de 10 a 14 °C, con un pH próximo al del queso sin salar; el tiempo de inmersión depende del tamaño y del tipo de queso.
+
+| Técnica | Procedimiento | Característica |
+|:---------|:---------------|:------------------|
+| Salado en seco | sal aplicada sobre la superficie | gradiente inicial marcado entre superficie y centro |
+| Salado en salmuera | inmersión en baño de agua salada | penetración regular, buen control |
+| Salado en masa | sal incorporada al grano | reparto homogéneo, sinéresis adicional |
+
+: Técnicas de salado de los quesos. {#tbl-salado}
+
+La velocidad a la que la sal llega al centro depende sobre todo de la humedad y del formato del queso, además de la técnica. En un Camembert, el equilibrio se alcanza en unos 3 días con salado en seco y en 7–8 días con salmuera; en el Roquefort, en unas 15 semanas, y en los quesos grandes de tipo Gruyère no llega a alcanzarse [@Mietton1994].
+
+![Quesos Parmigiano Reggiano flotando en el saladero de salmuera. Foto: Pramzan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parmigiano_reggiano_5.JPG), licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es).](imagenes/006/salado_salmuera_parmigiano.jpg){#fig-salmuera width=60%}
+
+### Salado y postacidificación
+
+La acidificación bacteriana debe estar prácticamente terminada antes del salado. Si queda una cantidad importante de lactosa, hay riesgo de que se produzca una acidificación después de que haya finalizado el salado. Esta *postacidificación* provoca exudación de suero en el queso que ya está en la cámara, haciendo que la superficie del queso se mantenga húmeda; es causa de posibles defectos de sabor y textura.
+
+### Actividad de agua y actividades biológicas
+
+La sal actúa sobre todo reduciendo la **actividad de agua** (aw), parámetro que gobierna el crecimiento microbiano y la actividad enzimática. Al disminuir el aw, el salado frena el desarrollo de la flora indeseable y modula el de la flora útil, orientando así el curso de la maduración. La penetración progresiva de la sal genera un gradiente de aw entre la corteza, más seca y salada, y el centro del queso, lo que explica que la maduración no avance de manera uniforme y que la flora de superficie difiera de la del interior.
+
+La actividad de agua de los quesos disminuye con su humedad, desde valores próximos a 1 en las pastas frescas hasta 0,90 en las pastas duras (@fig-aw-humedad); a igual humedad, el contenido en sal explica buena parte de la dispersión.
+
+![Relación entre la humedad y la actividad de agua en distintas familias de quesos. Adaptado de Mietton et al. [@Mietton1994, fig. 26], a partir de Rüegg y Blanc (1977).](imagenes/006/actividad-agua-quesos.png){#fig-aw-humedad width="85%"}
+
+## Agentes de maduración
+
+### Enzimas naturales de la leche
+
+La **plasmina**, proteasa nativa termorresistente, contribuye a la proteólisis, en especial en las pastas cocidas, donde resiste el calentamiento del grano [@mcsweeney2004]. La **lipasa** natural interviene en la lipólisis, con mayor peso en los quesos de leche cruda, donde conserva su actividad [@mcsweeney2004], como veremos en la @sec-leche-cruda. Otras enzimas de la leche, como las fosfatasas, participan de forma secundaria en las transformaciones de la cuajada.
+
+### Cuajo
+
+Una fracción del cuajo empleado en la coagulación queda retenida en la cuajada y prolonga su acción durante la maduración. Es responsable de una parte importante de la **proteólisis primaria**, la hidrólisis inicial de las caseínas αs1 y β en péptidos de gran tamaño, que abre el camino a la acción posterior de las enzimas microbianas. En las pastas cocidas, el calentamiento de la cuajada hacia 55 °C inactiva gran parte del coagulante, y la plasmina, más termorresistente, pasa a ser el principal agente de esa proteólisis [@mcsweeney2004, pp. 133 y 136].
+
+### Agentes microbianos de los quesos
+
+La flora microbiana es el agente más determinante de la maduración. Junto a las bacterias lácticas de la fermentación se desarrolla una flora secundaria, seleccionada o adventicia, característica de cada familia (@tbl-agentes). Las **bacterias lácticas** prosiguen su actividad durante la maduración y aportan peptidasas responsables de la proteólisis secundaria. A las de los cultivos iniciadores se suman las **bacterias lácticas no iniciadoras** (NSLAB, *non-starter lactic acid bacteria*), que proceden de la leche cruda o del ambiente de la quesería, o resisten en parte la pasteurización; con leche pasteurizada pueden añadirse junto con los fermentos. Liberan enzimas que descomponen las proteínas en péptidos y aminoácidos, y contribuyen a la textura y a la complejidad sensorial. Las **bacterias propiónicas** fermentan el lactato en las pastas cocidas, produciendo ácido propiónico, ácido acético y dióxido de carbono, este último responsable de los ojos [@mcsweeney2004]. Los **micrococos y las bacterias corineformes** colonizan las cortezas lavadas, donde generan pigmentos y compuestos aromáticos intensos. Las **levaduras** consumen el lactato de la superficie y desacidifican el queso, preparando el terreno para otras floras. Los **mohos** dan su carácter a las pastas de corteza florida y a las pastas azules.
+
+| Microorganismo | Tipo | Papel en la maduración |
+|:---|:---|:---|
+| Bacterias lácticas | fermentos y flora adventicia | acidificación y proteólisis secundaria |
+| *Propionibacterium* | bacteria propiónica | ojos y aroma de las pastas cocidas |
+| *Brevibacterium linens* | bacteria corineforme | corteza lavada, color y aroma |
+| Levaduras (*Debaryomyces*, *Geotrichum*) | levaduras y afines | desacidificación de la corteza |
+| *Penicillium camemberti* | moho | corteza florida |
+| *Penicillium roqueforti* | moho | vetas azules internas |
+
+: Principales agentes microbianos de la maduración. {#tbl-agentes}
+
+### Principales sistemas enzimáticos de origen microbiano
+
+La flora aporta cuatro grandes conjuntos de sistemas enzimáticos. Los **sistemas proteolíticos** (proteasas y peptidasas) degradan las caseínas y los péptidos hasta aminoácidos libres. Las **lipasas** hidrolizan los triglicéridos y liberan ácidos grasos. Los **sistemas activos sobre los aminoácidos** (transaminasas, descarboxilasas y desaminasas) transforman los aminoácidos en aldehídos, alcoholes, compuestos azufrados y aminas, principales responsables del aroma. Los **sistemas activos sobre los ácidos grasos** convierten los ácidos grasos libres en metilcetonas y otros compuestos volátiles.
+
+## Control de la maduración
+
+La maduración se conduce controlando la temperatura, el pH, la actividad de agua, la humedad ambiente y la atmósfera. Estas condiciones pueden lograrse en **cuevas naturales** o en **cámaras de maduración de condiciones controladas**. Las cuevas naturales (como las que amparan el Cabrales o el Roquefort) aportan una regulación pasiva y estable de la temperatura y la humedad y, sobre todo, una microflora ambiental propia que participa en el carácter del queso. Las cámaras controladas reproducen con precisión y de forma reproducible los parámetros físicos, pero no proporcionan esa microflora, que debe gestionarse mediante la siembra y la higiene. En cuanto a los parámetros físicos medibles, ambas pueden igualarse; la diferencia principal reside en la ecología microbiana del entorno.
+
+Una vez que tenemos una cámara de maduración bien diseñada, solo conseguiremos un resultado óptimo si el queso que introducimos en ella es exactamente el que hemos definido en la especificación. Dicho de otra forma, el proceso de maduración no puede corregir los defectos tecnológicos del queso que se introduce en la cámara (más allá de pequeños márgenes de tolerancia). Como dicen los británicos, *garbage in, garbage out* (si metemos basura, sacaremos basura). En resumen, para realizar correctamente un proceso de maduración necesitamos:
+
+- un proceso de fabricación que nos garantice que el queso cumple con los parámetros correctos definidos a la entrada en la cámara,
+- un control de los tres parámetros clave de maduración (humedad, temperatura y circulación del aire) para asegurarnos de que todo transcurre como hemos definido, y
+- opcionalmente, un tratamiento superficial del queso para desarrollar la microbiota deseada en la corteza, que ayudará a desarrollar los sabores y aromas específicos buscados.
+
+### Temperatura
+
+La temperatura regula la velocidad de todas las reacciones enzimáticas y microbianas. La maduración se conduce en cámaras a temperatura controlada, en general entre 8 y 14 °C según la familia, lo que permite el desarrollo ordenado de la flora sin favorecer las alteraciones. Algunas tecnologías se apartan de ese intervalo: las pastas prensadas cocidas que tienen ojos atraviesan una fase en cámara caliente, a 19–25 °C, que desencadena la fermentación propiónica y la formación de los ojos (como en el Emmental) antes de pasar a una cámara fría. Otras pastas cocidas maduran a temperaturas más bajas: el Comté no puede superar los 19 °C [@pliegocomte] y el Gruyère suizo se mantiene entre 12 y 18 °C [@pliegogruyere]. En el extremo opuesto, muchos quesos azules pasan, tras una primera fase a 7–11 °C, un periodo largo entre 1 y 4 °C: las temperaturas bajas ralentizan la proteólisis, pero afectan menos a la lipólisis. Una temperatura demasiado alta acelera la maduración pero incrementa el riesgo de defectos. Los valores son orientativos y dependen de cada fabricación.
+
+### pH
+
+El pH de la cuajada, ácido tras el desuerado, evoluciona durante la maduración. En numerosas familias asciende por la desacidificación superficial, debida al consumo del lactato por las levaduras y los mohos. El punto de partida es el pH de desmoldeo, propio de cada familia (@fig-mapa-familias). Esta evolución del pH condiciona la actividad de las enzimas y la dinámica mineral.
+
+En las pastas blandas de corteza florida, la desacidificación avanza desde la superficie hacia el centro, y con ella el ablandamiento de la pasta (@fig-camembert-corte) [@mcsweeney2004].
+
+![Camembert cortado. La pasta, blanda y untuosa bajo las cortezas, fluye en el trozo separado; en el centro del corte se aprecia todavía una banda más pálida y firme, donde aún no se han encontrado los dos frentes de ablandamiento. Fotografía: NJGJ, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Camembert.JPG), licencia [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/deed.es).](imagenes/006/camembert_corte.jpg){#fig-camembert-corte width=75%}
+
+### Actividad de agua (aw)
+
+La actividad de agua, fijada por el salado y por la humedad de la cámara, controla el crecimiento microbiano y la actividad enzimática a lo largo de toda la maduración. Su gradiente entre la corteza y el interior mantiene la diferenciación entre la flora de superficie y la del centro.
+
+### Humedad ambiente
+
+La humedad relativa de la cámara regula el intercambio de agua entre el queso y el aire y, con él, la desecación de la corteza. Se mantiene alta, de forma orientativa entre el 80 y el 95 %: del 80–85 % en los quesos de corteza seca, del 85–90 % en las pastas blandas enmohecidas, del 85–95 % en los azules y del 90–95 % en los de corteza lavada. Una humedad insuficiente reseca la corteza y puede provocar defectos como la corteza cartonosa; un exceso favorece el desarrollo de flora indeseable. El equilibrio entre la humedad ambiente y la actividad de agua del queso determina la dirección y la velocidad de la pérdida de peso durante la maduración.
+
+### Aireación y composición de la atmósfera
+
+La renovación del aire y la proporción de oxígeno y de dióxido de carbono determinan qué flora prospera. Las floras de superficie, aerobias, exigen una buena aireación, y una acumulación de dióxido de carbono las frena. Las pastas azules requieren la entrada de aire hasta el interior, favorecida por el picado, para el desarrollo del moho, que es aerobio. En los locales cerrados, la ventilación controla además la eliminación de los gases y los compuestos volátiles producidos durante la maduración.
+
+### Tratamientos de la corteza
+
+Durante la maduración, la superficie del queso recibe tratamientos que orientan el desarrollo de la flora, controlan la desecación y definen el aspecto. Los **lavados**, con salmuera o con una suspensión de flora (morge), favorecen la implantación de las bacterias corineformes en las cortezas lavadas, de aroma intenso, como el Munster, el Époisses o el Reblochon. Los **recubrimientos** protegen la corteza y modifican su evolución: la ceniza vegetal, empleada en la superficie de quesos de cabra como el Valençay; el untado con pimentón y aceite, característico del Ibores; la envoltura en hojas, como en el Banon; o el encerado, habitual en el Gouda y el Edam. El **cepillado** y los **volteos** periódicos completan estos cuidados, al repartir la humedad y controlar el crecimiento superficial.
+
+## Evolución de los constituyentes de la cuajada
+
+### Fermentación de la lactosa y transformación del ácido láctico
+
+La lactosa residual se agota en los primeros días de la maduración por acción de las bacterias lácticas. El ácido láctico resultante evoluciona después según la familia: es fermentado a propiónico y acético por las bacterias propiónicas en las pastas cocidas, o consumido por las levaduras y los mohos en la superficie, lo que desacidifica el queso y eleva el pH.
+
+### Lipólisis y degradación de los ácidos grasos
+
+La lipólisis libera ácidos grasos a partir de los triglicéridos. Los ácidos grasos de cadena corta contribuyen directamente al aroma, mientras que su degradación posterior genera metilcetonas, lactonas y otros compuestos volátiles característicos, especialmente intensos en las pastas azules [@mcsweeney2004].
+
+### Proteólisis y degradación de los aminoácidos
+
+La proteólisis es la transformación central de la maduración. En una primera fase, el cuajo residual y la plasmina fragmentan las caseínas en péptidos grandes; en una segunda fase, las peptidasas microbianas los reducen a péptidos pequeños y aminoácidos libres. El catabolismo posterior de los aminoácidos produce los compuestos aromáticos más determinantes, así como aminas y compuestos azufrados. La proteólisis modifica además la textura, al debilitar la red proteica.
+
+### Dinámica mineral
+
+El calcio y el fosfato se redistribuyen durante la maduración en función de la evolución del pH. La solubilización o la precipitación del fosfato cálcico, y la formación de cristales como el lactato cálcico, modifican la textura y explican ciertos gradientes entre la corteza y el interior.
+
+## Evolución de la textura en el queso {#sec-textura}
+
+La textura de un queso es un atributo sensorial complejo, resultado de su estructura y su composición. Los principales factores que determinan la textura en el queso son la humedad, la cantidad de proteína y su nivel de proteólisis, y la cantidad de grasa.
+
+La suma de las cantidades de proteína y grasa, más la lactosa residual y algunos minerales, constituye el **extracto seco** del queso, al que nos referimos habitualmente mediante las siglas **EST** (extracto seco total); el resto del queso es agua, como podemos ver en la @fig-composicion. Cuanto menor sea el extracto seco de un queso, más blando será, en general, a igual composición de su extracto seco.
+
+Dado que la grasa no modifica su estructura en gran medida durante la maduración, la evolución de la textura del queso se debe sobre todo a la proteólisis, que, como hemos visto, es el resultado de una acción combinada del cuajo y de las enzimas liberadas por los microorganismos del queso. La disponibilidad de agua y la elevación de la temperatura estimulan el crecimiento de mohos y bacterias, y por lo tanto la proteólisis. Los cambios en la grasa por la lipólisis no influyen mucho en el cambio de textura; la evolución de la proteólisis durante la maduración va a depender de la fracción no grasa del queso (proteína más sales minerales) y de la disponibilidad de agua. Con estos dos parámetros se construye un índice que nos orienta sobre el potencial de un queso para proteolizarse: la **humedad del queso desgrasado** (HFD).
+
+- Los quesos con HFD elevada tienen un potencial alto de degradación por proteólisis (ejemplo: Brie).
+- Al contrario, los quesos con HFD baja tienen menor riesgo de degradación de su textura por proteólisis, aunque puedan sufrir una proteólisis intensa (ejemplo: Parmesano).
+- A igualdad de extracto seco total, cuanto mayor sea el contenido en grasa, mayor será el efecto de la proteólisis, ya que, aunque la cantidad de agua sea la misma, la cantidad de proteína será menor.
+
+En los quesos de pasta blanda con mohos blancos superficiales, se dice que la maduración avanza *de afuera hacia adentro*. Las proteasas del moho son muy activas en la corteza, pero apenas difunden hacia la pasta, donde la proteólisis se debe sobre todo al cuajo residual y a la plasmina [@mcsweeney2004, p. 130]. El moho gobierna el ablandamiento del interior de forma indirecta: al consumir el lactato de la superficie y producir amoníaco eleva el pH, lo que favorece la acción de la plasmina y arrastra el fosfato cálcico hacia la corteza [@mcsweeney2004, pp. 129–130]. La plasmina actúa de forma importante desde los 21 días en la superficie del Camembert y desde los 35 en el centro [@trieucuot1982].
+
+En los quesos azules, en los que el moho está en el interior, la maduración, en cambio, se produce *desde dentro hacia afuera*. Para que se produzca, es necesario que el moho azul, que se ha sembrado durante la elaboración, tenga acceso al oxígeno; por esta razón se *perforan* los quesos azules mediante agujas. Una excepción es el Gamonéu, un azul de desarrollo natural: el moho ni se siembra ni se favorece mediante el picado.
+
+## Influencia de la maduración sobre el sabor de los quesos
+
+El perfil sensorial de cada familia resulta del predominio de una u otra de las tres grandes rutas (fermentación del lactato, lipólisis y proteólisis) y de la flora implicada (@tbl-sabor).
+
+| Familia | Rutas dominantes | Perfil característico |
+|:----------------------------|:--------------------------------------|:----------------------------------|
+| Pasta fresca | fermentación del lactato | fresco, ácido, láctico |
+| Blanda, corteza florida | proteólisis, lipólisis, desacidificación | cremoso, notas fúngicas |
+| Blanda, corteza lavada | proteólisis, flora corineforme | intenso, aromas azufrados |
+| Pasta azul | lipólisis, proteólisis | picante, notas de metilcetonas |
+| Pasta prensada | proteólisis lenta | afrutado, avellanado |
+| Pasta prensada cocida | proteólisis, fermentación propiónica | dulce, notas de propiónico |
+
+: Influencia de la maduración sobre el sabor por familias. {#tbl-sabor}
+
+Las pastas frescas, sin maduración o con una maduración muy corta, conservan un perfil láctico y ácido; a este grupo se aproximan los quesos asturianos de coágulo láctico, como el Afuega'l Pitu. Las pastas blandas de corteza florida, como el Camembert o el Brie, desarrollan su carácter por la acción de los mohos y la desacidificación superficial; su lipólisis puede ser también intensa: en el Camembert se han medido ácidos grasos libres de hasta el 10 % de los totales [@adda1974, p. 2], aunque otros análisis dan contenidos inferiores a los del Cheddar [@mcsweeney2000, p. 302]. Las de corteza lavada, como el Munster o el Époisses, deben sus aromas intensos a la flora corineforme y, en particular, a los compuestos azufrados [@adda1974, p. 7; @mcsweeney2000, p. 315]. Las pastas azules combinan una lipólisis marcada con la proteólisis del moho interno; son ejemplos el Cabrales y el Gamonéu asturianos, junto al Roquefort. Las pastas prensadas no cocidas, como el Manchego o el Gouda (y, entre las asturianas, el Casín, de pasta amasada), evolucionan por una proteólisis lenta y prolongada, mientras que algunas cocidas, sobre todo el Emmental, añaden la fermentación propiónica.
+
+Las condiciones orientativas de maduración y algunos ejemplos característicos de cada familia se recogen en la @tbl-condiciones.
+
+| Familia | Temperatura (°C) | HR (%) | Ejemplos |
+|:-----------------------------|------------------------------------|-------------|:----------------------|
+| Pasta fresca | 4–8 (refrigeración) | — | Burgos, requesón |
+| Corteza florida | 11–13 | 85–90 | Camembert, Brie |
+| Corteza lavada | 12–14 | 90–95 | Munster, Époisses |
+| Pasta azul | 7–11 | 85–95 | Roquefort |
+| Prensada no cocida | 10–14 | 85–90 | Manchego, Gouda |
+| Prensada cocida propiónica | 19–25 (fase caliente), luego 10–14 | 80–90 | Emmental |
+| Otras prensadas cocidas | 10–19 | 85–95 | Gruyère, Comté |
+
+: Condiciones orientativas de maduración y ejemplos por familia. {#tbl-condiciones}
+
+## Leche cruda y leche pasteurizada {#sec-leche-cruda}
+
+Dos quesos elaborados con la misma técnica, uno con leche cruda y otro con leche pasteurizada, no maduran igual. El de leche cruda suele madurar más deprisa, tiene un sabor más intenso y contiene más cantidad de la mayoría de los compuestos aromáticos; se ha observado en quesos tan distintos como el Emmental, el Cheddar, el Manchego o el Idiazabal [@montel2014, p. 142]. Hay dos causas principales [@Fox2017, p. 705]. La primera es la microbiota de la leche, que la pasteurización reduce mucho: cada especie transforma los azúcares, las grasas y las proteínas a su manera y deja compuestos distintos. Por eso, con leche pasteurizada, hay que añadir fermentos. La segunda son las enzimas propias de la leche, que el calor inactiva en distinto grado.
+
+La leche cruda también transmite mejor al queso las diferencias de origen. En quesos Cantal experimentales, el cambio de alimentación del ganado modificó el sabor de los de leche cruda, pero no el de los de leche pasteurizada [@montel2014, p. 142].
+
+Más intenso y más complejo no significa siempre mejor. La microbiota de la leche cruda varía de una leche a otra, y con ella el queso, mientras que la pasteurización y los fermentos seleccionados dan quesos más regulares [@montel2014, p. 142]. En quesos de cabra de coagulación láctica madurados, la pasteurización redujo la intensidad global del olor y del sabor, pero también los defectos [@morgan2001, p. 755]. Son dos opciones con resultados diferentes, y la elección depende del queso que se busca.
+
+### Efecto de la pasteurización sobre las enzimas y los aromas
+
+La pasteurización puede afectar a varias enzimas lipolíticas y proteolíticas presentes en la leche, reduciendo su actividad y, en algunos casos, inactivándolas por completo. Algunas de las principales enzimas afectadas incluyen:
+
+- **Lipoproteína lipasa** (LPL): es una enzima clave en la leche que participa en la lipólisis, es decir, la degradación de los lípidos. Su destrucción afecta al perfil sensorial del queso. En leche cruda, la LPL descompone los triglicéridos en ácidos grasos libres, lo que contribuye a sabores más intensos y complejos. En leche pasteurizada, la enzima se inactiva en gran medida [@mcsweeney2004], aunque no por completo, porque para ello se necesitan 78 °C durante 10 segundos [@mcsweeney2000, p. 302]; así se reduce la lipólisis y se afecta al desarrollo de aromas característicos. En los quesos de cabra ya citados, la pasteurización redujo también la lipólisis [@morgan2001, p. 755].
+- **Plasmina**: Es una proteasa alcalina endógena de la leche, que participa en la degradación de caseínas durante la maduración del queso. Los tratamientos térmicos a temperatura moderada, como la pasteurización, no reducen significativamente su actividad, y es una de las principales enzimas que contribuyen a la proteólisis en quesos; es más activa cuando el pH se sitúa por encima de 5,6–5,7 como consecuencia de la tecnología o de la proteólisis (es el caso de los quesos azules, en los que la actividad proteolítica del hongo azul hace subir el pH). Los tratamientos de leche a altas temperaturas, como la UHT, la desactivan solo parcialmente: conserva entre un 30 y un 40 % de su actividad [@alichanidis1986]. La inactivan mucho más los calentamientos prolongados: a 90 °C pierde el 90 % de su actividad en poco más de un minuto [@saintdenis2001, p. 721].
+- **Catepsina D**: Enzima ácida presente en la leche cruda que contribuye moderadamente a la proteólisis de las caseínas. Resiste en parte la pasteurización, aunque los resultados publicados difieren: en un estudio cinético sobrevivió en torno a un 8 % de la actividad [@hayes2001], mientras que en otro ensayo, a 68 °C durante 10 minutos, no se redujo de forma significativa [@moatsou2008].
+- **Proteasas microbianas**: Bacterias lácticas como *Lactobacillus* y *Streptococcus thermophilus* producen enzimas proteolíticas que ayudan en la maduración del queso. La pasteurización elimina la mayor parte de estas bacterias, aunque no todas las enzimas que producen mientras se desarrollan en la leche.
+
+Los tratamientos térmicos pueden afectar además a los aromas que ya están en la leche. Algunos componentes volátiles de la leche, como los fenoles, pueden destruirse o modificarse con las temperaturas de pasteurización. La leche cruda los retiene mejor, al no haberse sometido al calor. No parece ser el caso de los terpenos: en quesos Cantal y de tipo Saint-Nectaire, la pasteurización (72 °C durante 30 segundos) no cambió su perfil [@cornu2005, pp. 2042–2044].
+
+### Cómo se compensa la pérdida de aroma
+
+Con leche pasteurizada, el quesero puede recuperar una parte del aroma de tres maneras:
+
+- **Añadir microorganismos** que den sabor durante la maduración, además de los fermentos que acidifican la leche.
+- **Calentar menos la leche.** La termización (63–65 °C durante 15–20 segundos) [@bisig2022] conserva más enzimas y microorganismos que la pasteurización, pero también ofrece menos seguridad.
+- **Madurar más tiempo**, para que las enzimas y los microorganismos presentes puedan actuar.
+
+Ninguna de ellas reproduce del todo el aroma de un queso de leche cruda.
+
+### Los fermentos autóctonos
+
+Los fermentos comerciales se usan en quesos de todo el mundo. Otra posibilidad es buscar las bacterias en los propios quesos tradicionales, elegir las mejores y cultivarlas: son los **fermentos autóctonos**. En quesos experimentales de leche pasteurizada, entre ellos Manchego y Roncal, las cepas silvestres dieron aromas más complejos y mejor valoración en la cata que las comerciales [@montel2014, p. 143].
+
+En Asturias, este trabajo lo realiza el grupo de Baltasar Mayo y Ana Belén Flórez en el Instituto de Productos Lácteos de Asturias (IPLA-CSIC), que ha estudiado los microorganismos del Cabrales, el Casín y el Peñamellera [@mayo2016]. Para el Cabrales preparó un fermento con cepas de *Lactococcus* seleccionadas, que se produce para el consejo regulador y que los elaboradores utilizan desde hace más de una década [@mayo2023sem, pp. 41–42]. Para el Casín, propone ensayar un fermento basado en lactococos y en *Geotrichum candidum*, los microorganismos que dominan en ese queso [@rodriguez2025casin].
+
+El Cabrales se elabora con leche cruda, de modo que en él el fermento autóctono no sustituye a la microbiota de la leche: ayuda a dirigirla. Se busca así una fabricación más regular y segura sin perder el carácter del queso.
+
+```{=typst}
+#v(1em)
+```
+
+::: {.callout-note}
+## Resumen
+La maduración transforma la cuajada en queso mediante la acción de agentes enzimáticos (enzimas de la leche, cuajo residual) y, sobre todo, de la flora microbiana, controlada por el salado, la temperatura, el pH, la actividad de agua y la atmósfera. La acidificación debe estar prácticamente terminada antes del salado, para evitar la postacidificación. Los constituyentes de la cuajada evolucionan por tres grandes rutas: la fermentación del lactato, la lipólisis y la proteólisis, esta última central en la textura y el aroma. La HFD orienta sobre el efecto que la proteólisis tendrá en la textura. El predominio de una u otra ruta y la flora implicada determinan el sabor específico de cada familia, desde el perfil láctico de las pastas frescas hasta las notas propiónicas de las pastas cocidas. Los quesos de leche cruda desarrollan un sabor más intenso y complejo que los de leche pasteurizada, porque conservan la microbiota y las enzimas de la leche; los de leche pasteurizada son más regulares.
+:::

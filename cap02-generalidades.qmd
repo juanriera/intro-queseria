@@ -1,0 +1,172 @@
+# Generalidades sobre la tecnología quesera {#sec-generalidades}
+
+::: {.callout-note}
+## En este capítulo veremos:
+
+- El queso y enumeraremos los criterios que permiten clasificar la enorme diversidad de tipos existentes.
+- La estandarización fisicoquímica y biológica de las leches de quesería.
+- Las tres operaciones fundamentales (coagulación, desuerado y maduración) dentro del proceso quesero, para comprender su encadenamiento.
+- Los principales accidentes de fabricación y defectos de los quesos.
+:::
+```{=typst}
+#v(3em)
+```
+El queso es el producto obtenido por coagulación de la leche y separación del suero, consumido fresco o tras un periodo de maduración. Bajo esta definición sencilla se agrupan cientos de variedades que resultan de combinar de forma distinta un número reducido de operaciones. Este capítulo ofrece una visión de conjunto de esas operaciones (coagulación, desuerado y maduración) y de los aspectos transversales que las enmarcan: la clasificación, la reglamentación, la preparación de las leches y los defectos. Cada etapa se desarrolla en detalle en los capítulos siguientes.
+
+## Clasificación y reglamentación
+
+Desde el punto de vista normativo, el queso se define como el producto, fresco o madurado, sólido o semisólido, obtenido por coagulación de la leche (entera, parcial o totalmente desnatada) y separación del lactosuero. La norma general del Codex Alimentarius para el queso establece el marco internacional, que las legislaciones nacionales y de la Unión Europea completan regulando las denominaciones, la composición mínima y los sistemas de protección de la calidad diferenciada, como las denominaciones de origen protegidas (DOP) y las indicaciones geográficas protegidas (IGP).
+
+La propia norma del Codex establece dos clasificaciones normalizadas. La primera designa el queso según su **consistencia**, expresada mediante la humedad del queso desgrasado o HFD (sigla francesa de *humidité du fromage dégraissé*, habitual en la bibliografía técnica; en el Codex, HSMG, humedad sin materia grasa), definida como el peso de la humedad dividido por el peso del queso una vez descontada la grasa (@tbl-codex-consistencia). La segunda lo designa según el contenido de **grasa en el extracto seco** (GES) (@tbl-codex-grasa). Los intervalos de HFD se solapan de forma deliberada en la norma.
+
+| HFD (%) | Denominación |
+|---|---|
+| < 51 | Extraduro |
+| 49–56 | Duro |
+| 54–69 | Firme/semiduro |
+| > 67 | Blando |
+
+: Denominación según la consistencia. HFD = humedad del queso desgrasado (Codex CXS 283-1978). {#tbl-codex-consistencia}
+
+| GES (%) | Denominación |
+|---|---|
+| ≥ 60 | Extragraso |
+| ≥ 45 y < 60 | Graso |
+| ≥ 25 y < 45 | Semigraso |
+| ≥ 10 y < 25 | Semidesnatado |
+| < 10 | Desnatado |
+
+: Denominación según la grasa en el extracto seco. GES = grasa sobre extracto seco (Codex CXS 283-1978). {#tbl-codex-grasa}
+
+La diversidad quesera obliga a clasificar los quesos según varios criterios complementarios (@tbl-criterios). Los más habituales son la firmeza (ligada al contenido de humedad), la materia grasa sobre extracto seco, el tipo de coagulación dominante, la naturaleza de la maduración, la tecnología y el tratamiento térmico de la leche.
+
+| Criterio | Categorías principales |
+|:---|:---|
+| Firmeza / humedad (HFD) | blando, firme/semiduro, duro, extraduro |
+| Grasa sobre extracto seco (GES) | extragraso, graso, semigraso, semidesnatado, desnatado |
+| Tipo de coagulación | ácida (láctica), enzimática (cuajo), mixta |
+| Maduración | superficial (corteza florida, corteza lavada), interna (azul), sin madurar |
+| Tecnología | pasta azul, pasta prensada, pasta blanda, pasta fresca |
+| Tratamiento de la leche | leche cruda, leche pasteurizada |
+
+: Criterios de clasificación de los quesos. {#tbl-criterios}
+
+Combinando estos ejes se delimitan las grandes familias tecnológicas, que comparten un mismo esquema de fabricación y un perfil característico (@tbl-familias). Esta clasificación por familias es la que estructura el estudio comparado de las tecnologías.
+
+| Familia | Coagulación | Humedad | Maduración característica |
+|:-------------------|--------------|---------|:------------------------|
+| Frescos | ácida | muy alta | ausente o muy corta |
+| P. blanda corteza florida | mixta | alta | mohos superficiales |
+| P. blanda corteza lavada | mixta | alta | flora bacteriana de superficie |
+| Pasta azul | enzimática o mixta | media-alta | mohos internos |
+| Prensada no cocida | mixta de predominio enzimático | media | flora de corteza, prolongada |
+| Prensada cocida | enzimática (cuajo) | baja | prolongada, larga conservación |
+
+: Grandes familias tecnológicas de quesos. {#tbl-familias}
+
+![Clasificación de los quesos según Lenoir et al. [@lenoir1985], que muestra la diversidad de tecnologías queseras en Francia. Los asteriscos indican términos añadidos en la traducción del diagrama original francés para evitar confusiones tecnológicas al traducir pâte molle (literalmente «pasta blanda», pero que designa técnicamente una tecnología quesera sin prensado durante la elaboración). Fuente: adaptado de Almena-Aliste y Mietton [@almenaaliste2014].](imagenes/002/clasificacion-quesos-lenoir.png)
+
+## Estandarización fisicoquímica y biológica de las leches
+
+Antes de la coagulación, la leche se ajusta para garantizar una fabricación regular y reproducible. La **estandarización fisicoquímica** persigue fijar la composición, sobre todo la relación materia grasa/proteína, mediante el desnatado parcial o la adición de nata, y en la industria también mediante la concentración de la proteína por técnicas de membrana. Puede completarse con el ajuste del calcio y del pH para restaurar la aptitud a la coagulación.
+
+La **estandarización biológica** actúa sobre la flora microbiana. Comprende los tratamientos térmicos (termización o pasteurización) que reducen la flora patógena y de alteración, las técnicas de higienización como la bactofugación y la microfiltración, y, sobre todo, la siembra con fermentos lácticos seleccionados, que impone una acidificación controlada frente a la flora nativa. El detalle de estas operaciones se aborda en el capítulo dedicado a la preparación de las leches de quesería (@sec-preparacion).
+
+## Coagulación
+
+La coagulación es la desestabilización de las micelas de caseína, que pasan del estado de suspensión coloidal a una red proteica continua: el gel. Existen dos vías que pueden combinarse; se desarrollan en el capítulo correspondiente (@sec-coagulacion).
+
+### Coagulación ácida
+
+La acidificación progresiva de la leche, por las bacterias lácticas o por adición directa de ácido, solubiliza el fosfato cálcico coloidal y neutraliza las cargas de las micelas hasta su desestabilización en las proximidades del punto isoeléctrico (pH ≈ 4,6). Da un gel desmineralizado y frágil.
+
+### Coagulación por vía enzimática
+
+El cuajo hidroliza específicamente la κ-caseína y suprime la capa superficial que estabiliza las micelas, permitiendo su agregación en presencia de calcio. Da un gel mineralizado, firme y contráctil.
+
+### Coagulación mixta
+
+La mayoría de las tecnologías combinan ambas vías en proporciones variables. El peso relativo de la acidez y del cuajo, y su cronología, determinan las características del gel y, en gran medida, la familia de queso resultante.
+
+## Desuerado
+
+El desuerado separa el lactosuero del coágulo por sinéresis y fija la humedad, la mineralización y el pH de la cuajada. Se trata con detalle en su capítulo (@sec-desuerado); aquí se resumen sus aspectos generales.
+
+### Factores de desuerado de los geles láctico y de cuajo
+
+El gel láctico, desmineralizado, apenas se contrae y se drena por gravedad; el gel de cuajo, mineralizado, exuda de forma activa y responde al corte, la agitación, el calentamiento y el prensado. Sobre este último se dispone, por tanto, de un amplio margen de control tecnológico.
+
+### Balance de materia, rendimientos y tasas de recuperación
+
+El desuerado reparte los componentes de la leche entre la cuajada y el suero. La grasa y la caseína se concentran mayoritariamente en el queso, mientras que la lactosa, las sales solubles y las proteínas séricas pasan al suero. La eficiencia de este reparto se cuantifica mediante los coeficientes de recuperación de la materia grasa y de la materia proteica. La @fig-composicion muestra este reparto para 1 L de leche de vaca.
+
+![Composición del queso y del suero obtenidos a partir de 1 L de leche de vaca. La sal del queso (1,77 g) no procede de la leche: se añade en el salado. Elaboración propia.](imagenes/002/composicion_leche_queso_suero.svg){#fig-composicion width=90%}
+
+### Cinéticas de desuerado y de acidificación: diversidad quesera
+
+Durante el desuerado se desarrollan simultáneamente dos procesos: la pérdida de suero y la acidificación por las bacterias lácticas. La relación temporal entre ambos determina el grado de desmineralización de la cuajada y, con él, la textura del queso.
+
+### Desacoplamiento de las cinéticas de desuerado y acidificación
+
+Actuando sobre la temperatura, el tratamiento del grano y la actividad de los fermentos, el quesero desacopla ambas cinéticas: puede desecar la cuajada antes de que se acidifique, obteniendo pastas mineralizadas y elásticas, o dejar que la acidez se adelante, obteniendo pastas desmineralizadas y frágiles. Este desacoplamiento es el principal recurso para generar la diversidad quesera.
+
+La @fig-cuajadas muestra este desacoplamiento para los tres tipos de cuajada. El desplazamiento hacia la derecha indica desuerado y el descenso, acidificación; la letra M marca el moldeo. La **cuajada láctica** se acidifica antes de desuerarse, por lo que pierde el calcio con el suero y queda muy desmineralizada; es además una cuajada húmeda, con una HFD superior al 80 % [@almenaaliste2014]. La **cuajada enzimática** sigue el orden contrario: pierde la mayor parte del suero en la cuba, sin apenas acidificarse, y cuando el pH desciende, ya en el molde, conserva la mayor parte de su calcio, con un pH final de 5,15 a 5,35 [@almenaaliste2014]. Las **cuajadas mixtas**, a las que corresponde la mayoría de las tecnologías, ocupan el espacio comprendido entre las dos líneas discontinuas: unas se aproximan al modelo láctico y otras, al enzimático. Cuanto más se adelanta el desuerado respecto a la acidificación, más mineralizada y elástica es la pasta; la @tbl-parametros-familias recoge los valores de pH y de calcio de cada familia.
+
+![Formación de las cuajadas láctica, mixtas y enzimática según el orden y la intensidad de la acidificación y del desuerado. Las líneas discontinuas delimitan las cuajadas mixtas. El eje de desuerado es cualitativo. Redibujada y traducida a partir de Almena-Aliste y Mietton [@almenaaliste2014, fig. 3].](imagenes/002/cuajadas_ph_desuerado.svg){#fig-cuajadas width=90%}
+
+## Maduración o afinado
+
+La maduración es el conjunto de transformaciones bioquímicas que convierten la cuajada fresca en un queso con textura, sabor y aroma característicos. Se desarrolla en su capítulo (@sec-maduración).
+
+### Sustratos
+
+Los agentes de la maduración actúan sobre cuatro sustratos principales: la lactosa residual y el lactato, el citrato, las proteínas y la materia grasa. Su degradación progresiva libera los compuestos responsables de la textura y del perfil sensorial.
+
+### Agentes de maduración
+
+#### Enzimas de la leche
+
+La plasmina y la lipasa nativa, presentes de forma natural en la leche, intervienen en la proteólisis y la lipólisis, con mayor peso en los quesos elaborados con leche cruda y en las pastas cocidas.
+
+#### Enzimas coagulantes
+
+Una fracción del cuajo queda retenida en la cuajada y prolonga su acción durante la maduración, contribuyendo a la proteólisis primaria de las caseínas.
+
+#### Enzimas de origen microbiano
+
+Constituyen el conjunto de agentes más importante. Proceden de los fermentos lácticos y de la flora secundaria (mohos, bacterias de superficie, levaduras y bacterias propiónicas), y aportan proteasas, peptidasas, lipasas y sistemas que transforman los aminoácidos y los ácidos grasos en compuestos aromáticos.
+
+### Influencia de la maduración sobre el sabor de los quesos
+
+El perfil de sabor y aroma de cada queso resulta del equilibrio entre las tres grandes rutas: la fermentación de la lactosa y el lactato, la lipólisis y la proteólisis. Según la familia predomina una u otra, lo que explica que un mismo conjunto de reacciones genere perfiles tan distintos como los de un queso fresco, una pasta azul o una pasta prensada cocida.
+
+## Accidentes de quesería y defectos de los quesos
+
+La regularidad de la fabricación depende del control de numerosos factores; sus desviaciones originan accidentes y defectos, que se estudian en su capítulo (@sec-defectos).
+
+### Defectos de coagulación y desuerado
+
+Proceden sobre todo de la calidad de la leche: presencia de inhibidores, leches de mamitis o leches refrigeradas con exceso de flora psicrótrofa alteran la coagulación y el desuerado y degradan el rendimiento.
+
+### Defectos de maduración
+
+#### Defectos de textura e hinchazones
+
+Comprenden las pastas demasiado secas o *coulantes* y, sobre todo, las hinchazones por producción de gas: hinchazones precoces, debidas a flora contaminante como los coliformes, y hinchazones tardías o butíricas, provocadas por bacterias esporuladas del género *Clostridium*.
+
+#### Defectos de aspecto
+
+Incluyen el desarrollo de mohos indeseables, las alteraciones de la corteza y los defectos de coloración, de origen fúngico o bacteriano.
+
+#### Defectos de sabor y aroma
+
+Los más frecuentes son el amargor, ligado a la acumulación de péptidos amargos durante una proteólisis mal conducida, y el enranciamiento, debido a una lipólisis excesiva.
+
+```{=typst}
+#v(3em)
+```
+
+::: {.callout-note}
+## Resumen
+El queso resulta de combinar de forma variable un número reducido de operaciones sobre la leche. Su enorme diversidad se ordena mediante criterios de clasificación (firmeza, materia grasa, tipo de coagulación, maduración y tratamiento térmico) que delimitan las grandes familias tecnológicas. La fabricación comienza con la estandarización fisicoquímica y biológica de la leche y se articula en tres operaciones fundamentales: la coagulación, que forma el gel; el desuerado, que fija la humedad y la mineralización de la cuajada; y la maduración, que desarrolla la textura y el sabor. El control preciso de estas etapas, y en particular del desacoplamiento entre desuerado y acidificación, es lo que genera la diversidad quesera y previene los accidentes y defectos de fabricación.
+:::
