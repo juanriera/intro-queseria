@@ -2,7 +2,7 @@ lang: es
 number-sections: false
 project:
   type: book
-  output-dir: _book
+  output-dir: docs
 book:
    title: "Introducción a la tecnología quesera"
    author: "Juan Riera "
@@ -30,7 +30,7 @@ execute:
   echo: false  
   dev: ragg
 format:
-#  html: default
+  html: default
   typst:
     toc-depth: 2
     number-sections: true

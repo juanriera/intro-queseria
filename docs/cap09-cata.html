@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>La cata de quesos – Introducción a la tecnología quesera</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./conclusion.html" rel="next">
+<link href="./cap08-comparadas.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-262d2f45bdec27dd95b9a841b9682452.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./cap09-cata.html"><span class="chapter-title">La cata de quesos</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sitio web">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Introducción a la tecnología quesera</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Créditos</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./presentacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Presentación</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./antes-de-empezar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Antes de empezar</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cap00-introduccion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Del pasto al queso</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cap01-leche.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">La leche</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cap02-generalidades.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Generalidades sobre la tecnología quesera</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cap03-preparacion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Preparación de las leches de quesería</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cap04-coagulacion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Coagulación</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cap05-desuerado.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Desuerado del coágulo</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cap06-maduracion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Maduración o afinado de los quesos</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cap07-defectos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Accidentes de quesería y defectos de los quesos</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cap08-comparadas.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Tecnologías comparadas de los grandes tipos de quesos</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cap09-cata.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">La cata de quesos</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./conclusion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Conclusión</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Apéndices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./glosario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glosario</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Tabla de contenidos</h2>
+   
+  <ul>
+  <li><a href="#cata-y-degustación" id="toc-cata-y-degustación" class="nav-link active" data-scroll-target="#cata-y-degustación">Cata y degustación</a></li>
+  <li><a href="#los-sentidos-en-la-cata" id="toc-los-sentidos-en-la-cata" class="nav-link" data-scroll-target="#los-sentidos-en-la-cata">Los sentidos en la cata</a>
+  <ul class="collapse">
+  <li><a href="#gusto-o-sabor" id="toc-gusto-o-sabor" class="nav-link" data-scroll-target="#gusto-o-sabor">¿Gusto o sabor?</a></li>
+  </ul></li>
+  <li><a href="#la-descripción-de-los-aromas" id="toc-la-descripción-de-los-aromas" class="nav-link" data-scroll-target="#la-descripción-de-los-aromas">La descripción de los aromas</a></li>
+  <li><a href="#la-realización-de-la-cata" id="toc-la-realización-de-la-cata" class="nav-link" data-scroll-target="#la-realización-de-la-cata">La realización de la cata</a>
+  <ul class="collapse">
+  <li><a href="#condiciones" id="toc-condiciones" class="nav-link" data-scroll-target="#condiciones">Condiciones</a></li>
+  <li><a href="#fases" id="toc-fases" class="nav-link" data-scroll-target="#fases">Fases</a></li>
+  </ul></li>
+  <li><a href="#el-mejor-queso-o-el-queso-correcto" id="toc-el-mejor-queso-o-el-queso-correcto" class="nav-link" data-scroll-target="#el-mejor-queso-o-el-queso-correcto">¿El mejor queso o el queso correcto?</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-cata" class="quarto-section-identifier"><span class="chapter-title">La cata de quesos</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>En este capítulo veremos:
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>La diferencia entre una cata y una degustación.</li>
+<li>El papel de cada sentido en la percepción del queso y la distinción entre gusto y sabor.</li>
+<li>La descripción de los aromas mediante las ruedas de aromas.</li>
+<li>Las condiciones básicas de una cata y las fases en que se desarrolla.</li>
+<li>La diferencia entre elegir el queso preferido y comprobar si un queso se ajusta a su perfil.</li>
+</ul>
+</div>
+</div>
+<p>El término <strong>cata</strong> proviene del verbo <strong>catar</strong>, que significa probar o examinar algo con atención, especialmente en el contexto de alimentos y bebidas. Su origen se encuentra en el latín <em>captare</em>, que significa <em>captar</em> o <em>percibir</em>. Con el tiempo, la palabra evolucionó en español para referirse a la degustación meticulosa de productos como el vino y el queso, donde se analizan sus características sensoriales, como el aroma, el sabor y la textura. Conocer la tecnología de un queso ayuda a interpretarlo: las diferencias en los procesos de obtención están detrás de sus características y, en algunos casos, de sus defectos.</p>
+<section id="cata-y-degustación" class="level2">
+<h2 class="anchored" data-anchor-id="cata-y-degustación">Cata y degustación</h2>
+<p>Las diferencias entre una cata y una degustación radican en su enfoque y propósito:</p>
+<ul>
+<li><strong>Cata</strong>: es un análisis técnico y estructurado de un producto, como el vino o el queso. Se sigue un protocolo específico y se utilizan términos precisos para describir sus características sensoriales. La cata busca evaluar objetivamente aspectos como el aroma, el sabor, la textura y la persistencia; en ningún caso expresaremos una preferencia personal o analizaremos en función de «me gusta» o «no me gusta».</li>
+<li><strong>Degustación</strong>: es una experiencia más informal y subjetiva, centrada en el disfrute del producto. No requiere conocimientos técnicos ni un procedimiento riguroso. Se trata de apreciar los sabores y compartir impresiones personales, sin necesidad de emitir un juicio técnico.</li>
+</ul>
+<p>En resumen, la cata es más analítica y profesional, mientras que la degustación es más relajada y placentera. Ambas son también una forma de apreciar la complejidad de estos productos y entender sus matices.</p>
+</section>
+<section id="los-sentidos-en-la-cata" class="level2">
+<h2 class="anchored" data-anchor-id="los-sentidos-en-la-cata">Los sentidos en la cata</h2>
+<p><strong>Vista.</strong> Nuestros ojos son los primeros en evaluar la calidad de los alimentos, percibiendo características como el color, el tamaño, la forma, la textura y la opacidad. En muchos casos, la apariencia de un producto nos da una idea previa sobre su sabor y textura, incluso antes de probarlo. Por eso el color puede engañar y alterar la percepción de la calidad (<a href="#fig-color" class="quarto-xref">Figura&nbsp;<span>10.1</span></a>).</p>
+<div id="fig-color" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-color-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/009/color_engana.jpg" class="img-fluid figure-img" style="width:72.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-color-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;10.1: Tres cuñas iguales salvo en el color. ¿Cuál parece más curada? ¿Cuál tendrá el sabor más intenso? Con el color solo no se puede saber: depende también de la leche, de la alimentación del ganado o de un colorante añadido. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+<p><strong>Olfato.</strong> La intensidad de los olores depende de la volatilidad de las moléculas odoríferas, que aumenta con la temperatura. Las moléculas aromáticas llegan al epitelio olfativo, ubicado en la cavidad nasal, por dos vías: directamente al inhalarlas o de manera <strong>retronasal</strong>, cuando el alimento en la boca libera aromas que ascienden hacia la nariz <span class="citation" data-cites="shepherd2012">(<a href="#ref-shepherd2012" role="doc-biblioref">Shepherd 2012, 25-26</a>)</span> (<a href="#fig-vias-olfativas" class="quarto-xref">Figura&nbsp;<span>10.2</span></a>). La adaptación olfativa hace que, con el tiempo, dejemos de percibir ciertos olores con la misma intensidad.</p>
+<div id="fig-vias-olfativas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-vias-olfativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/009/vias_olfativas.svg" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-vias-olfativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;10.2: Las dos vías del olfato. Por la vía ortonasal, las moléculas aromáticas entran por la nariz al inspirar; por la retronasal, las que libera el queso en la boca suben por la nasofaringe al espirar. Esquema simplificado. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+<p><strong>Gusto.</strong> Se percibe en las papilas gustativas, que están principalmente en la lengua, pero también en el paladar y la garganta. Se basa en cinco sensaciones básicas: dulce, salado, ácido, amargo y <strong>umami</strong>. Esta última la producen sobre todo los compuestos de glutamato, presentes de forma natural en alimentos como el queso añejo.</p>
+<p><strong>Tacto.</strong> Nos ayuda a percibir la textura, tanto en la piel como en la boca, a través de propiedades mecánicas, como la dureza, la adhesividad o la elasticidad, y de otras geométricas (como granulado o cristalino) y de humedad (como jugoso o seco).</p>
+<p><strong>Oído.</strong> Aunque a menudo pasa desapercibido, el sonido complementa la información obtenida a través de otros sentidos.</p>
+<p>Los sentidos no actúan por separado: el cerebro integra sus señales, y el aspecto o el olor de un queso influyen en cómo percibimos su gusto y su textura. Por eso no basta con pedir al catador que no tenga en cuenta el color; si un atributo puede condicionar a los demás, hay que preverlo al preparar la cata <span class="citation" data-cites="stone2004">(<a href="#ref-stone2004" role="doc-biblioref">Stone y Sidel 2004, 14</a> y 16–17)</span>.</p>
+<section id="gusto-o-sabor" class="level3">
+<h3 class="anchored" data-anchor-id="gusto-o-sabor">¿Gusto o sabor?</h3>
+<p>En español usamos con frecuencia las dos palabras como equivalentes, pero, desde un punto de vista sensorial, conviene distinguirlas:</p>
+<ul>
+<li>el <strong>gusto</strong> es la capacidad sensorial que nos permite percibir las cinco sensaciones básicas a través de las papilas gustativas;</li>
+<li>el <strong>sabor</strong>, en cambio, es una experiencia más compleja que combina el gusto con otros factores, como el olfato, la textura y la temperatura de los alimentos.</li>
+</ul>
+<p>Un experimento sencillo demuestra la importancia del olfato en el sabor: si nos tapamos la nariz al comer un caramelo, solo percibimos su dulzor; al destaparla, percibimos el sabor completo. Lo mismo ocurre cuando estamos resfriados.</p>
+</section>
+</section>
+<section id="la-descripción-de-los-aromas" class="level2">
+<h2 class="anchored" data-anchor-id="la-descripción-de-los-aromas">La descripción de los aromas</h2>
+<p>Los sabores y aromas del queso se forman sobre todo durante la maduración, por la degradación de las grasas y de las proteínas (<a href="cap06-maduracion.html" class="quarto-xref"><span>Maduración o afinado de los quesos</span></a>). Las diferentes tecnologías de elaboración, unidas a las condiciones de maduración, van a producir un conjunto de componentes aromáticos que son específicos de cada queso.</p>
+<p>Para facilitar la interpretación de los diferentes aromas por los catadores, se recurre a las <strong>ruedas de aromas y sabores</strong>, como la propuesta en 1997 para los quesos de pasta dura y semidura <span class="citation" data-cites="berodier1997">(<a href="#ref-berodier1997" role="doc-biblioref">Bérodier et&nbsp;al. 1997</a>)</span>. En ellas se agrupan conjuntos de aromas y sabores que pueden resultar fácilmente identificables por una persona entrenada. La rueda original se ha adaptado después <span class="citation" data-cites="agroscope2020">(<a href="#ref-agroscope2020" role="doc-biblioref">Agroscope 2020</a>)</span> y agrupa los descriptores en ocho familias. La <a href="#tbl-aromas" class="quarto-xref">Tabla&nbsp;<span>10.1</span></a> las resume con algunos ejemplos, y la <a href="#fig-rueda-aromas" class="quarto-xref">Figura&nbsp;<span>10.3</span></a> los representa en forma de rueda: el círculo interior contiene las familias y el exterior, los aromas concretos.</p>
+<div id="tbl-aromas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-aromas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;10.1: Familias de aromas en el queso y algunos ejemplos. Adaptada de la rueda de Agroscope <span class="citation" data-cites="agroscope2020">(<a href="#ref-agroscope2020" role="doc-biblioref">Agroscope 2020</a>)</span>.
+</figcaption>
+<div aria-describedby="tbl-aromas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 78%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Familia</th>
+<th style="text-align: left;">Ejemplos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Lácticos</td>
+<td style="text-align: left;">leche fresca, nata, mantequilla, yogur, lactosuero ácido, corteza de queso</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Vegetales</td>
+<td style="text-align: left;">hierba, heno, champiñón, sotobosque, patata, coliflor, ajo, cebolla</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Florales</td>
+<td style="text-align: left;">miel, rosa, violeta</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Frutales</td>
+<td style="text-align: left;">avellana, nuez, castaña, cítricos, piña, plátano, manzana, frutas fermentadas</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Tostados</td>
+<td style="text-align: left;">ahumado, caramelo, cacahuete tostado, café, chocolate negro, vainilla, bizcocho</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Animales</td>
+<td style="text-align: left;">caldo de carne, cuero, cuajar, establo, estiércol</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Especiados</td>
+<td style="text-align: left;">clavo, nuez moscada, menta, pimienta</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Otros</td>
+<td style="text-align: left;">amoniacal, butírico, propiónico, rancio, acético, pútrido, jabón, plástico</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Es necesario definir una rueda de sabores particular para cada grupo tecnológico, o incluso para cada queso; muchos de ellos pueden coincidir entre familias, y otros serán específicos de un queso concreto. De la misma manera, el hecho de que aparezcan determinados sabores y aromas puede ser una referencia sensorial de un tipo de queso, mientras que otros pueden excluir a un queso de una categoría, como una DOP, y algunos pueden ser rasgos de identidad de un elaborador. El olor a amoniaco, por ejemplo, aparece en el Camembert muy maduro al final de su vida útil, como consecuencia de una fuerte proteólisis.</p>
+<div id="fig-rueda-aromas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-rueda-aromas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/009/rueda_aromas.svg" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-rueda-aromas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;10.3: Ejemplo de rueda de aromas, con las familias y los ejemplos de la <a href="#tbl-aromas" class="quarto-xref">Tabla&nbsp;<span>10.1</span></a>. Elaboración propia a partir de la rueda de los quesos de pasta dura y semidura de Agroscope <span class="citation" data-cites="agroscope2020">(<a href="#ref-agroscope2020" role="doc-biblioref">Agroscope 2020</a>)</span>.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="la-realización-de-la-cata" class="level2">
+<h2 class="anchored" data-anchor-id="la-realización-de-la-cata">La realización de la cata</h2>
+<section id="condiciones" class="level3">
+<h3 class="anchored" data-anchor-id="condiciones">Condiciones</h3>
+<p>Para que una cata sea válida, todos los catadores deben probar los quesos en circunstancias equivalentes:</p>
+<ul>
+<li><strong>El lugar</strong> debe ser tranquilo, bien iluminado y libre de olores extraños.</li>
+<li><strong>Los catadores</strong> deben evitar comer y masticar chicle al menos una hora antes. El tabaco y los resfriados alteran el olfato y el gusto.</li>
+<li><strong>El grupo</strong> es necesario porque ningún catador, por experto que sea, responde siempre igual, y la sensibilidad varía de una persona a otra. Por eso se trabaja con varios catadores y no con la opinión de uno solo <span class="citation" data-cites="stone2004">(<a href="#ref-stone2004" role="doc-biblioref">Stone y Sidel 2004, 5</a> y 9)</span>.</li>
+<li><strong>Las muestras</strong> deben ser uniformes en tamaño, representar la misma porción del queso y presentarse a la misma temperatura, en recipientes iguales.</li>
+<li><strong>La identificación</strong> se hace con códigos de tres dígitos aleatorios, porque un código como «1» o «A» puede sugerir que una muestra es mejor.</li>
+<li><strong>El orden de presentación</strong> debe ser aleatorio y distinto para cada catador, ya que una muestra buena hace que la siguiente parezca peor, y al contrario.</li>
+<li><strong>Entre muestras</strong> se limpia el paladar con agua a temperatura ambiente y pan sin sabor.</li>
+<li><strong>Durante la cata</strong> no se comentan las impresiones, para no influir en los demás.</li>
+</ul>
+</section>
+<section id="fases" class="level3">
+<h3 class="anchored" data-anchor-id="fases">Fases</h3>
+<p>La cata sigue un orden lógico: vista, olfato y gusto.</p>
+<ol type="1">
+<li><strong>Fase visual.</strong> Se observa el aspecto exterior, es decir, la corteza (color, textura, presencia de mohos) y la forma del queso; y el aspecto interior, con el color de la pasta, la presencia de ojos y la textura (homogénea, cremosa, quebradiza).</li>
+<li><strong>Fase olfativa.</strong> Se valora la intensidad de los aromas (suaves, medios o intensos) y se identifica la familia a la que pertenecen.</li>
+<li><strong>Fase gustativa.</strong> Se evalúan la textura en boca (cremosa, fundente, dura, granulosa), el equilibrio entre los gustos dulce, salado, ácido y amargo, y el <strong>retrogusto</strong> y la <strong>persistencia</strong>, es decir, las sensaciones que quedan en la boca después de tragar el queso y el tiempo que perduran.</li>
+</ol>
+<p>Cada atributo se evalúa por separado, evitando juicios globales. La cata es en parte subjetiva, y cada persona puede percibir los sabores y aromas de manera diferente; lo importante es aprender a describirlos de forma precisa, y eso se consigue con la práctica. Como orientación, se necesitan unas diez horas para aprender a usar los sentidos y otras tantas para aprender a expresar lo que se percibe <span class="citation" data-cites="stone2004">(<a href="#ref-stone2004" role="doc-biblioref">Stone y Sidel 2004, 15</a>)</span>.</p>
+</section>
+</section>
+<section id="el-mejor-queso-o-el-queso-correcto" class="level2">
+<h2 class="anchored" data-anchor-id="el-mejor-queso-o-el-queso-correcto">¿El mejor queso o el queso correcto?</h2>
+<p>Imaginemos que participamos en un jurado para elegir el mejor queso en un festival. Aquí podrían darse dos situaciones, según sean los productos presentados.</p>
+<p>Si son <strong>quesos de autor</strong>, no sujetos a ningún pliego de condiciones, los productos responden a lo que sus fabricantes han decidido presentar. Por lo tanto, el papel del jurado será decidir si el producto gusta o no gusta, y podrá añadir las razones en forma de comentarios. La forma más sencilla de hacerlo es ordenar los quesos por preferencia, asignando un 1 al preferido, y sumar las puntuaciones de todos los catadores: el valor más bajo corresponde al queso ganador. El método establece una clasificación simple, sin ninguna conclusión respecto a la magnitud de las diferencias. En sentido estricto, esto no es una cata analítica, sino una prueba de preferencia.</p>
+<p>Si son <strong>quesos sujetos a un pliego de condiciones</strong>, como los de una DOP, deberían tener un <strong>perfil sensorial</strong> perfectamente definido, con los intervalos de validez que haya decidido el consejo regulador. En este caso, la tarea del jurado tiene dos partes: verificar que el producto está dentro de las especificaciones y, una vez verificado, emitir un juicio sobre su aceptabilidad. No tendría sentido, por ejemplo, puntuar con un 10 un Emmental que no tenga los ojos característicos de la fermentación propiónica, tanto en número como en tamaño y posición. Al contrario, un Gruyère con grandes ojos nunca podrá ser bien puntuado, aunque su sabor y textura sean excelentes.</p>
+<p>Los dos casos corresponden a preguntas distintas, y cada pregunta requiere un tipo de prueba:</p>
+<ul>
+<li><strong>Pruebas discriminativas</strong>: ¿son distintos estos quesos? En la prueba triangular, por ejemplo, se presentan tres muestras, dos de ellas iguales, y hay que señalar la diferente.</li>
+<li><strong>Pruebas descriptivas</strong>: ¿cómo es este queso? Un grupo entrenado mide la intensidad de cada atributo. Es la base del perfil sensorial.</li>
+<li><strong>Pruebas de aceptación o de preferencia</strong>: ¿gusta este queso?, ¿cuál se prefiere? Es el caso de la ordenación de los quesos de autor.</li>
+</ul>
+<p>El perfil sensorial incluye los atributos principales del producto, cada uno con una escala, un valor ideal y un intervalo de aceptación. La <a href="#tbl-perfil" class="quarto-xref">Tabla&nbsp;<span>10.2</span></a> muestra un ejemplo para un queso de pasta prensada.</p>
+<div id="tbl-perfil" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-perfil-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;10.2: Ejemplo de atributos para el perfil sensorial de un queso de pasta prensada, en una escala de 1 a 10.
+</figcaption>
+<div aria-describedby="tbl-perfil-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 40%">
+<col style="width: 29%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Atributo</th>
+<th style="text-align: left;">Valor 1</th>
+<th style="text-align: left;">Valor 10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Ojos mecánicos</td>
+<td style="text-align: left;">ausencia</td>
+<td style="text-align: left;">abundancia</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ojos de fermentación</td>
+<td style="text-align: left;">ausencia</td>
+<td style="text-align: left;">abundancia</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Color de la pasta</td>
+<td style="text-align: left;">muy blanca</td>
+<td style="text-align: left;">muy amarilla</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Intensidad del aroma</td>
+<td style="text-align: left;">muy poco intenso</td>
+<td style="text-align: left;">muy intenso</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Dureza de la pasta</td>
+<td style="text-align: left;">muy blanda</td>
+<td style="text-align: left;">muy dura</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Acidez</td>
+<td style="text-align: left;">muy poco ácido</td>
+<td style="text-align: left;">muy ácido</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Salado</td>
+<td style="text-align: left;">soso</td>
+<td style="text-align: left;">muy salado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Picante</td>
+<td style="text-align: left;">nada picante</td>
+<td style="text-align: left;">muy picante</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Persistencia del sabor</td>
+<td style="text-align: left;">nada persistente</td>
+<td style="text-align: left;">muy persistente</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Olores o sabores anómalos</td>
+<td style="text-align: left;">ausencia</td>
+<td style="text-align: left;">presencia marcada</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>El resultado de la cata se representa sobre el perfil para ver de un vistazo qué atributos se apartan de él (<a href="#fig-perfil" class="quarto-xref">Figura&nbsp;<span>10.4</span></a>). En el ejemplo, el queso resulta demasiado ácido y poco persistente.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-perfil" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-perfil-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="cap09-cata_files/figure-html/fig-perfil-1.png" class="img-fluid figure-img" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-perfil-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;10.4: Perfil sensorial de un queso y resultado de una cata. La línea azul une los valores ideales; la banda, los intervalos de aceptación; los puntos son la media del grupo de cata, en rojo los que quedan fuera del intervalo. Datos ilustrativos.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Es conveniente acompañar la hoja de cata con una explicación de las características. En el caso de los ojos, por ejemplo, hay que distinguir dos tipos:</p>
+<ul>
+<li><strong>Ojos mecánicos</strong>: son las aberturas que quedan entre los granos de la cuajada en el moldeo y que permanecen una vez prensado el queso. Tienen forma y tamaño irregulares.</li>
+<li><strong>Ojos de fermentación</strong>: son los que produce el gas de las bacterias. Pueden ser deseados, como los de las bacterias propiónicas en el Emmental, o indicar una contaminación, como la hinchazón precoz por coliformes (<a href="cap07-defectos.html" class="quarto-xref"><span>Accidentes de quesería y defectos de los quesos</span></a>).</li>
+</ul>
+<p>También ayuda incluir una guía visual de la escala, para que todos los catadores puntúen con el mismo criterio (<a href="#fig-escala-ojos" class="quarto-xref">Figura&nbsp;<span>10.5</span></a>).</p>
+<div id="fig-escala-ojos" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-escala-ojos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/009/escala_ojos.jpg" class="img-fluid figure-img" style="width:88.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-escala-ojos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;10.5: Ejemplo de guía visual para puntuar la presencia de ojos de fermentación en una escala de 1 a 10. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Resumen
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>La cata es un análisis técnico del queso mediante los sentidos, y se distingue de la degustación en que no expresa preferencias personales. El sabor combina el gusto con el aroma, la textura y la temperatura, y los aromas se describen por familias con ayuda de las ruedas. Una cata exige muestras uniformes, codificadas y presentadas en orden aleatorio, y sigue siempre las mismas fases: visual, olfativa y gustativa. Los quesos de autor se ordenan por preferencia, mientras que los sujetos a un pliego de condiciones se comparan con un perfil sensorial definido. Cada pregunta requiere su prueba: discriminativa, descriptiva o de aceptación.</p>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-agroscope2020" class="csl-entry" role="listitem">
+Agroscope. 2020. <em>Roue des arômes des fromages à pâte dure et mi-dure</em>. <a href="https://www.agroscope.admin.ch/sensorik">https://www.agroscope.admin.ch/sensorik</a>.
+</div>
+<div id="ref-berodier1997" class="csl-entry" role="listitem">
+Bérodier, F., P. Lavanchy, M. Zannoni, J. Casals, L. Herrero, y C. Adamo. 1997. <span>«Guide d’évaluation olfacto-gustative des fromages à pâte dure et semi-dure»</span>. <em>LWT – Food Science and Technology</em> 30 (7): 653-64.
+</div>
+<div id="ref-shepherd2012" class="csl-entry" role="listitem">
+Shepherd, Gordon M. 2012. <em>Neurogastronomy: How the Brain Creates Flavor and Why It Matters</em>. Columbia University Press.
+</div>
+<div id="ref-stone2004" class="csl-entry" role="listitem">
+Stone, Herbert, y Joel L. Sidel. 2004. <em>Sensory Evaluation Practices</em>. 3.ª ed. Elsevier Academic Press.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+<nav class="page-navigation" aria-label="Página">
+  <div class="nav-page nav-page-previous">
+      <a href="./cap08-comparadas.html" class="pagination-link" aria-label="Tecnologías comparadas de los grandes tipos de quesos">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Tecnologías comparadas de los grandes tipos de quesos</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./conclusion.html" class="pagination-link" aria-label="Conclusión">
+        <span class="nav-page-text">Conclusión</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
