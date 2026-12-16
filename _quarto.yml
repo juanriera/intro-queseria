@@ -24,6 +24,7 @@ book:
      - conclusion.qmd
    appendices:
      - glosario.qmd
+     - referencias.qmd
 execute:
   engine: knitr
   freeze: auto
@@ -39,6 +40,7 @@ format:
         #show heading.where(level: 3): set heading(numbering: none)
         #show heading.where(level: 4): set heading(numbering: none)
         #show heading.where(level: 5): set heading(numbering: none)
+        #set bibliography(title: none)
         #set par(spacing: 0.9em)
         #show table.cell: set par(justify: false)
         #show table.cell: set text(hyphenate: false)

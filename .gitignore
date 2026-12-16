@@ -13,4 +13,4 @@
 .ipynb_checkpoints/
 
 **/*.quarto_ipynb
-*_files/
+/*_files/
