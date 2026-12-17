@@ -5,8 +5,8 @@
 
 - Los componentes de la leche, en qué estado se encuentran y cuáles acaban en el queso.
 - Las caseínas, que forman la estructura del queso, y la micela en la que se organizan.
+- La función de las proteínas séricas, la grasa, la lactosa, las vitaminas y las enzimas.
 - El papel del calcio y del fosfato, y cómo cambia con la acidez.
-- La función de las proteínas séricas, la grasa y la lactosa en la elaboración.
 - Las propiedades físicas de la leche que se usan para controlar su calidad.
 - Los microorganismos de la leche cruda.
 - La variación de la composición a lo largo del año y los criterios de calidad de la leche para quesería.
@@ -21,7 +21,7 @@ La leche es agua con azúcar disuelto, gotitas de grasa y ovillos de proteína. 
 #v(1em)
 ```
 
-La leche es la materia prima de toda fabricación quesera, y su composición condiciona el rendimiento, la coagulación, la textura y el aroma del queso. Es un producto biológico variable: depende de la especie, la raza, la fase de lactación, la alimentación, la estación y la salud de la ubre. Este capítulo describe sus componentes por orden de importancia para el quesero. Se centra en la leche de vaca, con referencias a las de oveja y cabra, habituales en numerosos quesos asturianos de mezcla.
+La leche es la materia prima de toda fabricación quesera, y su composición condiciona el rendimiento, la coagulación, la textura y el aroma del queso. Es un producto biológico variable: depende de la especie, la raza, la fase de lactación, la alimentación, la estación y la salud de la ubre. Este capítulo describe sus componentes, empezando por las caseínas, que forman el queso. Se centra en la leche de vaca, con referencias a las de oveja y cabra, habituales en numerosos quesos asturianos de mezcla.
 
 ## Composición de la leche
 
@@ -30,10 +30,10 @@ La leche de vaca contiene alrededor de un 87 % de agua y un 13 % de extracto sec
 | Componente | Contenido habitual (%) | Función en quesería | Dónde acaba |
 |:---|:---:|:---|:---|
 | Agua | 86–88 | disuelve la lactosa, las sales y las proteínas séricas | la mayor parte, en el suero |
-| Grasa | 3,5–4,5 | rellena la red de caseína; aporta aroma y untuosidad | la mayor parte, en el queso |
 | Proteínas | 3,1–3,6 | | |
 | · caseínas | ≈ 80 % de la proteína | forman la red del queso | en el queso |
 | · proteínas séricas | ≈ 20 % de la proteína | no coagulan con el cuajo | la mayor parte, en el suero |
+| Grasa | 3,5–4,5 | rellena la red de caseína; aporta aroma y untuosidad | la mayor parte, en el queso |
 | Lactosa | 4,6–4,9 | alimento de las bacterias lácticas | la mayor parte, en el suero; el resto fermenta |
 | Minerales (cenizas) | 0,7–0,8 | el calcio y el fosfato dan cohesión a la red | entre el queso y el suero, según el pH |
 
@@ -78,24 +78,11 @@ Las caseínas son la parte de la proteína que forma el queso. Hay cuatro princi
 En la leche no están sueltas, sino agrupadas en **micelas**, partículas formadas por miles de moléculas. Su estructura se ha explicado con varios modelos; el más aceptado hoy es el de los nanoagregados de fosfato cálcico (@fig-micela). Dos rasgos son decisivos para la quesería:
 
 - **La κ-caseína está en la superficie.** Sobresale como una capa pilosa que mantiene separadas las micelas. El cuajo corta esa capa y libera un fragmento, el caseinomacropéptido; las micelas, sin protección, se unen y la leche coagula.
-- **El fosfato cálcico actúa como cemento.** Mantiene unidas las caseínas en el interior de la micela. Cuando la leche se acidifica, ese cemento se disuelve y la micela pierde cohesión.
+- **El fosfato cálcico actúa como cemento.** Mantiene unidas las caseínas en el interior de la micela. Cuando la leche se acidifica, ese cemento se disuelve y la micela pierde cohesión, como se explica más adelante, en el apartado sobre el equilibrio mineral.
 
 ![Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Elaboración propia a partir de Dalgleish [@Dalgleish2011].](imagenes/001/micela_caseina.svg){#fig-micela width=90%}
 
 De estos dos rasgos nacen las dos formas de cuajar la leche, con cuajo y con ácido, que se estudian en el capítulo de la coagulación (@sec-coagulacion).
-
-## El equilibrio mineral
-
-Las sales de la leche no están todas disueltas. Casi todo el sodio, el potasio, el cloruro y el citrato lo están, pero alrededor de dos tercios del calcio y la mitad del fosfato se encuentran en las micelas, donde forman el **fosfato cálcico coloidal**. Entre las dos partes hay un equilibrio, y cualquier cambio en las condiciones lo desplaza (@fig-equilibrio-mineral):
-
-- **La acidificación**, el factor más importante en quesería, saca el calcio y el fosfato de la micela y los disuelve.
-- **El frío** también los disuelve en parte. Por eso una leche refrigerada coagula peor.
-- **El calentamiento** hace lo contrario: reduce el calcio disuelto.
-- **La adición de cloruro cálcico** aumenta el calcio de la leche y mejora la coagulación, por lo que es habitual en las leches pasteurizadas.
-
-![Equilibrio mineral de la leche entre la fase soluble y la fase coloidal y factores que lo desplazan. Elaboración propia a partir de Walstra et al. [@Walstra2006].](imagenes/001/equilibrio_mineral.svg){#fig-equilibrio-mineral width=100%}
-
-Este equilibrio tiene una consecuencia que reaparecerá en todo el libro: **el pH al que la cuajada pierde el suero determina cuánto calcio conserva el queso**. Si el suero sale antes de que la cuajada se acidifique, el calcio se queda y la pasta es elástica, como en el Emmental. Si la leche se acidifica primero, el calcio se va con el suero y la pasta es frágil, como en un queso fresco láctico.
 
 ## Las proteínas séricas
 
@@ -105,7 +92,7 @@ A diferencia de las caseínas, son sensibles al calor. Cuando la leche se calien
 
 La leche contiene además un 5 % de nitrógeno que no forma parte de las proteínas (urea, aminoácidos libres y otros compuestos pequeños) y que sirve de alimento a los microorganismos. Si se cuenta todo el nitrógeno, las caseínas suponen el 78 %; si se cuenta solo la proteína, algo más del 80 %. Por eso se encuentran las dos cifras en los libros.
 
-## La grasa
+## Los lípidos (la grasa)
 
 La grasa está formada en casi un 99 % por glicéridos, sobre todo triglicéridos, y se presenta en **glóbulos** de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm. Al coagular la leche, los glóbulos quedan atrapados en la red de caseína.
 
@@ -128,11 +115,32 @@ En la grasa de vaca predominan los ácidos grasos saturados de cadena larga (@tb
 
 : Perfil orientativo de los principales ácidos grasos de la grasa láctea de vaca. Fuente: Tetra Pak [@tetrapak2025, tabla 2.4]. {#tbl-acidos-grasos}
 
-## La lactosa
+## La lactosa y otros carbohidratos
 
 La lactosa es el azúcar de la leche y **el alimento de las bacterias lácticas**, que la transforman en ácido láctico. De ella depende, por tanto, la acidificación.
 
 Está disuelta en el agua, y la mayor parte se va con el suero. La que queda en la cuajada, con el agua que esta retiene, fermenta en las primeras horas o días y condiciona el pH del queso: cuanta más lactosa conserva la cuajada, más ácido pueden producir los fermentos. El quesero regula esa cantidad con el desuerado y, en algunas tecnologías, con el **deslactosado**, que sustituye una parte del suero por agua.
+
+La leche contiene además otros carbohidratos en cantidades muy pequeñas: glucosa y galactosa libres, y oligosacáridos, que son cadenas cortas de azúcares. Los oligosacáridos suman entre 30 y 60 mg por litro en la leche de vaca, entre 20 y 40 en la de oveja y entre 60 y 350 en la de cabra, frente a los casi 50 g por litro de lactosa.
+
+## Vitaminas y enzimas
+
+La leche aporta **vitaminas** liposolubles (A, D, E y K), que acompañan a la grasa y quedan en su mayor parte en el queso, e hidrosolubles (grupo B y C), que se van sobre todo con el suero.
+
+Contiene también **enzimas** propias. Dos actúan en el queso: la **plasmina**, que corta las caseínas durante la maduración y resiste la pasteurización, y la **lipoproteína lipasa**, responsable de la lipólisis de la leche, que la pasteurización inactiva en gran parte. Otras sirven de indicador: la **fosfatasa alcalina** se destruye con la pasteurización, de modo que su ausencia permite comprobar que el tratamiento se ha hecho bien. La **lactoperoxidasa** forma parte de un sistema antimicrobiano natural de la leche cruda, que puede frenar los fermentos (@sec-defectos).
+
+## El equilibrio mineral
+
+Las sales de la leche no están todas disueltas. Casi todo el sodio, el potasio, el cloruro y el citrato lo están, pero alrededor de dos tercios del calcio y la mitad del fosfato se encuentran en las micelas, donde forman el **fosfato cálcico coloidal**. Entre las dos partes hay un equilibrio, y cualquier cambio en las condiciones lo desplaza (@fig-equilibrio-mineral):
+
+- **La acidificación**, el factor más importante en quesería, saca el calcio y el fosfato de la micela y los disuelve.
+- **El frío** también los disuelve en parte. Por eso una leche refrigerada coagula peor.
+- **El calentamiento** hace lo contrario: reduce el calcio disuelto.
+- **La adición de cloruro cálcico** aumenta el calcio de la leche y mejora la coagulación, por lo que es habitual en las leches pasteurizadas.
+
+![Equilibrio mineral de la leche entre la fase soluble y la fase coloidal y factores que lo desplazan. Elaboración propia a partir de Walstra et al. [@Walstra2006].](imagenes/001/equilibrio_mineral.svg){#fig-equilibrio-mineral width=100%}
+
+Este equilibrio tiene una consecuencia que reaparecerá en todo el libro: **el pH al que la cuajada pierde el suero determina cuánto calcio conserva el queso**. Si el suero sale antes de que la cuajada se acidifique, el calcio se queda y la pasta es elástica, como en el Emmental. Si la leche se acidifica primero, el calcio se va con el suero y la pasta es frágil, como en un queso fresco láctico.
 
 ## Propiedades físicas y acidez
 
@@ -150,12 +158,6 @@ Algunas propiedades de la leche se miden en la recepción para comprobar su cali
 El aguado y el desnatado tienen efectos opuestos sobre la masa volumétrica y pueden enmascararse si se hacen a la vez; el punto de congelación es más fiable para detectar el agua.
 
 El **pH** y la **acidez titulable** no miden lo mismo. El pH indica la concentración de protones libres; la acidez titulable, la cantidad de base necesaria para neutralizar la leche. La leche recién ordeñada ya tiene unos 15 °D sin contener ácido láctico: se deben a las caseínas, los fosfatos y los citratos, que le dan su **capacidad tampón**, es decir, su resistencia a los cambios de pH. Por eso, al principio de la fermentación, se produce bastante ácido sin que el pH baje mucho. Para el quesero, el pH es el dato más útil, porque determina el estado de la caseína y del calcio.
-
-## Vitaminas y enzimas
-
-La leche aporta **vitaminas** liposolubles (A, D, E y K), que acompañan a la grasa y quedan en su mayor parte en el queso, e hidrosolubles (grupo B y C), que se van sobre todo con el suero.
-
-Contiene también **enzimas** propias. Dos actúan en el queso: la **plasmina**, que corta las caseínas durante la maduración y resiste la pasteurización, y la **lipoproteína lipasa**, responsable de la lipólisis de la leche, que la pasteurización inactiva en gran parte. Otras sirven de indicador: la **fosfatasa alcalina** se destruye con la pasteurización, de modo que su ausencia permite comprobar que el tratamiento se ha hecho bien. La **lactoperoxidasa** forma parte de un sistema antimicrobiano natural de la leche cruda, que puede frenar los fermentos (@sec-defectos).
 
 ## Los microorganismos de la leche {#sec-microorganismos-leche}
 
@@ -203,6 +205,7 @@ Los datos de este capítulo proceden de las fuentes siguientes, ordenadas por te
 - **La composición de la leche:** las diferencias entre especies [@Roy2020] y, en general, la química de la leche, incluidos el equilibrio mineral, la acidez y los cambios durante la lactación [@Walstra2006; @tetrapak2025].
 - **La micela de caseína:** los modelos de su estructura [@Dalgleish2011].
 - **La grasa:** la lipólisis de la leche [@deeth2006] y su efecto en los quesos de cabra [@morgan2001].
+- **Los oligosacáridos de la leche** de vaca, oveja y cabra [@vanleeuwen2020].
 - **Los microorganismos de la leche:** [@Mayo2023; @montel2014].
 
 Los temas de este capítulo se tratan con más detalle técnico en *El queso como biorreactor* [@riera2026biorreactor].
