@@ -37,7 +37,7 @@ Las leches de mamitis presentan un recuento elevado de células somáticas, un a
 
 #### Leches refrigeradas
 
-La refrigeración prolongada favorece la flora psicrótrofa, capaz de producir proteasas y lipasas termorresistentes que persisten tras la pasteurización. Además, el frío solubiliza parte del calcio coloidal, lo que degrada la aptitud a la coagulación, como se expone en el capítulo sobre la preparación de las leches (@sec-preparacion).
+La refrigeración prolongada favorece la flora psicrótrofa, capaz de producir proteasas y lipasas termorresistentes que persisten tras la pasteurización. Además, el frío solubiliza parte del calcio coloidal, lo que degrada la aptitud a la coagulación, como se expone en el capítulo sobre la preparación de las leches (@sec-preparacion-leche).
 
 ### Desuerado irregular
 

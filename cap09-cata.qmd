@@ -29,7 +29,7 @@ En resumen, la cata es más analítica y profesional, mientras que la degustaci�
 
 **Vista.** Nuestros ojos son los primeros en evaluar la calidad de los alimentos, percibiendo características como el color, el tamaño, la forma, la textura y la opacidad. En muchos casos, la apariencia de un producto nos da una idea previa sobre su sabor y textura, incluso antes de probarlo. Por eso el color puede engañar y alterar la percepción de la calidad (@fig-color).
 
-![Tres cuñas iguales salvo en el color. ¿Cuál parece más curada? ¿Cuál tendrá el sabor más intenso? Con el color solo no se puede saber: depende también de la leche, de la alimentación del ganado o de un colorante añadido. Elaboración propia.](imagenes/009/color_engana.jpg){#fig-color width=72%}
+![Tres cuñas iguales salvo en el color. ¿Cuál parece más curada? ¿Cuál tendrá el sabor más intenso? Con el color solo no se puede saber: además de la maduración real, depende también de la leche, de la alimentación del ganado o de un colorante añadido. Elaboración propia.](imagenes/009/color_engana.jpg){#fig-color width=72%}
 
 **Olfato.** La intensidad de los olores depende de la volatilidad de las moléculas odoríferas, que aumenta con la temperatura. Las moléculas aromáticas llegan al epitelio olfativo, ubicado en la cavidad nasal, por dos vías: directamente al inhalarlas o de manera **retronasal**, cuando el alimento en la boca libera aromas que ascienden hacia la nariz [@shepherd2012, pp. 25–26] (@fig-vias-olfativas). La adaptación olfativa hace que, con el tiempo, dejemos de percibir ciertos olores con la misma intensidad.
 

@@ -70,7 +70,7 @@ Combinando estos ejes se delimitan las grandes familias tecnológicas, que compa
 
 Antes de la coagulación, la leche se ajusta para garantizar una fabricación regular y reproducible. La **estandarización fisicoquímica** persigue fijar la composición, sobre todo la relación materia grasa/proteína, mediante el desnatado parcial o la adición de nata, y en la industria también mediante la concentración de la proteína por técnicas de membrana. Puede completarse con el ajuste del calcio y del pH para restaurar la aptitud a la coagulación.
 
-La **estandarización biológica** actúa sobre la flora microbiana. Comprende los tratamientos térmicos (termización o pasteurización) que reducen la flora patógena y de alteración, las técnicas de higienización como la bactofugación y la microfiltración, y, sobre todo, la siembra con fermentos lácticos seleccionados, que impone una acidificación controlada frente a la flora nativa. El detalle de estas operaciones se aborda en el capítulo dedicado a la preparación de las leches de quesería (@sec-preparacion).
+La **estandarización biológica** actúa sobre la flora microbiana. Comprende los tratamientos térmicos (termización o pasteurización) que reducen la flora patógena y de alteración, las técnicas de higienización como la bactofugación y la microfiltración, y, sobre todo, la siembra con fermentos lácticos seleccionados, que impone una acidificación controlada frente a la flora nativa. El detalle de estas operaciones se aborda en el capítulo dedicado a la preparación de las leches de quesería (@sec-preparacion-leche).
 
 ## Coagulación
 

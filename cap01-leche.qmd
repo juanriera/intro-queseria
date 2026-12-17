@@ -180,6 +180,28 @@ Al transformar la leche en queso, la comunidad se simplifica y se multiplica: ha
 ```{=typst}
 #v(3em)
 ```
+
+## Variación estacional de la composición {#sec-variacion-estacional}
+
+La composición cambia también a lo largo del año (@fig-estacional). En los datos de recepción de leche de una quesería entre 2003 y 2018, la grasa y la proteína de las tres especies llegan a su mínimo en primavera o verano y a su máximo en otoño, en noviembre. La amplitud es muy distinta: en la leche de vaca, la grasa varía entre 3,52 y 3,82 % y la proteína entre 3,14 y 3,32 %; en la de oveja, entre 6,59 y 7,68 % y entre 5,12 y 5,72 %, y en la de cabra, entre 4,57 y 5,89 % y entre 3,42 y 4,03 %. En la oveja y la cabra, el máximo de recepción de leche, en primavera, coincide con los contenidos más bajos. Esa variación obliga a adaptar la tecnología y a estandarizar la leche.
+
+![Variación estacional del contenido de grasa y de proteína y de la leche recibida en una quesería, para la leche de vaca, oveja y cabra. Medias mensuales ponderadas por volumen de 2003 a 2018; la banda indica el intervalo entre el año con el valor mínimo y el año con el valor máximo de cada mes. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/001/estacionalidad_especies.svg){#fig-estacional width=100%}
+
+Dos variables derivadas de estas curvas tienen consecuencias tecnológicas directas (@fig-gp-lactosa). La primera es la relación MG/MP. En la leche de vaca apenas cambia a lo largo del año (1,12–1,15); en la de cabra varía de 1,33 en julio y agosto a 1,50 en diciembre, y en la de oveja, cuya grasa y proteína varían juntas, se mantiene entre 1,29 y 1,35. Los datos de recepción dan la proteína total y no la caseína, de modo que la relación MG/MP es una aproximación de la relación MG/caseína, porque la fracción caseica del nitrógeno total varía [@Walstra2006, p. 583]. Sus consecuencias para la estandarización se tratan en [La preparación de la leche para quesería](#sec-preparacion-leche).
+
+La lactosa también varía a lo largo del año. Como la leche es isotónica con la sangre, cuando la lactación está avanzada o hay mastitis pasan más sales de la sangre a la leche y la lactosa baja [@Walstra2006, p. 104]. En la leche de vaca, con partos repartidos a lo largo del año, la lactosa varía poco (4,83–4,93 %). En la de oveja y la de cabra baja en la segunda mitad de la campaña, cuando desciende la recepción de leche, hasta un mínimo de 4,57 % en octubre en la oveja y de 4,58 % en julio en la cabra, un comportamiento compatible con el efecto de la lactación avanzada.
+
+![Variación estacional de la relación grasa/proteína (MG/MP) y de la lactosa en la leche de vaca, oveja y cabra recibida en una quesería. Medias mensuales ponderadas por volumen; relación MG/MP, 2003–2018; lactosa, 2015–2018. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/001/gp_lactosa_especies.svg){#fig-gp-lactosa width=100%}
+
+## Calidad de la leche para quesería {#sec-calidad-leche}
+
+Además de la composición, influyen:
+
+- **La calidad higiénica.** La carga microbiana total y la presencia de microorganismos indeseables, como coliformes, esporulados butíricos o *Pseudomonas* psicrótrofas, cuyas enzimas termorresistentes degradan proteínas y grasa.
+- **Las células somáticas.** Un recuento elevado se asocia a mastitis, a cambios en la composición (menos caseína, más proteasas) y a un menor rendimiento.
+- **Los inhibidores.** Los residuos de antibióticos impiden el crecimiento de los fermentos.
+- **La aptitud a la coagulación.** No todas las leches coagulan igual; influyen la variante genética de la κ-caseína, el contenido de calcio y el pH.
+
 ::: {.callout-note}
 ## Resumen
 La leche es un sistema disperso (emulsión de glóbulos grasos, suspensión coloidal de micelas de caseína y disolución de lactosa y sales) cuya composición, variable con la especie, la raza, la lactación y la alimentación, condiciona todo el proceso quesero y, muy especialmente, el rendimiento a través del contenido en caseína. Sus propiedades fisicoquímicas (masa volumétrica, punto de congelación, pH y acidez) sustentan el control de calidad y la detección de fraudes. La materia grasa se organiza en glóbulos estabilizados por una membrana y evoluciona por lipólisis y oxidación, con repercusión directa en el aroma. Las materias nitrogenadas están dominadas por las caseínas, organizadas en micelas estabilizadas por fosfato cálcico coloidal y por la capa superficial de κ-caseína, cuya desestabilización por ácido o por cuajo funda la coagulación. El equilibrio salino, la lactosa, las vitaminas, las enzimas y los microorganismos completan una materia prima cuya variabilidad el quesero debe conocer y gestionar.
