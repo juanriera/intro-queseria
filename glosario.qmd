@@ -74,6 +74,8 @@
 
 **Maduración.** Conjunto de transformaciones bioquímicas y microbianas que convierten la cuajada fresca en un queso con textura, sabor y aroma característicos. También se utiliza el término **afinado**, sobre todo en entornos relacionados con los quesos franceses.
 
+**Mastitis.** Inflamación de la ubre, generalmente asociada a una infección. Eleva el recuento de células somáticas y empeora la coagulación de la leche. También se denomina mamitis.
+
 **Metilcetonas.** Compuestos volátiles que se forman a partir de los ácidos grasos. Son responsables en gran parte del aroma característico de los quesos azules.
 
 **Micela de caseína.** Agregado coloidal de las caseínas y fosfato cálcico, en suspensión en la fase acuosa de la leche. Su desestabilización da lugar a la coagulación.

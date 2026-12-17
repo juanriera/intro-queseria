@@ -31,9 +31,9 @@ La leche cruda contiene factores que modulan el crecimiento de las bacterias lá
 
 ### Factores que afectan a la coagulación y el desuerado
 
-#### Leches de mamitis
+#### Leches de animales con mastitis
 
-Las leches de mamitis presentan un recuento elevado de células somáticas, un aumento de la actividad de la plasmina y una disminución de la caseína, junto con un desequilibrio salino. El resultado es una coagulación lenta, un gel débil, un desuerado deficiente y una pérdida de rendimiento.
+Las leches de animales con mastitis presentan un recuento elevado de células somáticas, un aumento de la actividad de la plasmina y una disminución de la caseína, junto con un desequilibrio salino. El resultado es una coagulación lenta, un gel débil, un desuerado deficiente y una pérdida de rendimiento.
 
 #### Leches refrigeradas
 
@@ -95,5 +95,5 @@ Los defectos sensoriales derivan sobre todo de una proteólisis o una lipólisis
 ```
 ::: {.callout-note}
 ## Resumen
-Los defectos de los quesos se originan en las distintas etapas de la fabricación. En la coagulación y el desuerado, la leche cruda aporta inhibidores naturales y factores exógenos (antibióticos, bacteriófagos) que perturban la acidificación, mientras que las leches de mamitis y las refrigeradas degradan la aptitud a coagular. En la maduración aparecen defectos de textura, hinchazones precoces por coliformes e hinchazones tardías por *Clostridium tyrobutyricum*, defectos de aspecto y de corteza de origen fúngico o bacteriano, y defectos de sabor como el amargor y el gusto a rancio. El conocimiento de sus causas permite prevenirlos actuando sobre la calidad de la leche, la higiene y el control del proceso.
+Los defectos de los quesos se originan en las distintas etapas de la fabricación. En la coagulación y el desuerado, la leche cruda aporta inhibidores naturales y factores exógenos (antibióticos, bacteriófagos) que perturban la acidificación, mientras que las leches de animales con mastitis y las refrigeradas degradan la aptitud a coagular. En la maduración aparecen defectos de textura, hinchazones precoces por coliformes e hinchazones tardías por *Clostridium tyrobutyricum*, defectos de aspecto y de corteza de origen fúngico o bacteriano, y defectos de sabor como el amargor y el gusto a rancio. El conocimiento de sus causas permite prevenirlos actuando sobre la calidad de la leche, la higiene y el control del proceso.
 :::

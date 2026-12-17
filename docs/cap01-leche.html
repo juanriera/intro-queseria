@@ -96,35 +96,6 @@ div.csl-indent {
   }
 }</script>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 </head>
 
@@ -276,20 +247,14 @@ window.Quarto = {
     <h2 id="toc-title">Tabla de contenidos</h2>
    
   <ul>
-  <li><a href="#fisicoquímica-y-bioquímica-de-la-leche" id="toc-fisicoquímica-y-bioquímica-de-la-leche" class="nav-link active" data-scroll-target="#fisicoquímica-y-bioquímica-de-la-leche">Fisicoquímica y bioquímica de la leche</a>
-  <ul class="collapse">
-  <li><a href="#composición-de-la-leche" id="toc-composición-de-la-leche" class="nav-link" data-scroll-target="#composición-de-la-leche">Composición de la leche</a></li>
-  <li><a href="#algunas-propiedades-fisicoquímicas-de-la-leche" id="toc-algunas-propiedades-fisicoquímicas-de-la-leche" class="nav-link" data-scroll-target="#algunas-propiedades-fisicoquímicas-de-la-leche">Algunas propiedades fisicoquímicas de la leche</a></li>
-  </ul></li>
-  <li><a href="#constituyentes" id="toc-constituyentes" class="nav-link" data-scroll-target="#constituyentes">Constituyentes</a>
-  <ul class="collapse">
-  <li><a href="#lípidos" id="toc-lípidos" class="nav-link" data-scroll-target="#lípidos">Lípidos</a></li>
-  <li><a href="#materias-nitrogenadas" id="toc-materias-nitrogenadas" class="nav-link" data-scroll-target="#materias-nitrogenadas">Materias nitrogenadas</a></li>
-  <li><a href="#minerales-de-la-leche" id="toc-minerales-de-la-leche" class="nav-link" data-scroll-target="#minerales-de-la-leche">Minerales de la leche</a></li>
-  <li><a href="#lactosa" id="toc-lactosa" class="nav-link" data-scroll-target="#lactosa">Lactosa</a></li>
-  <li><a href="#vitaminas" id="toc-vitaminas" class="nav-link" data-scroll-target="#vitaminas">Vitaminas</a></li>
-  <li><a href="#enzimas" id="toc-enzimas" class="nav-link" data-scroll-target="#enzimas">Enzimas</a></li>
-  </ul></li>
+  <li><a href="#composición-de-la-leche" id="toc-composición-de-la-leche" class="nav-link active" data-scroll-target="#composición-de-la-leche">Composición de la leche</a></li>
+  <li><a href="#las-caseínas-y-la-micela" id="toc-las-caseínas-y-la-micela" class="nav-link" data-scroll-target="#las-caseínas-y-la-micela">Las caseínas y la micela</a></li>
+  <li><a href="#el-equilibrio-mineral" id="toc-el-equilibrio-mineral" class="nav-link" data-scroll-target="#el-equilibrio-mineral">El equilibrio mineral</a></li>
+  <li><a href="#las-proteínas-séricas" id="toc-las-proteínas-séricas" class="nav-link" data-scroll-target="#las-proteínas-séricas">Las proteínas séricas</a></li>
+  <li><a href="#la-grasa" id="toc-la-grasa" class="nav-link" data-scroll-target="#la-grasa">La grasa</a></li>
+  <li><a href="#la-lactosa" id="toc-la-lactosa" class="nav-link" data-scroll-target="#la-lactosa">La lactosa</a></li>
+  <li><a href="#propiedades-físicas-y-acidez" id="toc-propiedades-físicas-y-acidez" class="nav-link" data-scroll-target="#propiedades-físicas-y-acidez">Propiedades físicas y acidez</a></li>
+  <li><a href="#vitaminas-y-enzimas" id="toc-vitaminas-y-enzimas" class="nav-link" data-scroll-target="#vitaminas-y-enzimas">Vitaminas y enzimas</a></li>
   <li><a href="#sec-microorganismos-leche" id="toc-sec-microorganismos-leche" class="nav-link" data-scroll-target="#sec-microorganismos-leche">Los microorganismos de la leche</a></li>
   <li><a href="#sec-variacion-estacional" id="toc-sec-variacion-estacional" class="nav-link" data-scroll-target="#sec-variacion-estacional">Variación estacional de la composición</a></li>
   <li><a href="#sec-calidad-leche" id="toc-sec-calidad-leche" class="nav-link" data-scroll-target="#sec-calidad-leche">Calidad de la leche para quesería</a></li>
@@ -335,11 +300,11 @@ window.Quarto = {
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li>La leche como sistema disperso, sus principales constituyentes y proporciones medias.</li>
-<li>La variabilidad de la composición de la leche y su repercusión sobre el rendimiento y la aptitud quesera.</li>
-<li>Las propiedades fisicoquímicas de la leche y su aplicación al control de calidad y a la detección de fraudes.</li>
-<li>La naturaleza y la organización de la materia grasa y de las materias nitrogenadas, con especial atención a la micela de caseína.</li>
-<li>El papel de los minerales, la lactosa, las vitaminas y las enzimas en la transformación quesera.</li>
+<li>Los componentes de la leche, en qué estado se encuentran y cuáles acaban en el queso.</li>
+<li>Las caseínas, que forman la estructura del queso, y la micela en la que se organizan.</li>
+<li>El papel del calcio y del fosfato, y cómo cambia con la acidez.</li>
+<li>La función de las proteínas séricas, la grasa y la lactosa en la elaboración.</li>
+<li>Las propiedades físicas de la leche que se usan para controlar su calidad.</li>
 <li>Los microorganismos de la leche cruda.</li>
 <li>La variación de la composición a lo largo del año y los criterios de calidad de la leche para quesería.</li>
 </ul>
@@ -358,10 +323,81 @@ window.Quarto = {
 <p>La leche es agua con azúcar disuelto, gotitas de grasa y ovillos de proteína. El queso se hace con los ovillos y la grasa. Por eso al quesero le importan más la proteína y la grasa de la leche que los litros, y por eso no todas las leches dan el mismo queso.</p>
 </div>
 </div>
-<p>La leche es la materia prima de toda fabricación quesera, y su composición condiciona el rendimiento, la aptitud a la coagulación, la textura y el aroma del queso. Se trata de un producto biológico intrínsecamente variable: su composición depende de la especie, la raza, el estadio de lactación, la alimentación, la estación y el estado sanitario de la ubre. Conocer esta materia prima y su variabilidad es el punto de partida para dominar cualquier tecnología de transformación. Este capítulo describe la leche de vaca, mayoritaria en la industria, con referencia a las leches de oveja y de cabra, habituales en numerosos quesos asturianos de mezcla.</p>
-<section id="fisicoquímica-y-bioquímica-de-la-leche" class="level2">
-<h2 class="anchored" data-anchor-id="fisicoquímica-y-bioquímica-de-la-leche">Fisicoquímica y bioquímica de la leche</h2>
-<p>Desde el punto de vista fisicoquímico, la leche es un sistema disperso que combina simultáneamente tres estados (<a href="#fig-emulsion" class="quarto-xref">Figura&nbsp;<span>2.1</span></a>). Es una <strong>emulsión</strong> de glóbulos grasos dispersos en la fase acuosa; una <strong>suspensión coloidal</strong> de micelas de caseína asociadas a fosfato cálcico; y una <strong>disolución verdadera</strong> de lactosa, proteínas solubles, sales minerales y compuestos de bajo peso molecular. Cada una de estas fases responde de manera distinta a los tratamientos tecnológicos, y la transformación quesera consiste, en esencia, en desestabilizar de forma controlada la suspensión coloidal para concentrar la grasa y la caseína en el queso, dejando en el lactosuero la lactosa, las sales solubles y las proteínas del suero.</p>
+<p>La leche es la materia prima de toda fabricación quesera, y su composición condiciona el rendimiento, la coagulación, la textura y el aroma del queso. Es un producto biológico variable: depende de la especie, la raza, la fase de lactación, la alimentación, la estación y la salud de la ubre. Este capítulo describe sus componentes por orden de importancia para el quesero. Se centra en la leche de vaca, con referencias a las de oveja y cabra, habituales en numerosos quesos asturianos de mezcla.</p>
+<section id="composición-de-la-leche" class="level2">
+<h2 class="anchored" data-anchor-id="composición-de-la-leche">Composición de la leche</h2>
+<p>La leche de vaca contiene alrededor de un 87 % de agua y un 13 % de extracto seco. La <a href="#tbl-composicion" class="quarto-xref">Tabla&nbsp;<span>2.1</span></a> recoge sus componentes y lo que más interesa al quesero: si acaban en el queso o se van con el suero.</p>
+<div id="tbl-composicion" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[20,20,34,26]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-composicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;2.1: Composición orientativa de la leche de vaca y destino de cada componente en la elaboración del queso.
+</figcaption>
+<div aria-describedby="tbl-composicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 34%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Componente</th>
+<th style="text-align: center;">Contenido habitual (%)</th>
+<th style="text-align: left;">Función en quesería</th>
+<th style="text-align: left;">Dónde acaba</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Agua</td>
+<td style="text-align: center;">86–88</td>
+<td style="text-align: left;">disuelve la lactosa, las sales y las proteínas séricas</td>
+<td style="text-align: left;">la mayor parte, en el suero</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Grasa</td>
+<td style="text-align: center;">3,5–4,5</td>
+<td style="text-align: left;">rellena la red de caseína; aporta aroma y untuosidad</td>
+<td style="text-align: left;">la mayor parte, en el queso</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Proteínas</td>
+<td style="text-align: center;">3,1–3,6</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">· caseínas</td>
+<td style="text-align: center;">≈ 80 % de la proteína</td>
+<td style="text-align: left;">forman la red del queso</td>
+<td style="text-align: left;">en el queso</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">· proteínas séricas</td>
+<td style="text-align: center;">≈ 20 % de la proteína</td>
+<td style="text-align: left;">no coagulan con el cuajo</td>
+<td style="text-align: left;">la mayor parte, en el suero</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Lactosa</td>
+<td style="text-align: center;">4,6–4,9</td>
+<td style="text-align: left;">alimento de las bacterias lácticas</td>
+<td style="text-align: left;">la mayor parte, en el suero; el resto fermenta</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Minerales (cenizas)</td>
+<td style="text-align: center;">0,7–0,8</td>
+<td style="text-align: left;">el calcio y el fosfato dan cohesión a la red</td>
+<td style="text-align: left;">entre el queso y el suero, según el pH</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>La idea central es sencilla: <strong>la caseína es la estructura del queso y la grasa, su relleno principal</strong>. El queso es una red de caseína que atrapa grasa y agua.</p>
+<p>Estos componentes se encuentran en la leche en tres estados a la vez (<a href="#fig-emulsion" class="quarto-xref">Figura&nbsp;<span>2.1</span></a>). La grasa forma una <strong>emulsión</strong> de glóbulos; las caseínas, una <strong>suspensión coloidal</strong> de micelas; y la lactosa, las sales y las proteínas séricas, una <strong>disolución</strong>. Cada parte se comporta de forma distinta: las micelas coagulan y forman la red, la grasa queda atrapada en ella y lo disuelto se va con el suero, salvo lo que contiene el agua que retiene el queso.</p>
 <div id="fig-emulsion" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-emulsion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -372,67 +408,8 @@ Figura&nbsp;2.1: La leche como emulsión, suspensión coloidal y disolución. El
 </figcaption>
 </figure>
 </div>
-<section id="composición-de-la-leche" class="level3">
-<h3 class="anchored" data-anchor-id="composición-de-la-leche">Composición de la leche</h3>
-<p>La leche de vaca contiene alrededor de un 87 % de agua y un 13 % de extracto seco total. Los constituyentes mayoritarios del extracto seco son la lactosa, la materia grasa y las materias nitrogenadas, acompañados de una fracción menor de minerales, además de vitaminas y enzimas en cantidades traza. La <a href="#tbl-composicion" class="quarto-xref">Tabla&nbsp;<span>2.1</span></a> recoge los valores medios orientativos.</p>
-<div id="tbl-composicion" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-composicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;2.1: Composición media orientativa de la leche de vaca.
-</figcaption>
-<div aria-describedby="tbl-composicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 24%">
-<col style="width: 26%">
-<col style="width: 48%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;"><strong>Componente</strong></th>
-<th style="text-align: center;"><strong>% Promedio (Rango habitual)</strong></th>
-<th style="text-align: left;"><strong>Descripción y papel tecnológico</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Agua</strong></td>
-<td style="text-align: center;"><strong>87,3%</strong> (86% – 88%)</td>
-<td style="text-align: left;">Medio dispersante donde se encuentran disueltos los elementos hidrosolubles y emulsionados los lípidos.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Lactosa</strong></td>
-<td style="text-align: center;"><strong>4,8%</strong> (4,6% – 4,9%)</td>
-<td style="text-align: left;">El principal hidrato de carbono (azúcar de la leche). Es el sustrato fermentativo esencial para las bacterias lácticas (acidificación).</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Grasa (lípidos)</strong></td>
-<td style="text-align: center;"><strong>3,7%</strong> (3,5% – 4,5%)</td>
-<td style="text-align: left;">Mayoritariamente triglicéridos. Es el componente más variable según la alimentación y la raza, clave para el rendimiento quesero.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Proteínas totales</strong></td>
-<td style="text-align: center;"><strong>3,3%</strong> (3,1% – 3,6%)</td>
-<td style="text-align: left;">Divididas en dos grandes grupos: caseínas (~80%, insolubles, coagulables por cuajo o ácido) y proteínas del suero (~20%, solubles).</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Sales minerales (cenizas)</strong></td>
-<td style="text-align: center;"><strong>0,7%</strong> (0,7% – 0,8%)</td>
-<td style="text-align: left;">Compuestos inorgánicos esenciales, destacando los fosfatos, citratos, calcio y magnesio (con un papel crítico en la micela de caseína y el proceso de coagulación enzimática).</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Otros / Compuestos menores</strong></td>
-<td style="text-align: center;"><strong>0,1%</strong></td>
-<td style="text-align: left;">Incluye vitaminas hidrosolubles y liposolubles, enzimas naturales, ácidos orgánicos y gases disueltos.</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p>El <strong>extracto seco magro</strong> (ESM) o <strong>extracto seco desgrasado</strong> (ESD), se calcula descontando la grasa al extracto seco total. Dos relaciones tienen un interés tecnológico particular: el contenido en proteína, que determina de forma directa el rendimiento quesero, y la <strong>relación materia grasa/proteína</strong>, que orienta hacia el tipo de queso y se ajusta durante la estandarización de la leche.</p>
-<p>La composición no es constante. Varía a lo largo de la lactación: el calostro de los primeros días y la leche de final de lactación se apartan claramente de la composición media; la alimentación y la raza modifican sobre todo el contenido y el perfil de la grasa; y las mamitis, además de elevar el recuento de células somáticas, alteran el equilibrio salino y degradan la aptitud a la coagulación. Por ello, en la práctica quesera se trabaja con rangos y no con valores fijos.</p>
-<p>La composición varía además de forma acusada entre especies, con consecuencias directas sobre el rendimiento: la leche de oveja, mucho más rica en grasa y en caseína, rinde bastante más queso por litro que la de vaca, mientras que la de cabra presenta particularidades en la fracción proteica y en el tamaño del glóbulo graso (<a href="#tbl-especies" class="quarto-xref">Tabla&nbsp;<span>2.2</span></a>).</p>
+<p>Además del extracto seco total, en quesería se utiliza el <strong>extracto seco magro</strong> (ESM), que es el extracto seco sin la grasa. También importa la <strong>relación entre la grasa y la proteína</strong>, que orienta hacia un tipo de queso u otro y se ajusta en la preparación de la leche.</p>
+<p>La composición cambia mucho de una especie a otra (<a href="#tbl-especies" class="quarto-xref">Tabla&nbsp;<span>2.2</span></a>). La leche de oveja, más rica en grasa y en caseína, rinde bastante más queso por litro que la de vaca. La de cabra se parece más a la de vaca, pero varía mucho más.</p>
 <div id="tbl-especies" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-especies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -484,43 +461,109 @@ Tabla&nbsp;2.2: Intervalos de composición de la leche según la especie. Fuente
 </div>
 </figure>
 </div>
+<p>También cambia dentro de la misma especie. El calostro de los primeros días y la leche del final de la lactación se apartan mucho de la composición media, y la raza y la alimentación modifican sobre todo la grasa. La <strong>mastitis</strong>, también denominada mamitis, es la inflamación de la glándula mamaria, generalmente asociada a una infección: eleva el recuento de células somáticas, altera el equilibrio de las sales y empeora la coagulación. Por todo ello el quesero trabaja con intervalos y no con valores fijos.</p>
 </section>
-<section id="algunas-propiedades-fisicoquímicas-de-la-leche" class="level3">
-<h3 class="anchored" data-anchor-id="algunas-propiedades-fisicoquímicas-de-la-leche">Algunas propiedades fisicoquímicas de la leche</h3>
-<p>Las propiedades fisicoquímicas de la leche derivan de su composición y constituyen la base de numerosos controles de recepción y de calidad.</p>
-<section id="masa-volumétrica-a-20-c" class="level4">
-<h4 class="anchored" data-anchor-id="masa-volumétrica-a-20-c">Masa volumétrica a 20 °C</h4>
-<p>La masa volumétrica de la leche entera se sitúa en torno a 1,029 g/mL a 20 °C. Resulta del equilibrio entre la materia grasa, menos densa que el agua, y el extracto seco magro, más denso; por esta razón la leche desnatada presenta una masa volumétrica superior a la de la leche entera. Se mide de forma rápida con el lactodensímetro y, combinada con el contenido graso, permite estimar el extracto seco. Su interpretación exige cautela, ya que un aguado (que la reduce) y un desnatado (que la eleva) pueden compensarse y enmascararse mutuamente.</p>
+<section id="las-caseínas-y-la-micela" class="level2">
+<h2 class="anchored" data-anchor-id="las-caseínas-y-la-micela">Las caseínas y la micela</h2>
+<p>Las caseínas son la parte de la proteína que forma el queso. Hay cuatro principales (<a href="#tbl-caseinas" class="quarto-xref">Tabla&nbsp;<span>2.3</span></a>), y tienen dos rasgos en común: precipitan a pH 4,6, su <strong>punto isoeléctrico</strong>, y se unen al calcio a través de sus grupos fosfato.</p>
+<div id="tbl-caseinas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-caseinas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;2.3: Proporción orientativa de las caseínas de la leche de vaca.
+</figcaption>
+<div aria-describedby="tbl-caseinas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Caseína</th>
+<th style="text-align: center;">Proporción del total (%)</th>
+<th style="text-align: left;">Característica</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">αs1-caseína</td>
+<td style="text-align: center;">≈ 38</td>
+<td style="text-align: left;">sensible al calcio</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">αs2-caseína</td>
+<td style="text-align: center;">≈ 10</td>
+<td style="text-align: left;">sensible al calcio</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">β-caseína</td>
+<td style="text-align: center;">≈ 36</td>
+<td style="text-align: left;">sensible al calcio</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">κ-caseína</td>
+<td style="text-align: center;">≈ 13</td>
+<td style="text-align: left;">insensible al calcio; estabiliza la micela</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Otras</td>
+<td style="text-align: center;">≈ 3</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>En la leche no están sueltas, sino agrupadas en <strong>micelas</strong>, partículas formadas por miles de moléculas. Su estructura se ha explicado con varios modelos; el más aceptado hoy es el de los nanoagregados de fosfato cálcico (<a href="#fig-micela" class="quarto-xref">Figura&nbsp;<span>2.2</span></a>). Dos rasgos son decisivos para la quesería:</p>
+<ul>
+<li><strong>La κ-caseína está en la superficie.</strong> Sobresale como una capa pilosa que mantiene separadas las micelas. El cuajo corta esa capa y libera un fragmento, el caseinomacropéptido; las micelas, sin protección, se unen y la leche coagula.</li>
+<li><strong>El fosfato cálcico actúa como cemento.</strong> Mantiene unidas las caseínas en el interior de la micela. Cuando la leche se acidifica, ese cemento se disuelve y la micela pierde cohesión.</li>
+</ul>
+<div id="fig-micela" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-micela-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/001/micela_caseina.svg" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-micela-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;2.2: Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Elaboración propia a partir de Dalgleish <span class="citation" data-cites="Dalgleish2011">(<a href="referencias.html#ref-Dalgleish2011" role="doc-biblioref">Dalgleish 2011</a>)</span>.
+</figcaption>
+</figure>
+</div>
+<p>De estos dos rasgos nacen las dos formas de cuajar la leche, con cuajo y con ácido, que se estudian en el capítulo de la coagulación (<a href="cap04-coagulacion.html" class="quarto-xref"><span>Capítulo 5</span></a>).</p>
 </section>
-<section id="viscosidad-a-20-c" class="level4">
-<h4 class="anchored" data-anchor-id="viscosidad-a-20-c">Viscosidad a 20 °C</h4>
-<p>La viscosidad de la leche es del orden de 2 mPa·s a 20 °C, aproximadamente el doble que la del agua. Depende sobre todo del estado de la materia grasa y de las proteínas, y aumenta con la concentración del extracto seco y con los tratamientos que modifican el tamaño o la hidratación de las micelas, como la concentración por membranas o los tratamientos térmicos intensos.</p>
+<section id="el-equilibrio-mineral" class="level2">
+<h2 class="anchored" data-anchor-id="el-equilibrio-mineral">El equilibrio mineral</h2>
+<p>Las sales de la leche no están todas disueltas. Casi todo el sodio, el potasio, el cloruro y el citrato lo están, pero alrededor de dos tercios del calcio y la mitad del fosfato se encuentran en las micelas, donde forman el <strong>fosfato cálcico coloidal</strong>. Entre las dos partes hay un equilibrio, y cualquier cambio en las condiciones lo desplaza (<a href="#fig-equilibrio-mineral" class="quarto-xref">Figura&nbsp;<span>2.3</span></a>):</p>
+<ul>
+<li><strong>La acidificación</strong>, el factor más importante en quesería, saca el calcio y el fosfato de la micela y los disuelve.</li>
+<li><strong>El frío</strong> también los disuelve en parte. Por eso una leche refrigerada coagula peor.</li>
+<li><strong>El calentamiento</strong> hace lo contrario: reduce el calcio disuelto.</li>
+<li><strong>La adición de cloruro cálcico</strong> aumenta el calcio de la leche y mejora la coagulación, por lo que es habitual en las leches pasteurizadas.</li>
+</ul>
+<div id="fig-equilibrio-mineral" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-equilibrio-mineral-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/001/equilibrio_mineral.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-equilibrio-mineral-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;2.3: Equilibrio mineral de la leche entre la fase soluble y la fase coloidal y factores que lo desplazan. Elaboración propia a partir de Walstra et al. <span class="citation" data-cites="Walstra2006">(<a href="referencias.html#ref-Walstra2006" role="doc-biblioref">Walstra et&nbsp;al. 2006</a>)</span>.
+</figcaption>
+</figure>
+</div>
+<p>Este equilibrio tiene una consecuencia que reaparecerá en todo el libro: <strong>el pH al que la cuajada pierde el suero determina cuánto calcio conserva el queso</strong>. Si el suero sale antes de que la cuajada se acidifique, el calcio se queda y la pasta es elástica, como en el Emmental. Si la leche se acidifica primero, el calcio se va con el suero y la pasta es frágil, como en un queso fresco láctico.</p>
 </section>
-<section id="punto-de-congelación" class="level4">
-<h4 class="anchored" data-anchor-id="punto-de-congelación">Punto de congelación</h4>
-<p>El punto de congelación, o punto crioscópico, es una constante fisicoquímica notablemente estable, entre −0,51 y −0,55 °C, determinada por los constituyentes disueltos, fundamentalmente la lactosa y las sales. Su estabilidad lo convierte en el criterio de referencia para detectar la adición fraudulenta de agua: la incorporación de agua eleva el punto de congelación acercándolo al del agua pura (0 °C). Se mide con el crioscopio y es un control habitual en la recepción de la leche.</p>
+<section id="las-proteínas-séricas" class="level2">
+<h2 class="anchored" data-anchor-id="las-proteínas-séricas">Las proteínas séricas</h2>
+<p>Las proteínas séricas no precipitan a pH 4,6 ni coagulan con el cuajo, de modo que en la elaboración tradicional se van casi por completo con el suero. Las principales son la <strong>β-lactoglobulina</strong> y la <strong>α-lactalbúmina</strong>.</p>
+<p>A diferencia de las caseínas, son sensibles al calor. Cuando la leche se calienta en exceso, se desnaturalizan y se unen a la κ-caseína de las micelas. El efecto es doble: aumenta el rendimiento, porque quedan retenidas en la cuajada, pero la leche coagula peor y la cuajada desuera con más dificultad. Por eso la leche destinada a quesos de cuajo no suele calentarse más que en la pasteurización.</p>
+<p>La leche contiene además un 5 % de nitrógeno que no forma parte de las proteínas (urea, aminoácidos libres y otros compuestos pequeños) y que sirve de alimento a los microorganismos. Si se cuenta todo el nitrógeno, las caseínas suponen el 78 %; si se cuenta solo la proteína, algo más del 80 %. Por eso se encuentran las dos cifras en los libros.</p>
 </section>
-<section id="ph-y-acidez" class="level4">
-<h4 class="anchored" data-anchor-id="ph-y-acidez">pH y acidez</h4>
-<p>El pH de la leche fresca de vaca se encuentra entre 6,6 y 6,8 a 20 °C, con una media de 6,7. La <strong>acidez titulable</strong> natural, de unos 15 °Dornic de media (entre 13 y 19), no procede del ácido láctico (ausente en la leche recién ordeñada) sino de las caseínas, los fosfatos, los citratos y el dióxido de carbono disuelto, que confieren a la leche su capacidad tampón. Conviene distinguir la acidez titulable, que mide la cantidad total de grupos ácidos, del pH, que mide la concentración de protones libres: ambos evolucionan de forma acoplada durante la fermentación láctica, cuando las bacterias transforman la lactosa en ácido láctico, incrementan la acidez y descienden el pH hasta desestabilizar las micelas. El poder tampón de la leche explica que el descenso de pH no sea proporcional al ácido producido.</p>
-</section>
-<section id="estado-del-agua" class="level4">
-<h4 class="anchored" data-anchor-id="estado-del-agua">Estado del agua</h4>
-<p>La mayor parte del agua de la leche es <strong>agua libre</strong>, que actúa como disolvente de la lactosa, las sales y las proteínas solubles y constituye el medio de las reacciones bioquímicas. Una pequeña fracción es <strong>agua ligada</strong>, retenida por enlaces de hidrógeno a las proteínas y a la lactosa, y no disponible como disolvente. Esta distinción es determinante para la <strong>actividad de agua</strong> del queso, parámetro que gobierna el crecimiento microbiano y la conservación, y que se reduce a lo largo del desuerado, el salado y la maduración.</p>
-</section>
-</section>
-</section>
-<section id="constituyentes" class="level2">
-<h2 class="anchored" data-anchor-id="constituyentes">Constituyentes</h2>
-<section id="lípidos" class="level3">
-<h3 class="anchored" data-anchor-id="lípidos">Lípidos</h3>
-<section id="composición-de-la-materia-grasa" class="level4">
-<h4 class="anchored" data-anchor-id="composición-de-la-materia-grasa">Composición de la materia grasa</h4>
-<p>La materia grasa está formada en casi un 99 % por glicéridos, sobre todo triglicéridos, acompañados de fosfolípidos, colesterol, ácidos grasos libres y vitaminas liposolubles. Su rasgo distintivo, propio de la leche de rumiantes, es la amplia diversidad de ácidos grasos, que abarca desde cadenas cortas hasta cadenas largas. Predominan los ácidos grasos saturados, con el palmítico (C16:0) como mayoritario, seguido del esteárico (C18:0) y el mirístico (C14:0). Entre los insaturados destaca el oleico (C18:1). Los <strong>ácidos grasos de cadena corta</strong>, como el butírico (C4:0) y el caproico (C6:0), aunque minoritarios en masa, tienen una gran repercusión sensorial: su liberación durante la maduración genera notas de aroma características de muchos quesos. La <a href="#tbl-acidos-grasos" class="quarto-xref">Tabla&nbsp;<span>2.3</span></a> resume el perfil orientativo.</p>
+<section id="la-grasa" class="level2">
+<h2 class="anchored" data-anchor-id="la-grasa">La grasa</h2>
+<p>La grasa está formada en casi un 99 % por glicéridos, sobre todo triglicéridos, y se presenta en <strong>glóbulos</strong> de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm. Al coagular la leche, los glóbulos quedan atrapados en la red de caseína.</p>
+<p>Cada glóbulo está rodeado por una <strong>membrana</strong> que lo mantiene separado de los demás y lo protege de las lipasas, las enzimas que descomponen la grasa. Si el bombeo o la agitación la dañan, se pierde más grasa en el suero y comienza la <strong>lipólisis</strong>, la liberación de ácidos grasos. En algunas leches, la lipólisis puede iniciarse también de forma espontánea, al enfriarlas después del ordeño. Es un proceso con dos caras: controlada durante la maduración, aporta aroma; excesiva o prematura, da sabor rancio. En los quesos frescos de cabra, por ejemplo, los defectos de olor y sabor aumentan con la lipólisis de la leche de partida.</p>
+<p>En la grasa de vaca predominan los ácidos grasos saturados de cadena larga (<a href="#tbl-acidos-grasos" class="quarto-xref">Tabla&nbsp;<span>2.4</span></a>). Los de <strong>cadena corta</strong>, como el butírico y el caproico, son minoritarios, pero cuando se liberan influyen mucho en el aroma. La leche de cabra es más rica en caprílico y en cáprico, que contribuyen a su sabor característico.</p>
 <div id="tbl-acidos-grasos" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-acidos-grasos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;2.3: Perfil orientativo de los principales ácidos grasos de la grasa láctea de vaca. Fuente: Tetra Pak <span class="citation" data-cites="tetrapak2025">(<a href="referencias.html#ref-tetrapak2025" role="doc-biblioref">Tetra Pak 2025</a>, tabla 2.4)</span>.
+Tabla&nbsp;2.4: Perfil orientativo de los principales ácidos grasos de la grasa láctea de vaca. Fuente: Tetra Pak <span class="citation" data-cites="tetrapak2025">(<a href="referencias.html#ref-tetrapak2025" role="doc-biblioref">Tetra Pak 2025</a>, tabla 2.4)</span>.
 </figcaption>
 <div aria-describedby="tbl-acidos-grasos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -536,6 +579,16 @@ Tabla&nbsp;2.3: Perfil orientativo de los principales ácidos grasos de la grasa
 <td style="text-align: left;">Butírico</td>
 <td style="text-align: center;">C4:0</td>
 <td style="text-align: center;">3,1–4,4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Caproico</td>
+<td style="text-align: center;">C6:0</td>
+<td style="text-align: center;">1,8–2,7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Caprílico</td>
+<td style="text-align: center;">C8:0</td>
+<td style="text-align: center;">1,0–1,7</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Cáprico</td>
@@ -577,156 +630,67 @@ Tabla&nbsp;2.3: Perfil orientativo de los principales ácidos grasos de la grasa
 </div>
 </figure>
 </div>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 30%">
-<col style="width: 38%">
-<col style="width: 30%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Tipo de ácido graso</th>
-<th style="text-align: center;">Porcentaje aproximado</th>
-<th style="text-align: left;">Ejemplos principales</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Saturados (AGS)</td>
-<td style="text-align: center;">65–72 %</td>
-<td style="text-align: left;">Ácido butírico, palmítico, esteárico</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Monoinsaturados (AGM)</td>
-<td style="text-align: center;">~25 %</td>
-<td style="text-align: left;">Ácido oleico (C18:1)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Poliinsaturados (AGP)</td>
-<td style="text-align: center;">2–3 %</td>
-<td style="text-align: left;">Ácido linoleico (omega-6) y alfa-linolénico (omega-3)</td>
-</tr>
-</tbody>
-</table>
-<p>Estos porcentajes varían ligeramente en función del sistema de producción:</p>
-<ul>
-<li>Sistemas intensivos (piensos/concentrados): tienden a elevar ligeramente el porcentaje de grasas saturadas y a reducir los poliinsaturados.</li>
-<li>Sistemas en pastoreo o con aportes de forraje fresco: incrementan de forma notable los ácidos grasos poliinsaturados, los omega-3 y los isómeros del ácido linoleico conjugado (CLA), reduciendo un par de puntos porcentuales la fracción saturada.</li>
-</ul>
 </section>
-<section id="estructura-del-glóbulo-graso" class="level4">
-<h4 class="anchored" data-anchor-id="estructura-del-glóbulo-graso">Estructura del glóbulo graso</h4>
-<p>La materia grasa se presenta en forma de <strong>glóbulos grasos</strong> dispersos en la fase acuosa, con diámetros de 0,1 a 20 µm y un valor medio de 3 a 4 µm. Cada glóbulo está constituido por un núcleo de triglicéridos rodeado por la <strong>membrana del glóbulo graso</strong>, una envoltura compleja formada por fosfolípidos, proteínas, glicoproteínas, enzimas y colesterol procedente de la membrana de la célula secretora. Esta membrana estabiliza la emulsión, evita la coalescencia de los glóbulos y protege la grasa frente a la acción de las lipasas. Su integridad es, por tanto, un factor de conservación: cualquier tratamiento mecánico que la dañe (bombeos, agitación excesiva) expone los triglicéridos a la hidrólisis y favorece la lipólisis.</p>
+<section id="la-lactosa" class="level2">
+<h2 class="anchored" data-anchor-id="la-lactosa">La lactosa</h2>
+<p>La lactosa es el azúcar de la leche y <strong>el alimento de las bacterias lácticas</strong>, que la transforman en ácido láctico. De ella depende, por tanto, la acidificación.</p>
+<p>Está disuelta en el agua, y la mayor parte se va con el suero. La que queda en la cuajada, con el agua que esta retiene, fermenta en las primeras horas o días y condiciona el pH del queso: cuanta más lactosa conserva la cuajada, más ácido pueden producir los fermentos. El quesero regula esa cantidad con el desuerado y, en algunas tecnologías, con el <strong>deslactosado</strong>, que sustituye una parte del suero por agua.</p>
 </section>
-<section id="evolución-bioquímica-química-y-física-de-la-materia-grasa" class="level4">
-<h4 class="anchored" data-anchor-id="evolución-bioquímica-química-y-física-de-la-materia-grasa">Evolución bioquímica, química y física de la materia grasa</h4>
-<p>La materia grasa evoluciona por tres vías principales. La <strong>lipólisis</strong>, hidrólisis de los triglicéridos por las lipasas, libera ácidos grasos; controlada, contribuye al aroma durante la maduración, pero cuando es excesiva o prematura provoca enranciamiento. En los quesos frescos de cabra, por ejemplo, los defectos de olor y sabor aumentan con el nivel de lipólisis de la leche de partida. La <strong>autooxidación</strong> de los ácidos grasos insaturados, catalizada por la luz, el oxígeno y ciertos metales, genera compuestos responsables de sabores oxidados y metálicos. Por último, el comportamiento físico depende de la <strong>cristalización</strong> de los triglicéridos, que presentan polimorfismo y funden en un intervalo amplio de temperaturas, y del <strong>cremado</strong>, ascenso de los glóbulos por diferencia de densidad que se aprovecha en el desnatado tradicional y se evita mediante la homogeneización.</p>
-</section>
-</section>
-<section id="materias-nitrogenadas" class="level3">
-<h3 class="anchored" data-anchor-id="materias-nitrogenadas">Materias nitrogenadas</h3>
-<p>Las materias nitrogenadas se reparten en nitrógeno proteico (caseínas y proteínas solubles) y nitrógeno no proteico. Las caseínas representan alrededor del 78 % del nitrógeno total, las proteínas solubles cerca del 17 % y las materias nitrogenadas no proteicas (NPN) en torno al 5 %. Referidas solo a la proteína, sin el nitrógeno no proteico, las caseínas suponen algo más del 80 % (<a href="#tbl-composicion" class="quarto-xref">Tabla&nbsp;<span>2.1</span></a>). Esta distribución tiene consecuencias directas sobre el rendimiento, ya que solo las caseínas se retienen en el queso durante la coagulación enzimática.</p>
-<section id="caseínas" class="level4">
-<h4 class="anchored" data-anchor-id="caseínas">Caseínas</h4>
-<p>Las caseínas son fosfoproteínas caracterizadas por precipitar a pH 4,6 (punto isoeléctrico) y por su capacidad de asociarse al calcio a través de sus grupos fosfato. Comprenden cuatro fracciones principales, cuya proporción se recoge en la <a href="#tbl-caseinas" class="quarto-xref">Tabla&nbsp;<span>2.4</span></a>.</p>
-<div id="tbl-caseinas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<section id="propiedades-físicas-y-acidez" class="level2">
+<h2 class="anchored" data-anchor-id="propiedades-físicas-y-acidez">Propiedades físicas y acidez</h2>
+<p>Algunas propiedades de la leche se miden en la recepción para comprobar su calidad y detectar fraudes (<a href="#tbl-propiedades" class="quarto-xref">Tabla&nbsp;<span>2.5</span></a>).</p>
+<div id="tbl-propiedades" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[26,28,46]">
 <figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-caseinas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;2.4: Proporción orientativa y comportamiento de las fracciones de caseína.
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-propiedades-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;2.5: Propiedades físicas de la leche de vaca y su utilidad.
 </figcaption>
-<div aria-describedby="tbl-caseinas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div aria-describedby="tbl-propiedades-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 40%">
-<col style="width: 30%">
-<col style="width: 30%">
+<col style="width: 26%">
+<col style="width: 28%">
+<col style="width: 46%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Fracción</th>
-<th>Proporción de la caseína total (%)</th>
-<th>Sensibilidad al calcio</th>
+<th style="text-align: left;">Propiedad</th>
+<th style="text-align: center;">Valor habitual</th>
+<th style="text-align: left;">Para qué sirve</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">αs1-caseína</td>
-<td>~38</td>
-<td>alta</td>
+<td style="text-align: left;">pH a 20 °C</td>
+<td style="text-align: center;">6,6–6,8 (media 6,7)</td>
+<td style="text-align: left;">un valor más bajo indica que la leche se ha acidificado</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">αs2-caseína</td>
-<td>~10</td>
-<td>alta</td>
+<td style="text-align: left;">Acidez titulable</td>
+<td style="text-align: center;">13–19 °D (media 15)</td>
+<td style="text-align: left;">seguir la producción de ácido</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">β-caseína</td>
-<td>~36</td>
-<td>media</td>
+<td style="text-align: left;">Punto de congelación</td>
+<td style="text-align: center;">−0,51 a −0,55 °C</td>
+<td style="text-align: left;">detectar el aguado: el agua añadida lo acerca a 0 °C</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">κ-caseína</td>
-<td>~13</td>
-<td>baja</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Otras fracciones(<span class="math inline">\(\gamma\)</span>-caseína y otros)</td>
-<td>~3</td>
-<td>-</td>
+<td style="text-align: left;">Masa volumétrica a 20 °C</td>
+<td style="text-align: center;">unos 1,029 g/mL</td>
+<td style="text-align: left;">detectar el aguado, que la reduce, o el desnatado, que la aumenta</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
-<p>Las caseínas no se encuentran libres, sino organizadas en <strong>micelas</strong>, agregados coloidales de gran tamaño estabilizados por el <strong>fosfato cálcico coloidal</strong>, que actúa como cemento entre las fracciones sensibles al calcio (αs1, αs2 y β). La <strong>κ-caseína</strong>, insensible al calcio, se dispone preferentemente en la superficie de la micela y forma una capa que sobresale hacia la fase acuosa, asegurando la estabilidad de la suspensión por repulsión estérica y electrostática. La representación exacta de la organización interna de la micela ha evolucionado desde el modelo clásico de submicelas hacia modelos de nanoagregados de fosfato cálcico (<a href="#fig-micela" class="quarto-xref">Figura&nbsp;<span>2.2</span></a>) y de red abierta; en todos ellos, la superficie de κ-caseína y el fosfato cálcico interno son los elementos determinantes de la estabilidad.</p>
-<div id="fig-micela" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-micela-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="imagenes/001/micela_caseina.svg" class="img-fluid figure-img" style="width:90.0%">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-micela-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;2.2: Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Elaboración propia a partir de Dalgleish <span class="citation" data-cites="Dalgleish2011">(<a href="referencias.html#ref-Dalgleish2011" role="doc-biblioref">Dalgleish 2011</a>)</span>.
-</figcaption>
-</figure>
-</div>
-<p>Esta organización es la base de los dos mecanismos de coagulación. La <strong>acidificación</strong> solubiliza progresivamente el fosfato cálcico coloidal y neutraliza las cargas hasta desestabilizar la micela en las proximidades del punto isoeléctrico. La <strong>coagulación enzimática</strong> se produce por la hidrólisis específica de la κ-caseína por el cuajo, que libera el caseinomacropéptido (CMP) a la fase acuosa, suprime la capa estabilizadora y permite la agregación de las micelas desprovistas de su protección superficial. Ambos mecanismos, y sus combinaciones, se desarrollan en el capítulo dedicado a la coagulación.</p>
+<p>El aguado y el desnatado tienen efectos opuestos sobre la masa volumétrica y pueden enmascararse si se hacen a la vez; el punto de congelación es más fiable para detectar el agua.</p>
+<p>El <strong>pH</strong> y la <strong>acidez titulable</strong> no miden lo mismo. El pH indica la concentración de protones libres; la acidez titulable, la cantidad de base necesaria para neutralizar la leche. La leche recién ordeñada ya tiene unos 15 °D sin contener ácido láctico: se deben a las caseínas, los fosfatos y los citratos, que le dan su <strong>capacidad tampón</strong>, es decir, su resistencia a los cambios de pH. Por eso, al principio de la fermentación, se produce bastante ácido sin que el pH baje mucho. Para el quesero, el pH es el dato más útil, porque determina el estado de la caseína y del calcio.</p>
 </section>
-<section id="proteínas-solubles" class="level4">
-<h4 class="anchored" data-anchor-id="proteínas-solubles">Proteínas solubles</h4>
-<p>Las proteínas solubles, o proteínas del suero, no precipitan a pH 4,6 y permanecen en el lactosuero tras la coagulación enzimática. Las mayoritarias son la <strong>β-lactoglobulina</strong> y la <strong>α-lactalbúmina</strong>, acompañadas de seroalbúmina, inmunoglobulinas y proteosas-peptonas. A diferencia de las caseínas, poseen una estructura globular sensible al calor: los tratamientos térmicos intensos las desnaturalizan y provocan su asociación a la κ-caseína, lo que modifica la aptitud de la leche a la coagulación y al desuerado, aumentando la retención de agua. Tienen un elevado valor nutricional y se recuperan del lactosuero en forma de concentrados y aislados proteicos.</p>
-</section>
-<section id="materias-nitrogenadas-no-proteicas-npn" class="level4">
-<h4 class="anchored" data-anchor-id="materias-nitrogenadas-no-proteicas-npn">Materias nitrogenadas no proteicas (NPN)</h4>
-<p>Las materias nitrogenadas no proteicas agrupan compuestos de bajo peso molecular (urea, aminoácidos libres, péptidos, creatina y ácido úrico) que no forman parte de las proteínas. Aunque minoritarias, aportan nitrógeno asimilable que sostiene el crecimiento de la flora microbiana durante la fabricación y la maduración. El contenido en urea, además, es un indicador del equilibrio alimentario del ganado.</p>
-</section>
-</section>
-<section id="minerales-de-la-leche" class="level3">
-<h3 class="anchored" data-anchor-id="minerales-de-la-leche">Minerales de la leche</h3>
-<p>Los minerales principales son el calcio, el fósforo, el magnesio, el sodio, el potasio, los cloruros y los citratos. Su interés tecnológico reside menos en su cantidad total que en su reparto entre una <strong>fase soluble</strong> difusible y una <strong>fase coloidal</strong> asociada a las micelas de caseína (<a href="#fig-equilibrio-mineral" class="quarto-xref">Figura&nbsp;<span>2.3</span></a>). El calcio y el fosfato se distribuyen entre ambas fases en un equilibrio dinámico, sensible al pH y a la temperatura: la acidificación desplaza el calcio coloidal hacia la fase soluble, mientras que el enfriamiento solubiliza parte del fosfato cálcico y el calentamiento lo reintegra a la micela. El fosfato cálcico coloidal mantiene la integridad micelar y condiciona directamente la firmeza del gel y la aptitud a la coagulación, hasta el punto de que la adición de cloruro cálcico es una práctica corriente para restaurar la aptitud de las leches pasteurizadas. El equilibrio salino es, en consecuencia, un factor tecnológico de primer orden.</p>
-<div id="fig-equilibrio-mineral" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-equilibrio-mineral-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="imagenes/001/equilibrio_mineral.svg" class="img-fluid figure-img" style="width:100.0%">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-equilibrio-mineral-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;2.3: Equilibrio mineral de la leche entre la fase soluble y la fase coloidal y factores que lo desplazan. Elaboración propia a partir de Walstra et al. <span class="citation" data-cites="Walstra2006">(<a href="referencias.html#ref-Walstra2006" role="doc-biblioref">Walstra et&nbsp;al. 2006</a>)</span>.
-</figcaption>
-</figure>
-</div>
-</section>
-<section id="lactosa" class="level3">
-<h3 class="anchored" data-anchor-id="lactosa">Lactosa</h3>
-<p>La lactosa es el glúcido mayoritario de la leche, un disacárido formado por glucosa y galactosa unidas por un enlace β-glicosídico, presente íntegramente en la fase soluble. Es el sustrato de las bacterias lácticas, que la fermentan a ácido láctico durante la acidificación, motor de la coagulación ácida y del control microbiano de la fabricación; según la vía metabólica, la fermentación es homofermentativa (con producción casi exclusiva de ácido láctico) o heterofermentativa, con formación adicional de compuestos que intervienen en el aroma. Es un azúcar reductor de poder edulcorante bajo y presenta mutarrotación entre sus formas α y β, con implicaciones en su solubilidad y en su cristalización en productos concentrados y desecados. Su hidrólisis por la β-galactosidasa está en la base de los productos deslactosados.</p>
-</section>
-<section id="vitaminas" class="level3">
-<h3 class="anchored" data-anchor-id="vitaminas">Vitaminas</h3>
-<p>La leche aporta vitaminas <strong>liposolubles</strong> (A, D, E y K), presentes en la fase grasa y por tanto parcialmente eliminadas en el desnatado, y vitaminas <strong>hidrosolubles</strong> del grupo B y vitamina C, presentes en la fase acuosa. La riboflavina (B2) es responsable del tono verdoso característico del lactosuero. Varias vitaminas son sensibles a la luz y al calor, de modo que la exposición lumínica y los tratamientos térmicos reducen su contenido. El queso concentra las vitaminas liposolubles junto con la materia grasa, lo que contribuye a su valor nutricional.</p>
-</section>
-<section id="enzimas" class="level3">
-<h3 class="anchored" data-anchor-id="enzimas">Enzimas</h3>
-<p>La leche contiene enzimas nativas de notable interés tecnológico. La <strong>lipoproteína lipasa</strong> hidroliza los triglicéridos y es la responsable de la lipólisis espontánea cuando la membrana del glóbulo graso resulta dañada. La <strong>plasmina</strong>, proteasa alcalina termorresistente, interviene en la proteólisis durante la maduración, especialmente en los quesos de pasta cocida, y persiste en las leches tratadas por calor. La <strong>fosfatasa alcalina</strong> se inactiva en las condiciones de pasteurización, lo que la convierte en el indicador de referencia para verificar la eficacia de este tratamiento. La <strong>lactoperoxidasa</strong>, junto con el tiocianato y el peróxido de hidrógeno, constituye un sistema antimicrobiano natural aprovechable para la conservación de la leche cruda. La <strong>catalasa</strong>, por su parte, aumenta en las leches de mamitis y sirve como indicador indirecto de alteración sanitaria.</p>
-</section>
+<section id="vitaminas-y-enzimas" class="level2">
+<h2 class="anchored" data-anchor-id="vitaminas-y-enzimas">Vitaminas y enzimas</h2>
+<p>La leche aporta <strong>vitaminas</strong> liposolubles (A, D, E y K), que acompañan a la grasa y quedan en su mayor parte en el queso, e hidrosolubles (grupo B y C), que se van sobre todo con el suero.</p>
+<p>Contiene también <strong>enzimas</strong> propias. Dos actúan en el queso: la <strong>plasmina</strong>, que corta las caseínas durante la maduración y resiste la pasteurización, y la <strong>lipoproteína lipasa</strong>, responsable de la lipólisis de la leche, que la pasteurización inactiva en gran parte. Otras sirven de indicador: la <strong>fosfatasa alcalina</strong> se destruye con la pasteurización, de modo que su ausencia permite comprobar que el tratamiento se ha hecho bien. La <strong>lactoperoxidasa</strong> forma parte de un sistema antimicrobiano natural de la leche cruda, que puede frenar los fermentos (<a href="cap07-defectos.html" class="quarto-xref"><span>Capítulo 8</span></a>).</p>
 </section>
 <section id="sec-microorganismos-leche" class="level2">
 <h2 class="anchored" data-anchor-id="sec-microorganismos-leche">Los microorganismos de la leche</h2>
@@ -736,7 +700,7 @@ Figura&nbsp;2.3: Equilibrio mineral de la leche entre la fase soluble y la fase 
 </section>
 <section id="sec-variacion-estacional" class="level2">
 <h2 class="anchored" data-anchor-id="sec-variacion-estacional">Variación estacional de la composición</h2>
-<p>La composición cambia también a lo largo del año (<a href="#fig-estacional" class="quarto-xref">Figura&nbsp;<span>2.4</span></a>). En los datos de recepción de leche de una quesería entre 2003 y 2018, la grasa y la proteína de las tres especies llegan a su mínimo en primavera o verano y a su máximo en otoño, en noviembre. La amplitud es muy distinta: en la leche de vaca, la grasa varía entre 3,52 y 3,82 % y la proteína entre 3,14 y 3,32 %; en la de oveja, entre 6,59 y 7,68 % y entre 5,12 y 5,72 %, y en la de cabra, entre 4,57 y 5,89 % y entre 3,42 y 4,03 %. En la oveja y la cabra, el máximo de recepción de leche, en primavera, coincide con los contenidos más bajos. Esa variación obliga a adaptar la tecnología y a estandarizar la leche.</p>
+<p>La composición cambia también a lo largo del año. La <a href="#fig-estacional" class="quarto-xref">Figura&nbsp;<span>2.4</span></a> muestra los datos de recepción de una quesería entre 2003 y 2018. En las tres especies, la grasa y la proteína llegan a su mínimo en primavera o verano y a su máximo en noviembre, pero la amplitud es muy distinta: en la leche de vaca, la grasa varía entre 3,52 y 3,82 %; en la de oveja, entre 6,59 y 7,68 %, y en la de cabra, entre 4,57 y 5,89 %. En la oveja y la cabra, además, los contenidos más bajos coinciden con los meses de mayor producción.</p>
 <div id="fig-estacional" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-estacional-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -747,8 +711,11 @@ Figura&nbsp;2.4: Variación estacional del contenido de grasa y de proteína y d
 </figcaption>
 </figure>
 </div>
-<p>Dos variables derivadas de estas curvas tienen consecuencias tecnológicas directas (<a href="#fig-gp-lactosa" class="quarto-xref">Figura&nbsp;<span>2.5</span></a>). La primera es la relación MG/MP. En la leche de vaca apenas cambia a lo largo del año (1,12–1,15); en la de cabra varía de 1,33 en julio y agosto a 1,50 en diciembre, y en la de oveja, cuya grasa y proteína varían juntas, se mantiene entre 1,29 y 1,35. Los datos de recepción dan la proteína total y no la caseína, de modo que la relación MG/MP es una aproximación de la relación MG/caseína, porque la fracción caseica del nitrógeno total varía. Sus consecuencias para la estandarización se tratan en el capítulo sobre la preparación de las leches (<a href="cap03-preparacion.html" class="quarto-xref"><span>Capítulo 4</span></a>).</p>
-<p>La lactosa también varía a lo largo del año. Como la leche es isotónica con la sangre, cuando la lactación está avanzada o hay mamitis pasan más sales de la sangre a la leche y la lactosa baja. En la leche de vaca, con partos repartidos a lo largo del año, la lactosa varía poco (4,83–4,93 %). En la de oveja y la de cabra baja en la segunda mitad de la campaña, cuando desciende la recepción de leche, hasta un mínimo de 4,57 % en octubre en la oveja y de 4,58 % en julio en la cabra, un comportamiento compatible con el efecto de la lactación avanzada.</p>
+<p>Esta variación obliga a adaptar la elaboración por dos motivos (<a href="#fig-gp-lactosa" class="quarto-xref">Figura&nbsp;<span>2.5</span></a>):</p>
+<ul>
+<li><strong>La relación entre la grasa y la proteína</strong> apenas cambia en la leche de vaca (1,12–1,15) y en la de oveja (1,29–1,35), pero en la de cabra pasa de 1,33 en verano a 1,50 en diciembre. Para obtener siempre el mismo queso hay que corregirla, como se explica en el capítulo sobre la preparación de las leches (<a href="cap03-preparacion.html" class="quarto-xref"><span>Capítulo 4</span></a>).</li>
+<li><strong>La lactosa</strong> baja al avanzar la lactación y también con la mastitis, porque pasan más sales de la sangre a la leche. En la de vaca, con partos repartidos a lo largo del año, casi no varía (4,83–4,93 %); en la de oveja y la de cabra desciende en la segunda mitad de la campaña, hasta un mínimo cercano al 4,6 %.</li>
+</ul>
 <div id="fig-gp-lactosa" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-gp-lactosa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -765,7 +732,7 @@ Figura&nbsp;2.5: Variación estacional de la relación grasa/proteína (MG/MP) y
 <p>Además de la composición, influyen:</p>
 <ul>
 <li><strong>La calidad higiénica.</strong> La carga microbiana total y la presencia de microorganismos indeseables, como coliformes, esporulados butíricos o <em>Pseudomonas</em> psicrótrofas, cuyas enzimas termorresistentes degradan proteínas y grasa.</li>
-<li><strong>Las células somáticas.</strong> Un recuento elevado se asocia a mamitis, a cambios en la composición (menos caseína, más proteasas) y a un menor rendimiento.</li>
+<li><strong>Las células somáticas.</strong> Un recuento elevado se asocia a mastitis, a cambios en la composición (menos caseína, más proteasas) y a un menor rendimiento.</li>
 <li><strong>Los inhibidores.</strong> Los residuos de antibióticos impiden el crecimiento de los fermentos.</li>
 <li><strong>La aptitud a la coagulación.</strong> No todas las leches coagulan igual; influyen la variante genética de la κ-caseína, el contenido de calcio y el pH.</li>
 </ul>
@@ -779,7 +746,7 @@ Figura&nbsp;2.5: Variación estacional de la relación grasa/proteína (MG/MP) y
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>La leche es un sistema disperso (emulsión de glóbulos grasos, suspensión coloidal de micelas de caseína y disolución de lactosa y sales) cuya composición, variable con la especie, la raza, la lactación y la alimentación, condiciona todo el proceso quesero y, muy especialmente, el rendimiento a través del contenido en caseína. Sus propiedades fisicoquímicas (masa volumétrica, punto de congelación, pH y acidez) sustentan el control de calidad y la detección de fraudes. La materia grasa se organiza en glóbulos estabilizados por una membrana y evoluciona por lipólisis y oxidación, con repercusión directa en el aroma. Las materias nitrogenadas están dominadas por las caseínas, organizadas en micelas estabilizadas por fosfato cálcico coloidal y por la capa superficial de κ-caseína, cuya desestabilización por ácido o por cuajo funda la coagulación. El equilibrio salino, la lactosa, las vitaminas, las enzimas y los microorganismos completan una materia prima cuya variabilidad, también estacional, el quesero debe conocer y gestionar.</p>
+<p>La leche combina una emulsión de grasa, una suspensión de micelas de caseína y una disolución de lactosa, sales y proteínas séricas. La caseína forma la estructura del queso y la grasa la rellena; la mayor parte del agua, de la lactosa y de las proteínas séricas se va con el suero. La micela se mantiene estable gracias a la κ-caseína de su superficie, sobre la que actúa el cuajo, y al fosfato cálcico de su interior, que se disuelve con la acidificación. Por eso el pH al que se separa el suero determina el calcio que conserva el queso. La lactosa alimenta a los fermentos, y la que queda en la cuajada condiciona el pH final. El pH, la acidez, la masa volumétrica y el punto de congelación permiten controlar la calidad de la leche. La composición varía con la especie, la lactación, la salud de la ubre y la estación, y el quesero debe adaptarse a esos cambios.</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
@@ -794,9 +761,9 @@ Figura&nbsp;2.5: Variación estacional de la relación grasa/proteína (MG/MP) y
 <div class="callout-body-container callout-body">
 <p>Los datos de este capítulo proceden de las fuentes siguientes, ordenadas por temas.</p>
 <ul>
-<li><strong>La composición de la leche:</strong> las diferencias entre especies <span class="citation" data-cites="Roy2020">(<a href="referencias.html#ref-Roy2020" role="doc-biblioref">Roy et&nbsp;al. 2020</a>)</span>, los ácidos grasos <span class="citation" data-cites="tetrapak2025">(<a href="referencias.html#ref-tetrapak2025" role="doc-biblioref">Tetra Pak 2025</a>)</span> y, en general, la química de la leche, incluidos el equilibrio mineral y los cambios durante la lactación <span class="citation" data-cites="Walstra2006">(<a href="referencias.html#ref-Walstra2006" role="doc-biblioref">Walstra et&nbsp;al. 2006</a>)</span>.</li>
+<li><strong>La composición de la leche:</strong> las diferencias entre especies <span class="citation" data-cites="Roy2020">(<a href="referencias.html#ref-Roy2020" role="doc-biblioref">Roy et&nbsp;al. 2020</a>)</span> y, en general, la química de la leche, incluidos el equilibrio mineral, la acidez y los cambios durante la lactación <span class="citation" data-cites="Walstra2006 tetrapak2025">(<a href="referencias.html#ref-Walstra2006" role="doc-biblioref">Walstra et&nbsp;al. 2006</a>; <a href="referencias.html#ref-tetrapak2025" role="doc-biblioref">Tetra Pak 2025</a>)</span>.</li>
 <li><strong>La micela de caseína:</strong> los modelos de su estructura <span class="citation" data-cites="Dalgleish2011">(<a href="referencias.html#ref-Dalgleish2011" role="doc-biblioref">Dalgleish 2011</a>)</span>.</li>
-<li><strong>La lipólisis de la leche de cabra</strong> y su efecto en los defectos del queso <span class="citation" data-cites="morgan2001">(<a href="referencias.html#ref-morgan2001" role="doc-biblioref">Morgan et&nbsp;al. 2001</a>)</span>.</li>
+<li><strong>La grasa:</strong> la lipólisis de la leche <span class="citation" data-cites="deeth2006">(<a href="referencias.html#ref-deeth2006" role="doc-biblioref">Deeth 2006</a>)</span> y su efecto en los quesos de cabra <span class="citation" data-cites="morgan2001">(<a href="referencias.html#ref-morgan2001" role="doc-biblioref">Morgan et&nbsp;al. 2001</a>)</span>.</li>
 <li><strong>Los microorganismos de la leche:</strong> <span class="citation" data-cites="Mayo2023 montel2014">(<a href="referencias.html#ref-Mayo2023" role="doc-biblioref">Mayo et&nbsp;al. 2023</a>; <a href="referencias.html#ref-montel2014" role="doc-biblioref">Montel et&nbsp;al. 2014</a>)</span>.</li>
 </ul>
 <p>Los temas de este capítulo se tratan con más detalle técnico en <em>El queso como biorreactor</em> <span class="citation" data-cites="riera2026biorreactor">(<a href="referencias.html#ref-riera2026biorreactor" role="doc-biblioref">Riera 2026</a>)</span>.</p>
@@ -807,6 +774,9 @@ Figura&nbsp;2.5: Variación estacional de la relación grasa/proteína (MG/MP) y
 <div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
 <div id="ref-Dalgleish2011" class="csl-entry" role="listitem">
 Dalgleish, Douglas G. 2011. <span>«On the structural models of bovine casein micelles—review and possible improvements»</span>. <em>Soft Matter</em> 7 (6): 2265-72. <a href="https://doi.org/10.1039/C0SM00806K">https://doi.org/10.1039/C0SM00806K</a>.
+</div>
+<div id="ref-deeth2006" class="csl-entry" role="listitem">
+Deeth, Hilton C. 2006. <span>«Lipoprotein lipase and lipolysis in milk»</span>. <em>International Dairy Journal</em> 16: 555-62.
 </div>
 <div id="ref-Mayo2023" class="csl-entry" role="listitem">
 Mayo, Baltasar, Javier Rodríguez, Lucía Vázquez, y Ana B. Flórez. 2023. <span>«Microbiota de la leche y los productos lácteos»</span>. En <em>La microbiota en el ámbito veterinario y su modulación</em>, editado por Juan Miguel Rodríguez Gómez. Ergon.
