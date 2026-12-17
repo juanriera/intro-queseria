@@ -121,7 +121,7 @@ La materia grasa se presenta en forma de **glóbulos grasos** dispersos en la fa
 
 #### Evolución bioquímica, química y física de la materia grasa
 
-La materia grasa evoluciona por tres vías principales. La **lipólisis**, hidrólisis de los triglicéridos por las lipasas, libera ácidos grasos; controlada, contribuye al aroma durante la maduración, pero cuando es excesiva o prematura provoca enranciamiento. En los quesos frescos de cabra, por ejemplo, los defectos de olor y sabor aumentan con el nivel de lipólisis de la leche de partida [@morgan2001, p. 754]. La **autooxidación** de los ácidos grasos insaturados, catalizada por la luz, el oxígeno y ciertos metales, genera compuestos responsables de sabores oxidados y metálicos. Por último, el comportamiento físico depende de la **cristalización** de los triglicéridos, que presentan polimorfismo y funden en un intervalo amplio de temperaturas, y del **cremado**, ascenso de los glóbulos por diferencia de densidad que se aprovecha en el desnatado tradicional y se evita mediante la homogeneización.
+La materia grasa evoluciona por tres vías principales. La **lipólisis**, hidrólisis de los triglicéridos por las lipasas, libera ácidos grasos; controlada, contribuye al aroma durante la maduración, pero cuando es excesiva o prematura provoca enranciamiento. En los quesos frescos de cabra, por ejemplo, los defectos de olor y sabor aumentan con el nivel de lipólisis de la leche de partida. La **autooxidación** de los ácidos grasos insaturados, catalizada por la luz, el oxígeno y ciertos metales, genera compuestos responsables de sabores oxidados y metálicos. Por último, el comportamiento físico depende de la **cristalización** de los triglicéridos, que presentan polimorfismo y funden en un intervalo amplio de temperaturas, y del **cremado**, ascenso de los glóbulos por diferencia de densidad que se aprovecha en el desnatado tradicional y se evita mediante la homogeneización.
 
 ### Materias nitrogenadas
 
@@ -175,11 +175,11 @@ La leche contiene enzimas nativas de notable interés tecnológico. La **lipopro
 
 ## Los microorganismos de la leche {#sec-microorganismos-leche}
 
-La leche cruda contiene una comunidad de microorganismos muy diversa, la **microbiota**, en la que conviven especies beneficiosas para el queso con otras que pueden alterarlo o causar enfermedades [@Mayo2023].
+La leche cruda contiene una comunidad de microorganismos muy diversa, la **microbiota**, en la que conviven especies beneficiosas para el queso con otras que pueden alterarlo o causar enfermedades.
 
-En la leche de animales sanos dominan las bacterias del filo Firmicutes, sobre todo las bacterias lácticas de los géneros *Lactococcus*, *Streptococcus*, *Lactobacillus* y *Enterococcus*, de gran importancia en la fermentación. También son frecuentes otros géneros, como *Staphylococcus*, *Corynebacterium*, *Acinetobacter* y *Pseudomonas* [@Mayo2023]. Las proporciones varían mucho entre muestras y estudios: otra revisión considera predominantes los estafilococos y las bacterias corineformes [@montel2014, p. 138].
+En la leche de animales sanos dominan las bacterias del filo Firmicutes, sobre todo las bacterias lácticas de los géneros *Lactococcus*, *Streptococcus*, *Lactobacillus* y *Enterococcus*, de gran importancia en la fermentación. También son frecuentes otros géneros, como *Staphylococcus*, *Corynebacterium*, *Acinetobacter* y *Pseudomonas*. Las proporciones varían mucho entre muestras y estudios: otra revisión considera predominantes los estafilococos y las bacterias corineformes [@Mayo2023; @montel2014, p. 138].
 
-Al transformar la leche en queso, la comunidad se simplifica y se multiplica: hay menos especies que en la leche cruda, pero muchos más microorganismos. Cada queso acaba teniendo una microbiota característica, que depende de la leche y de la forma de elaborarlo y madurarlo [@Mayo2023]. Su efecto en el sabor se trata en el capítulo de la maduración (@sec-leche-cruda).
+Al transformar la leche en queso, la comunidad se simplifica y se multiplica: hay menos especies que en la leche cruda, pero muchos más microorganismos. Cada queso acaba teniendo una microbiota característica, que depende de la leche y de la forma de elaborarlo y madurarlo. Su efecto en el sabor se trata en el capítulo de la maduración (@sec-leche-cruda).
 
 ## Variación estacional de la composición {#sec-variacion-estacional}
 
@@ -187,9 +187,9 @@ La composición cambia también a lo largo del año (@fig-estacional). En los da
 
 ![Variación estacional del contenido de grasa y de proteína y de la leche recibida en una quesería, para la leche de vaca, oveja y cabra. Medias mensuales ponderadas por volumen de 2003 a 2018; la banda indica el intervalo entre el año con el valor mínimo y el año con el valor máximo de cada mes. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/001/estacionalidad_especies.svg){#fig-estacional width=100%}
 
-Dos variables derivadas de estas curvas tienen consecuencias tecnológicas directas (@fig-gp-lactosa). La primera es la relación MG/MP. En la leche de vaca apenas cambia a lo largo del año (1,12–1,15); en la de cabra varía de 1,33 en julio y agosto a 1,50 en diciembre, y en la de oveja, cuya grasa y proteína varían juntas, se mantiene entre 1,29 y 1,35. Los datos de recepción dan la proteína total y no la caseína, de modo que la relación MG/MP es una aproximación de la relación MG/caseína, porque la fracción caseica del nitrógeno total varía [@Walstra2006, p. 583]. Sus consecuencias para la estandarización se tratan en el capítulo sobre la preparación de las leches (@sec-preparacion-leche).
+Dos variables derivadas de estas curvas tienen consecuencias tecnológicas directas (@fig-gp-lactosa). La primera es la relación MG/MP. En la leche de vaca apenas cambia a lo largo del año (1,12–1,15); en la de cabra varía de 1,33 en julio y agosto a 1,50 en diciembre, y en la de oveja, cuya grasa y proteína varían juntas, se mantiene entre 1,29 y 1,35. Los datos de recepción dan la proteína total y no la caseína, de modo que la relación MG/MP es una aproximación de la relación MG/caseína, porque la fracción caseica del nitrógeno total varía. Sus consecuencias para la estandarización se tratan en el capítulo sobre la preparación de las leches (@sec-preparacion-leche).
 
-La lactosa también varía a lo largo del año. Como la leche es isotónica con la sangre, cuando la lactación está avanzada o hay mamitis pasan más sales de la sangre a la leche y la lactosa baja [@Walstra2006, p. 104]. En la leche de vaca, con partos repartidos a lo largo del año, la lactosa varía poco (4,83–4,93 %). En la de oveja y la de cabra baja en la segunda mitad de la campaña, cuando desciende la recepción de leche, hasta un mínimo de 4,57 % en octubre en la oveja y de 4,58 % en julio en la cabra, un comportamiento compatible con el efecto de la lactación avanzada.
+La lactosa también varía a lo largo del año. Como la leche es isotónica con la sangre, cuando la lactación está avanzada o hay mamitis pasan más sales de la sangre a la leche y la lactosa baja. En la leche de vaca, con partos repartidos a lo largo del año, la lactosa varía poco (4,83–4,93 %). En la de oveja y la de cabra baja en la segunda mitad de la campaña, cuando desciende la recepción de leche, hasta un mínimo de 4,57 % en octubre en la oveja y de 4,58 % en julio en la cabra, un comportamiento compatible con el efecto de la lactación avanzada.
 
 ![Variación estacional de la relación grasa/proteína (MG/MP) y de la lactosa en la leche de vaca, oveja y cabra recibida en una quesería. Medias mensuales ponderadas por volumen; relación MG/MP, 2003–2018; lactosa, 2015–2018. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/001/gp_lactosa_especies.svg){#fig-gp-lactosa width=100%}
 
@@ -209,4 +209,16 @@ Además de la composición, influyen:
 ::: {.callout-note}
 ## Resumen
 La leche es un sistema disperso (emulsión de glóbulos grasos, suspensión coloidal de micelas de caseína y disolución de lactosa y sales) cuya composición, variable con la especie, la raza, la lactación y la alimentación, condiciona todo el proceso quesero y, muy especialmente, el rendimiento a través del contenido en caseína. Sus propiedades fisicoquímicas (masa volumétrica, punto de congelación, pH y acidez) sustentan el control de calidad y la detección de fraudes. La materia grasa se organiza en glóbulos estabilizados por una membrana y evoluciona por lipólisis y oxidación, con repercusión directa en el aroma. Las materias nitrogenadas están dominadas por las caseínas, organizadas en micelas estabilizadas por fosfato cálcico coloidal y por la capa superficial de κ-caseína, cuya desestabilización por ácido o por cuajo funda la coagulación. El equilibrio salino, la lactosa, las vitaminas, las enzimas y los microorganismos completan una materia prima cuya variabilidad, también estacional, el quesero debe conocer y gestionar.
+:::
+
+::: {.callout-tip}
+## Para saber más
+Los datos de este capítulo proceden de las fuentes siguientes, ordenadas por temas.
+
+- **La composición de la leche:** las diferencias entre especies [@Roy2020], los ácidos grasos [@tetrapak2025] y, en general, la química de la leche, incluidos el equilibrio mineral y los cambios durante la lactación [@Walstra2006].
+- **La micela de caseína:** los modelos de su estructura [@Dalgleish2011].
+- **La lipólisis de la leche de cabra** y su efecto en los defectos del queso [@morgan2001].
+- **Los microorganismos de la leche:** [@Mayo2023; @montel2014].
+
+Los temas de este capítulo se tratan con más detalle técnico en *El queso como biorreactor* [@riera2026biorreactor].
 :::

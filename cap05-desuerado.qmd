@@ -165,3 +165,10 @@ El valor de este coeficiente es más alto que el del coeficiente de recuperació
 ## Resumen
 El desuerado transforma el coágulo en cuajada por sinéresis y fija la humedad, la mineralización y el pH de la pasta. El coágulo de cuajo exuda de forma activa y responde al corte, la agitación y el calentamiento; el coágulo ácido apenas se contrae y se drena por gravedad. La cronología entre acidificación y desuerado determina el grado de desmineralización y, con él, la clase de cuajada (láctica, mixta o de cuajo) y su textura. La eficiencia de la fabricación se evalúa mediante los coeficientes de recuperación de la materia grasa y de la materia proteica (o ESM/MP), preferibles al rendimiento bruto en L/kg por ser independientes de la humedad del queso.
 :::
+
+::: {.callout-tip}
+## Para saber más
+Los datos de este capítulo proceden de un ensayo sobre el momento del corte en el Cheddar [@johnson2001] y, en lo que se refiere al prensado, del manual de Walstra y sus colaboradores [@Walstra2006].
+
+Los temas de este capítulo se tratan con más detalle técnico en *El queso como biorreactor* [@riera2026biorreactor].
+:::

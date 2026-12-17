@@ -31,7 +31,7 @@ En resumen, la cata es más analítica y profesional, mientras que la degustaci�
 
 ![Tres cuñas iguales salvo en el color. ¿Cuál parece más curada? ¿Cuál tendrá el sabor más intenso? Con el color solo no se puede saber: además de la maduración real, depende también de la leche, de la alimentación del ganado o de un colorante añadido. Elaboración propia.](imagenes/009/color_engana.jpg){#fig-color width=72%}
 
-**Olfato.** La intensidad de los olores depende de la volatilidad de las moléculas odoríferas, que aumenta con la temperatura. Las moléculas aromáticas llegan al epitelio olfativo, ubicado en la cavidad nasal, por dos vías: directamente al inhalarlas o de manera **retronasal**, cuando el alimento en la boca libera aromas que ascienden hacia la nariz [@shepherd2012, pp. 25–26] (@fig-vias-olfativas). La adaptación olfativa hace que, con el tiempo, dejemos de percibir ciertos olores con la misma intensidad.
+**Olfato.** La intensidad de los olores depende de la volatilidad de las moléculas odoríferas, que aumenta con la temperatura. Las moléculas aromáticas llegan al epitelio olfativo, ubicado en la cavidad nasal, por dos vías: directamente al inhalarlas o de manera **retronasal**, cuando el alimento en la boca libera aromas que ascienden hacia la nariz (@fig-vias-olfativas). La adaptación olfativa hace que, con el tiempo, dejemos de percibir ciertos olores con la misma intensidad.
 
 ![Las dos vías del olfato. Por la vía ortonasal, las moléculas aromáticas entran por la nariz al inspirar; por la retronasal, las que libera el queso en la boca suben por la nasofaringe al espirar. Esquema simplificado. Elaboración propia.](imagenes/009/vias_olfativas.svg){#fig-vias-olfativas width=80%}
 
@@ -41,7 +41,7 @@ En resumen, la cata es más analítica y profesional, mientras que la degustaci�
 
 **Oído.** Aunque a menudo pasa desapercibido, el sonido complementa la información obtenida a través de otros sentidos.
 
-Los sentidos no actúan por separado: el cerebro integra sus señales, y el aspecto o el olor de un queso influyen en cómo percibimos su gusto y su textura. Por eso no basta con pedir al catador que no tenga en cuenta el color; si un atributo puede condicionar a los demás, hay que preverlo al preparar la cata [@stone2004, pp. 14 y 16–17].
+Los sentidos no actúan por separado: el cerebro integra sus señales, y el aspecto o el olor de un queso influyen en cómo percibimos su gusto y su textura. Por eso no basta con pedir al catador que no tenga en cuenta el color; si un atributo puede condicionar a los demás, hay que preverlo al preparar la cata.
 
 ### ¿Gusto o sabor?
 
@@ -56,7 +56,7 @@ Un experimento sencillo demuestra la importancia del olfato en el sabor: si nos 
 
 Los sabores y aromas del queso se forman sobre todo durante la maduración, por la degradación de las grasas y de las proteínas (@sec-maduración). Las diferentes tecnologías de elaboración, unidas a las condiciones de maduración, van a producir un conjunto de componentes aromáticos que son específicos de cada queso.
 
-Para facilitar la interpretación de los diferentes aromas por los catadores, se recurre a las **ruedas de aromas y sabores**, como la propuesta en 1997 para los quesos de pasta dura y semidura [@berodier1997]. En ellas se agrupan conjuntos de aromas y sabores que pueden resultar fácilmente identificables por una persona entrenada. La rueda original se ha adaptado después [@agroscope2020] y agrupa los descriptores en ocho familias. La @tbl-aromas las resume con algunos ejemplos, y la @fig-rueda-aromas los representa en forma de rueda: el círculo interior contiene las familias y el exterior, los aromas concretos.
+Para facilitar la interpretación de los diferentes aromas por los catadores, se recurre a las **ruedas de aromas y sabores**, como la propuesta en 1997 para los quesos de pasta dura y semidura. En ellas se agrupan conjuntos de aromas y sabores que pueden resultar fácilmente identificables por una persona entrenada. La rueda original se ha adaptado después [@berodier1997; @agroscope2020] y agrupa los descriptores en ocho familias. La @tbl-aromas las resume con algunos ejemplos, y la @fig-rueda-aromas los representa en forma de rueda: el círculo interior contiene las familias y el exterior, los aromas concretos.
 
 | Familia | Ejemplos |
 |:-------------|:---------------------------------------------------|
@@ -83,7 +83,7 @@ Para que una cata sea válida, todos los catadores deben probar los quesos en ci
 
 - **El lugar** debe ser tranquilo, bien iluminado y libre de olores extraños.
 - **Los catadores** deben evitar comer y masticar chicle al menos una hora antes. El tabaco y los resfriados alteran el olfato y el gusto.
-- **El grupo** es necesario porque ningún catador, por experto que sea, responde siempre igual, y la sensibilidad varía de una persona a otra. Por eso se trabaja con varios catadores y no con la opinión de uno solo [@stone2004, pp. 5 y 9].
+- **El grupo** es necesario porque ningún catador, por experto que sea, responde siempre igual, y la sensibilidad varía de una persona a otra. Por eso se trabaja con varios catadores y no con la opinión de uno solo.
 - **Las muestras** deben ser uniformes en tamaño, representar la misma porción del queso y presentarse a la misma temperatura, en recipientes iguales.
 - **La identificación** se hace con códigos de tres dígitos aleatorios, porque un código como «1» o «A» puede sugerir que una muestra es mejor.
 - **El orden de presentación** debe ser aleatorio y distinto para cada catador, ya que una muestra buena hace que la siguiente parezca peor, y al contrario.
@@ -189,4 +189,11 @@ También ayuda incluir una guía visual de la escala, para que todos los catador
 ::: {.callout-note}
 ## Resumen
 La cata es un análisis técnico del queso mediante los sentidos, y se distingue de la degustación en que no expresa preferencias personales. El sabor combina el gusto con el aroma, la textura y la temperatura, y los aromas se describen por familias con ayuda de las ruedas. Una cata exige muestras uniformes, codificadas y presentadas en orden aleatorio, y sigue siempre las mismas fases: visual, olfativa y gustativa. Los quesos de autor se ordenan por preferencia, mientras que los sujetos a un pliego de condiciones se comparan con un perfil sensorial definido. Cada pregunta requiere su prueba: discriminativa, descriptiva o de aceptación.
+:::
+
+::: {.callout-tip}
+## Para saber más
+- **Los sentidos y la percepción del sabor:** la vía retronasal y el papel del cerebro [@shepherd2012].
+- **La organización de una cata:** el grupo de catadores, su formación y la influencia de unos atributos en otros [@stone2004].
+- **Las ruedas de aromas:** la guía original de 1997 [@berodier1997] y la rueda de Agroscope [@agroscope2020].
 :::

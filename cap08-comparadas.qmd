@@ -7,12 +7,12 @@
 - La relación entre cada familia quesera con sus parámetros tecnológicos característicos.
 - El interés nutricional y la calidad higiénica de los quesos.
 - Los determinantes de la textura y las perspectivas de evolución de la tecnología quesera.
-- Lo que fijan, y lo que no, los pliegos de condiciones de cinco quesos con denominación de origen protegida.
+- La elaboración completa de un queso real, el Ossau-Iraty, etapa por etapa.
 :::
 ```{=typst}
 #v(3em)
 ```
-Las grandes familias de quesos resultan de combinar de forma distinta las operaciones estudiadas en los capítulos anteriores. Este capítulo las compara a partir de su esquema de fabricación, resume su interés nutricional e higiénico y expone las perspectivas de evolución de la tecnología. La @tbl-comparativa sintetiza las diferencias esenciales entre familias.
+Las grandes familias de quesos resultan de combinar de forma distinta las operaciones estudiadas en los capítulos anteriores. Este capítulo las compara a partir de su esquema de fabricación, resume su interés nutricional e higiénico, expone las perspectivas de evolución de la tecnología y termina con la elaboración de un queso real, etapa por etapa. La @tbl-comparativa sintetiza las diferencias esenciales entre familias.
 
 ## Las grandes familias de quesos
 
@@ -170,42 +170,16 @@ Una vía de desarrollo consiste en generar los compuestos aromáticos por fermen
 
 El dominio del desacoplamiento entre desuerado y acidificación permite crear especialidades que combinan rasgos de familias distintas. Así se elaboran **especialidades de tipo pasta prensada** con texturas y aromas modulados, y **especialidades de tipo pasta blanda untable**, que aprovechan una desmineralización controlada para obtener pastas fácilmente extensibles.
 
-## Los pliegos de condiciones de las Denominaciones de Origen Protegidas (DOP) 
-
-El pliego de condiciones es el documento que define un queso con DOP: la zona, el ganado, la elaboración y las características del producto. Quien quiera usar el nombre tiene que cumplirlo. Para un quesero, la pregunta práctica es qué hay que controlar en cada etapa, y entre qué límites, para obtener ese queso y no otro. No todos los pliegos responden con el mismo detalle, como muestra la @tbl-pliegos.
-
-| Etapa | Manchego | Roncal | Idiazabal | Gamonéu | Ossau-Iraty |
-|:---|:---|:---|:---|:---|:---|
-| Dosis de cuajo | sin valor | sin valor | sin valor | sin valor | ≤ 3 cm³ por 10 L |
-| Coagulación | 28–32 °C, 30–60 min | 30–37 °C, ≥ 1 h | 28–32 °C, 20–45 min | 22–30 °C, ≥ 1 h | 28–35 °C |
-| Tamaño del grano | sin valor | «del tamaño del arroz» | 5–10 mm | 5–15 mm | ≤ 1 cm³ |
-| Agitación y recalentamiento | 15–45 min, 28–40 °C | 30–37 °C, sin duración | 35–38 °C, sin duración | sin valor | ≤ 1 h, ≤ 44 °C |
-| Prensado | 1–12 h | sin valor | sin valor | ligero, sin valor | sin valor |
-| pH al desmoldeo | sin valor | sin valor | sin valor | sin valor | ≤ 5,5 |
-| Salado | salmuera, 3–48 h | salmuera, ≤ 48 h | sin valor | en seco, 6–72 h después del moldeado | salmuera, ≤ 12 h por kg; en seco, ≤ 24 h por kg |
-| Maduración mínima | 30 o 60 días, según el peso | 4 meses | 60 días | 2 o 3 meses, según el peso | 80 o 120 días, según el formato |
-| Ambiente de maduración | 3–16 °C, 65–90 % HR | sin valor | 8–14 °C, 80–95 % HR | ≤ 12 °C, ≥ 85 % HR (cueva) | 6–15 °C, > 75 % HR |
-| pH del queso | 4,8–5,8 | sin valor | 4,9–5,5 | 4,5–6,5 | sin valor |
-
-: Condiciones de elaboración que fijan los pliegos de cinco quesos con DOP. «Sin valor» indica que el documento no da una cifra; HR, humedad relativa. Elaboración propia a partir de los pliegos [@pliegomanchego; @pliegoroncal; @pliegoidiazabal; @pliegogamoneu] y, en el Ossau-Iraty, de la ficha técnica de su sindicato [@ossauiraty2018]. {#tbl-pliegos tbl-colwidths="[20,16,14,15,16,19]"}
-
-Los cuatro pliegos españoles dan cifras, sobre todo de la coagulación y de la maduración. Entre una y otra quedan huecos: ninguno fija la dosis de cuajo ni el pH al desmoldeo, del que depende el grado de mineralización de la cuajada y, con él, la textura del queso.
-
-Tampoco basta con que haya una cifra. El pliego del Gamonéu admite en el queso un pH de entre 4,5 y 6,5, y un quesero no puede trabajar con ese intervalo. Entre un extremo y otro, la acidez se multiplica por cien: 4,5 es el pH de un queso fresco láctico y 6,5 es casi el de la leche. Dentro de él caben los valores de desmoldeo de las pastas blandas, las prensadas y las duras de la @tbl-parametros-familias. Además, no se dice en qué momento se mide, aunque el pH de un queso cambia durante la maduración. Un intervalo así no indica cuándo desmoldar o salar, ni permite detectar una acidificación fallida.
-
-A veces la falta de cifras es deliberada. El pliego del Idiazabal fijaba la duración y la presión del prensado, y las suprimió porque dependen de la prensa, del tamaño del queso, de la temperatura y del pH [@modidiazabal]. El argumento es correcto, pero tiene otra salida: si no se puede fijar el medio, se puede fijar el resultado. Es lo que hace el Ossau-Iraty, que tampoco indica tiempo ni presión de prensado, pero no permite desmoldar hasta que el pH baja a 5,5.
-
-Cinco quesos no bastan para juzgar todos los pliegos de un país, ni un pliego con más cifras asegura por sí solo un queso mejor. Lo que aporta es una referencia común: el quesero sabe qué debe medir, y quien controla, qué debe comprobar.
-
-## Un ejemplo: el queso Ossau-Iraty
+## Un ejemplo completo: el queso Ossau-Iraty
 
 ![Queso DOP Ossau-Iraty. Imagen reproducida de la página web de la [DOP Ossau-Iraty](https://www.ossau-iraty.fr/)](imagenes/008/packshot-tomes.webp){width=65% fig-alt="Dos quesos Ossau-Iraty enteros, uno de ellos abierto, y una cuña."}
 
-El Ossau-Iraty es un queso de oveja de pasta prensada del Bearne y del País Vasco francés. El sindicato que gestiona la denominación resume su elaboración en un diagrama de flujo (@fig-ossau-iraty) que puede servir de modelo por tres motivos:
+El Ossau-Iraty es un queso de oveja de pasta prensada del Bearne y del País Vasco francés, con denominación de origen protegida (DOP). Como todos los quesos con DOP, tiene un pliego de condiciones, el documento que establece cómo debe elaborarse. El sindicato que gestiona la denominación lo resume en un diagrama de flujo (@fig-ossau-iraty), que permite repasar en un queso real las etapas estudiadas en los capítulos anteriores:
 
-- **Recorre todas las etapas en orden** y distingue las obligatorias de las facultativas.
-- **Asocia a cada etapa límites que se pueden medir**: dosis, temperatura, tiempo, tamaño del grano o pH. La duración del salado se expresa en horas por kilo de queso, de modo que vale para los dos formatos.
-- **Separa lo que corresponde a cada tipo de quesería.** El tratamiento térmico y el deslactosado (la sustitución de una parte del suero por agua) solo se admiten en la industria; el tamizado con ortigas, en la granja; y el queso de puerto tiene sus propias condiciones.
+- **Cada etapa tiene límites que se pueden medir**: dosis de cuajo, temperatura, tiempo, tamaño del grano o pH. La duración del salado se expresa en horas por kilo de queso, de modo que vale para los dos formatos.
+- **El pH decide cuándo se desmolda.** No se fija un tiempo de prensado, sino el resultado que debe alcanzarse: un pH de 5,5 o menos.
+- **Algunas etapas son facultativas.** Una es el deslactosado, que sustituye una parte del suero por agua: elimina lactosa y limita así la acidificación posterior.
+- **No todas las queserías trabajan igual.** El tratamiento térmico y el deslactosado solo se admiten en la industria; el tamizado con ortigas, en la granja; y el queso de puerto, elaborado en los pastos de montaña, tiene sus propias condiciones.
 
 ![Elaboración del Ossau-Iraty y condiciones de cada etapa. Traducido y redibujado a partir del diagrama del Syndicat AOP Ossau-Iraty, de febrero de 2018 [@ossauiraty2018].](imagenes/008/diagrama_ossau_iraty.svg){#fig-ossau-iraty width=96% fig-alt="Diagrama de flujo con las etapas de elaboración del Ossau-Iraty, desde la leche cruda de oveja hasta el etiquetado, y las condiciones que debe cumplir cada una."}
 
@@ -215,5 +189,12 @@ El Ossau-Iraty es un queso de oveja de pasta prensada del Bearne y del País Vas
 
 ::: {.callout-note}
 ## Resumen
-Las grandes familias de quesos (frescos, pastas blandas, azules, prensadas no cocidas y cocidas, duras, hiladas y fundidos) resultan de combinar de distinta forma la coagulación, el desuerado, el moldeado y la maduración. La comparación de sus esquemas de fabricación revela cómo pequeñas variaciones en el tipo de coagulación, el tratamiento del grano y la mineralización de la cuajada generan productos muy diferentes. Al interés nutricional del queso, concentrador de los componentes de la leche, se suma la exigencia de calidad higiénica frente a los principales patógenos. Las perspectivas de evolución pasan por el control fino de la textura, la producción dirigida de aroma y el aprovechamiento del desacoplamiento de las cinéticas para crear nuevas especialidades. Los pliegos de condiciones de las DOP son más útiles para el quesero cuando fijan, etapa por etapa, límites que se pueden medir.
+Las grandes familias de quesos (frescos, pastas blandas, azules, prensadas no cocidas y cocidas, duras, hiladas y fundidos) resultan de combinar de distinta forma la coagulación, el desuerado, el moldeado y la maduración. La comparación de sus esquemas de fabricación revela cómo pequeñas variaciones en el tipo de coagulación, el tratamiento del grano y la mineralización de la cuajada generan productos muy diferentes. Al interés nutricional del queso, concentrador de los componentes de la leche, se suma la exigencia de calidad higiénica frente a los principales patógenos. Las perspectivas de evolución pasan por el control fino de la textura, la producción dirigida de aroma y el aprovechamiento del desacoplamiento de las cinéticas para crear nuevas especialidades. El ejemplo del Ossau-Iraty muestra cómo se traducen estas operaciones en límites que el quesero puede medir en cada etapa.
+:::
+
+::: {.callout-tip}
+## Para saber más
+El diagrama original del Ossau-Iraty, en francés, está en la web de su sindicato [@ossauiraty2018].
+
+Los temas de este capítulo se tratan con más detalle técnico en *El queso como biorreactor* [@riera2026biorreactor].
 :::

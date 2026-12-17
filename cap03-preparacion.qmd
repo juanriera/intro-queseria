@@ -145,3 +145,10 @@ La siembra directa emplea fermentos concentrados, liofilizados o congelados, que
 ## Resumen
 La preparación de la leche condiciona la regularidad de la fabricación. La estandarización fisicoquímica ajusta las materias nitrogenadas (por evaporación, ósmosis inversa, nanofiltración, ultrafiltración o microfiltración) y la materia grasa, tanto en cantidad como en estado físico, además de corregir los equilibrios salinos, el pH de cuajado y el contenido de lactosa. La estandarización biológica controla la flora mediante el tratamiento térmico y la termización de las leches refrigeradas, y repone o impone la flora útil mediante la siembra de bacterias lácticas, en forma de fermentos tradicionales, de cuba o de siembra directa. El dominio de estas operaciones determina la aptitud de la leche a coagular y el carácter final del queso.
 :::
+
+::: {.callout-tip}
+## Para saber más
+Las bacterias lácticas y sus temperaturas de trabajo se describen en el libro electrónico de Hill y Ferrer, de acceso libre [@hillferrer2021].
+
+Los temas de este capítulo se tratan con más detalle técnico en *El queso como biorreactor* [@riera2026biorreactor].
+:::

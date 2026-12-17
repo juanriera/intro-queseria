@@ -141,3 +141,10 @@ Aprovecha la variación de las propiedades térmicas de la leche durante la tran
 ## Resumen
 La coagulación transforma la leche en gel por dos mecanismos. La coagulación ácida desmineraliza la micela al solubilizar el fosfato cálcico y neutraliza sus cargas, hasta la agregación en el punto isoeléctrico, dando geles frágiles y desmineralizados. La coagulación enzimática se desarrolla en dos fases: la hidrólisis específica de la κ-caseína por el cuajo, que libera el caseinomacropéptido, y la agregación de las micelas desprotegidas en presencia de calcio, dando geles mineralizados y firmes; está gobernada por el pH, la temperatura, el calcio, la dosis de cuajo y el tratamiento térmico previo. El seguimiento de la firmeza del gel, desde la apreciación visual hasta los métodos reológicos, ópticos o ultrasónicos, permite determinar el momento óptimo de corte.
 :::
+
+::: {.callout-tip}
+## Para saber más
+La acción del cuajo sobre las micelas de caseína se explica con detalle en *Fundamentals of Cheese Science* [@Fox2017].
+
+Los temas de este capítulo se tratan con más detalle técnico en *El queso como biorreactor* [@riera2026biorreactor].
+:::
