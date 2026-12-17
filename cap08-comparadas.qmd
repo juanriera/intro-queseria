@@ -166,6 +166,15 @@ El dominio del desacoplamiento entre desuerado y acidificación permite crear es
 ```{=typst}
 #v(3em)
 ```
+## Los pliegos de condiciones de las Denominaciones de Origen Protegidas (DOP) 
+
+Comparar DOP Manchego, Roncal, Idiazabal, Gamonéu y Ossau-Iraty
+
+## Un ejemplo: el queso Ossau-Iraty
+
+![Queso DOP Ossau-Iraty. Imagen reproducida de la página web de la [DOP Ossay-Iraty](https://www.ossau-iraty.fr/)](imagenes/008/packshot-tomes.webp)
+
+![Diagrama de flujo de la fabricación](imagenes/008/Diagramme-de-Fabrication%20Ossau-Iraty%20-fevrier-2018.png)
 
 ::: {.callout-note}
 ## Resumen

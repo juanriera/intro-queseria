@@ -1,8 +1,10 @@
-lang: es
-number-sections: false
 project:
   type: book
   output-dir: docs
+date-modified: last-modified
+lang: es
+number-depth: 1
+number-sections: true
 book:
    title: "Introducción a la tecnología quesera"
    author: "Juan Riera "
