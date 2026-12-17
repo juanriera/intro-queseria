@@ -214,7 +214,7 @@ Ninguna de ellas reproduce del todo el aroma de un queso de leche cruda.
 
 Los fermentos comerciales se usan en quesos de todo el mundo. Otra posibilidad es buscar las bacterias en los propios quesos tradicionales, elegir las mejores y cultivarlas: son los **fermentos autóctonos**. En quesos experimentales de leche pasteurizada, entre ellos Manchego y Roncal, las cepas silvestres dieron aromas más complejos y mejor valoración en la cata que las comerciales [@montel2014, p. 143].
 
-En Asturias, este trabajo lo realiza el grupo de Baltasar Mayo y Ana Belén Flórez en el Instituto de Productos Lácteos de Asturias (IPLA-CSIC), que ha estudiado los microorganismos del Cabrales, el Casín y el Peñamellera. Para el Cabrales preparó un fermento con cepas de *Lactococcus* seleccionadas, que se produce para el consejo regulador y que los elaboradores utilizan desde hace más de una década. Para el Casín, propone ensayar un fermento basado en lactococos y en *Geotrichum candidum*, los microorganismos que dominan en ese queso [@mayo2016; @mayo2023sem, pp. 41–42; @rodriguez2025casin].
+En Asturias, este trabajo lo realiza el grupo de Baltasar Mayo y Ana Belén Flórez en el Instituto de Productos Lácteos de Asturias (IPLA-CSIC), que ha estudiado los microorganismos del Cabrales, el Casín y el Peñamellera. En uno de sus trabajos preparó mezclas de cepas aisladas de quesos de leche cruda elaborados sin fermento, entre ellos el Cabrales y el Casín. Casi todas acidificaron la leche de forma parecida a un fermento comercial, y dos de ellas, formadas solo por lactococos, dieron quesos experimentales (de tipo Gouda y con leche pasteurizada) muy bien valorados en la cata. Se trabaja con mezclas y no con cepas aisladas porque una sola cepa puede quedar inutilizada por los fagos. Para el Cabrales preparó un fermento con cepas de *Lactococcus* seleccionadas, que se produce para el consejo regulador y que los elaboradores utilizan desde hace más de una década. Para el Casín, propone ensayar un fermento basado en lactococos y en *Geotrichum candidum*, los microorganismos que dominan en ese queso [@mayo2016; @mayo2023sem, pp. 41–42; @rodriguez2025casin].
 
 El Cabrales se elabora con leche cruda, de modo que en él el fermento autóctono no sustituye a la microbiota de la leche: ayuda a dirigirla. Se busca así una fabricación más regular y segura sin perder el carácter del queso.
 
@@ -235,7 +235,7 @@ Los datos de este capítulo proceden de las fuentes siguientes, ordenadas por te
 - **El salado y la actividad de agua:** [@Mietton1994].
 - **Las temperaturas de maduración** del Comté [@pliegocomte] y del Gruyère [@pliegogruyere], según sus normas de elaboración.
 - **La leche cruda y la pasteurización:** el efecto en el sabor [@montel2014; @Fox2017; @morgan2001; @cornu2005], la resistencia al calor de las enzimas de la leche [@alichanidis1986; @saintdenis2001; @hayes2001; @moatsou2008] y la termización [@bisig2022].
-- **Los fermentos autóctonos** y los quesos asturianos [@mayo2016; @mayo2023sem; @rodriguez2025casin].
+- **Los fermentos autóctonos** y los quesos asturianos [@alegria2016; @mayo2016; @mayo2023sem; @rodriguez2025casin].
 
 Los temas de este capítulo se tratan con más detalle técnico en *El queso como biorreactor* [@riera2026biorreactor].
 :::
