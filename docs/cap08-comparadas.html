@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -298,6 +317,7 @@ ul.task-list li input[type="checkbox"] {
 <li>La relación entre cada familia quesera con sus parámetros tecnológicos característicos.</li>
 <li>El interés nutricional y la calidad higiénica de los quesos.</li>
 <li>Los determinantes de la textura y las perspectivas de evolución de la tecnología quesera.</li>
+<li>Lo que fijan, y lo que no, los pliegos de condiciones de cinco quesos con denominación de origen protegida.</li>
 </ul>
 </div>
 </div>
@@ -436,13 +456,13 @@ Figura&nbsp;9.1: Posición orientativa de las familias de quesos en el plano hum
 </div>
 </div>
 <p>La <a href="#tbl-parametros-familias" class="quarto-xref">Tabla&nbsp;<span>9.2</span></a> reúne los parámetros tecnológicos característicos de cada familia, desde la coagulación hasta el desmoldeo, y la composición del queso resultante.</p>
-<div id="tbl-parametros-familias" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-alt="Tabla de parámetros tecnológicos de las pastas frescas enzimáticas y fermentadas, blandas, prensadas no cocidas, prensadas cocidas y duras.">
+<div id="tbl-parametros-familias" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-parametros-familias-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Tabla&nbsp;9.2: Parámetros tecnológicos y composición de las grandes familias de quesos.
 </figcaption>
 <div aria-describedby="tbl-parametros-familias-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="imagenes/008/tabla-tecnologias-queso.svg" class="img-fluid figure-img" style="width:100.0%" alt="Tabla de parámetros tecnológicos de las pastas frescas enzimáticas y fermentadas, blandas, prensadas no cocidas, prensadas cocidas y duras.">
+<p><img src="imagenes/008/tabla-tecnologias-queso-horizontal.svg" class="img-fluid figure-img" style="width:100.0%" alt="Tabla de parámetros tecnológicos de las pastas frescas enzimáticas y fermentadas, blandas, prensadas no cocidas, prensadas cocidas y duras."></p>
 </div>
 </figure>
 </div>
@@ -487,20 +507,145 @@ Tabla&nbsp;9.2: Parámetros tecnológicos y composición de las grandes familias
 </section>
 <section id="los-pliegos-de-condiciones-de-las-denominaciones-de-origen-protegidas-dop" class="level2">
 <h2 class="anchored" data-anchor-id="los-pliegos-de-condiciones-de-las-denominaciones-de-origen-protegidas-dop">Los pliegos de condiciones de las Denominaciones de Origen Protegidas (DOP)</h2>
-<p>Comparar DOP Manchego, Roncal, Idiazabal, Gamonéu y Ossau-Iraty</p>
+<p>El pliego de condiciones es el documento que define un queso con DOP: la zona, el ganado, la elaboración y las características del producto. Quien quiera usar el nombre tiene que cumplirlo. Para un quesero, la pregunta práctica es qué hay que controlar en cada etapa, y entre qué límites, para obtener ese queso y no otro. No todos los pliegos responden con el mismo detalle, como muestra la <a href="#tbl-pliegos" class="quarto-xref">Tabla&nbsp;<span>9.3</span></a>.</p>
+<div id="tbl-pliegos" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[20,16,14,15,16,19]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-pliegos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;9.3: Condiciones de elaboración que fijan los pliegos de cinco quesos con DOP. «Sin valor» indica que el documento no da una cifra; HR, humedad relativa. Elaboración propia a partir de los pliegos <span class="citation" data-cites="pliegomanchego pliegoroncal pliegoidiazabal pliegogamoneu">(<a href="referencias.html#ref-pliegomanchego" role="doc-biblioref">Junta de Comunidades de Castilla-La Mancha 2025</a>; <a href="referencias.html#ref-pliegoroncal" role="doc-biblioref">Ministerio de Agricultura, Pesca y Alimentación, s.&nbsp;f.</a>, <a href="referencias.html#ref-pliegoidiazabal" role="doc-biblioref">2022</a>, <a href="referencias.html#ref-pliegogamoneu" role="doc-biblioref">2024</a>)</span> y, en el Ossau-Iraty, de la ficha técnica de su sindicato <span class="citation" data-cites="ossauiraty2018">(<a href="referencias.html#ref-ossauiraty2018" role="doc-biblioref">Syndicat AOP Ossau-Iraty 2018</a>)</span>.
+</figcaption>
+<div aria-describedby="tbl-pliegos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 16%">
+<col style="width: 14%">
+<col style="width: 15%">
+<col style="width: 16%">
+<col style="width: 19%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Etapa</th>
+<th style="text-align: left;">Manchego</th>
+<th style="text-align: left;">Roncal</th>
+<th style="text-align: left;">Idiazabal</th>
+<th style="text-align: left;">Gamonéu</th>
+<th style="text-align: left;">Ossau-Iraty</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Dosis de cuajo</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">≤&nbsp;3&nbsp;cm³ por 10&nbsp;L</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Coagulación</td>
+<td style="text-align: left;">28–32&nbsp;°C, 30–60&nbsp;min</td>
+<td style="text-align: left;">30–37&nbsp;°C, ≥&nbsp;1&nbsp;h</td>
+<td style="text-align: left;">28–32&nbsp;°C, 20–45&nbsp;min</td>
+<td style="text-align: left;">22–30&nbsp;°C, ≥&nbsp;1&nbsp;h</td>
+<td style="text-align: left;">28–35&nbsp;°C</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Tamaño del grano</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">«del tamaño del arroz»</td>
+<td style="text-align: left;">5–10&nbsp;mm</td>
+<td style="text-align: left;">5–15&nbsp;mm</td>
+<td style="text-align: left;">≤&nbsp;1&nbsp;cm³</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Agitación y recalentamiento</td>
+<td style="text-align: left;">15–45&nbsp;min, 28–40&nbsp;°C</td>
+<td style="text-align: left;">30–37&nbsp;°C, sin duración</td>
+<td style="text-align: left;">35–38&nbsp;°C, sin duración</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">≤&nbsp;1&nbsp;h, ≤&nbsp;44&nbsp;°C</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Prensado</td>
+<td style="text-align: left;">1–12&nbsp;h</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">ligero, sin valor</td>
+<td style="text-align: left;">sin valor</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">pH al desmoldeo</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">≤&nbsp;5,5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Salado</td>
+<td style="text-align: left;">salmuera, 3–48&nbsp;h</td>
+<td style="text-align: left;">salmuera, ≤&nbsp;48&nbsp;h</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">en seco, 6–72&nbsp;h después del moldeado</td>
+<td style="text-align: left;">salmuera, ≤&nbsp;12&nbsp;h por kg; en seco, ≤&nbsp;24&nbsp;h por kg</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Maduración mínima</td>
+<td style="text-align: left;">30 o 60 días, según el peso</td>
+<td style="text-align: left;">4 meses</td>
+<td style="text-align: left;">60 días</td>
+<td style="text-align: left;">2 o 3 meses, según el peso</td>
+<td style="text-align: left;">80 o 120 días, según el formato</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ambiente de maduración</td>
+<td style="text-align: left;">3–16&nbsp;°C, 65–90&nbsp;%&nbsp;HR</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">8–14&nbsp;°C, 80–95&nbsp;%&nbsp;HR</td>
+<td style="text-align: left;">≤&nbsp;12&nbsp;°C, ≥&nbsp;85&nbsp;%&nbsp;HR (cueva)</td>
+<td style="text-align: left;">6–15&nbsp;°C, &gt;&nbsp;75&nbsp;%&nbsp;HR</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">pH del queso</td>
+<td style="text-align: left;">4,8–5,8</td>
+<td style="text-align: left;">sin valor</td>
+<td style="text-align: left;">4,9–5,5</td>
+<td style="text-align: left;">4,5–6,5</td>
+<td style="text-align: left;">sin valor</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Los cuatro pliegos españoles dan cifras, sobre todo de la coagulación y de la maduración. Entre una y otra quedan huecos: ninguno fija la dosis de cuajo ni el pH al desmoldeo, del que depende el grado de mineralización de la cuajada y, con él, la textura del queso.</p>
+<p>Tampoco basta con que haya una cifra. El pliego del Gamonéu admite en el queso un pH de entre 4,5 y 6,5, y un quesero no puede trabajar con ese intervalo. Entre un extremo y otro, la acidez se multiplica por cien: 4,5 es el pH de un queso fresco láctico y 6,5 es casi el de la leche. Dentro de él caben los valores de desmoldeo de las pastas blandas, las prensadas y las duras de la <a href="#tbl-parametros-familias" class="quarto-xref">Tabla&nbsp;<span>9.2</span></a>. Además, no se dice en qué momento se mide, aunque el pH de un queso cambia durante la maduración. Un intervalo así no indica cuándo desmoldar o salar, ni permite detectar una acidificación fallida.</p>
+<p>A veces la falta de cifras es deliberada. El pliego del Idiazabal fijaba la duración y la presión del prensado, y las suprimió porque dependen de la prensa, del tamaño del queso, de la temperatura y del pH <span class="citation" data-cites="modidiazabal">(<a href="referencias.html#ref-modidiazabal" role="doc-biblioref">Comisión Europea 2015</a>)</span>. El argumento es correcto, pero tiene otra salida: si no se puede fijar el medio, se puede fijar el resultado. Es lo que hace el Ossau-Iraty, que tampoco indica tiempo ni presión de prensado, pero no permite desmoldar hasta que el pH baja a 5,5.</p>
+<p>Cinco quesos no bastan para juzgar todos los pliegos de un país, ni un pliego con más cifras asegura por sí solo un queso mejor. Lo que aporta es una referencia común: el quesero sabe qué debe medir, y quien controla, qué debe comprobar.</p>
 </section>
 <section id="un-ejemplo-el-queso-ossau-iraty" class="level2">
 <h2 class="anchored" data-anchor-id="un-ejemplo-el-queso-ossau-iraty">Un ejemplo: el queso Ossau-Iraty</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="imagenes/008/packshot-tomes.webp" class="img-fluid figure-img"></p>
-<figcaption>Queso DOP Ossau-Iraty. Imagen reproducida de la página web de la <a href="https://www.ossau-iraty.fr/">DOP Ossay-Iraty</a></figcaption>
+<p><img src="imagenes/008/packshot-tomes.webp" class="img-fluid figure-img" style="width:65.0%" alt="Dos quesos Ossau-Iraty enteros, uno de ellos abierto, y una cuña."></p>
+<figcaption>Queso DOP Ossau-Iraty. Imagen reproducida de la página web de la <a href="https://www.ossau-iraty.fr/">DOP Ossau-Iraty</a></figcaption>
 </figure>
 </div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="imagenes/008/Diagramme-de-Fabrication Ossau-Iraty -fevrier-2018.png" class="img-fluid figure-img"></p>
-<figcaption>Diagrama de flujo de la fabricación</figcaption>
+<p>El Ossau-Iraty es un queso de oveja de pasta prensada del Bearne y del País Vasco francés. El sindicato que gestiona la denominación resume su elaboración en un diagrama de flujo (<a href="#fig-ossau-iraty" class="quarto-xref">Figura&nbsp;<span>9.2</span></a>) que puede servir de modelo por tres motivos:</p>
+<ul>
+<li><strong>Recorre todas las etapas en orden</strong> y distingue las obligatorias de las facultativas.</li>
+<li><strong>Asocia a cada etapa límites que se pueden medir</strong>: dosis, temperatura, tiempo, tamaño del grano o pH. La duración del salado se expresa en horas por kilo de queso, de modo que vale para los dos formatos.</li>
+<li><strong>Separa lo que corresponde a cada tipo de quesería.</strong> El tratamiento térmico y el deslactosado (la sustitución de una parte del suero por agua) solo se admiten en la industria; el tamizado con ortigas, en la granja; y el queso de puerto tiene sus propias condiciones.</li>
+</ul>
+<div id="fig-ossau-iraty" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagrama de flujo con las etapas de elaboración del Ossau-Iraty, desde la leche cruda de oveja hasta el etiquetado, y las condiciones que debe cumplir cada una.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ossau-iraty-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/008/diagrama_ossau_iraty.svg" class="img-fluid figure-img" style="width:96.0%" alt="Diagrama de flujo con las etapas de elaboración del Ossau-Iraty, desde la leche cruda de oveja hasta el etiquetado, y las condiciones que debe cumplir cada una.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ossau-iraty-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;9.2: Elaboración del Ossau-Iraty y condiciones de cada etapa. Traducido y redibujado a partir del diagrama del Syndicat AOP Ossau-Iraty, de febrero de 2018 <span class="citation" data-cites="ossauiraty2018">(<a href="referencias.html#ref-ossauiraty2018" role="doc-biblioref">Syndicat AOP Ossau-Iraty 2018</a>)</span>.
+</figcaption>
 </figure>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
@@ -513,11 +658,31 @@ Tabla&nbsp;9.2: Parámetros tecnológicos y composición de las grandes familias
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Las grandes familias de quesos (frescos, pastas blandas, azules, prensadas no cocidas y cocidas, duras, hiladas y fundidos) resultan de combinar de distinta forma la coagulación, el desuerado, el moldeado y la maduración. La comparación de sus esquemas de fabricación revela cómo pequeñas variaciones en el tipo de coagulación, el tratamiento del grano y la mineralización de la cuajada generan productos muy diferentes. Al interés nutricional del queso, concentrador de los componentes de la leche, se suma la exigencia de calidad higiénica frente a los principales patógenos. Las perspectivas de evolución pasan por el control fino de la textura, la producción dirigida de aroma y el aprovechamiento del desacoplamiento de las cinéticas para crear nuevas especialidades.</p>
+<p>Las grandes familias de quesos (frescos, pastas blandas, azules, prensadas no cocidas y cocidas, duras, hiladas y fundidos) resultan de combinar de distinta forma la coagulación, el desuerado, el moldeado y la maduración. La comparación de sus esquemas de fabricación revela cómo pequeñas variaciones en el tipo de coagulación, el tratamiento del grano y la mineralización de la cuajada generan productos muy diferentes. Al interés nutricional del queso, concentrador de los componentes de la leche, se suma la exigencia de calidad higiénica frente a los principales patógenos. Las perspectivas de evolución pasan por el control fino de la textura, la producción dirigida de aroma y el aprovechamiento del desacoplamiento de las cinéticas para crear nuevas especialidades. Los pliegos de condiciones de las DOP son más útiles para el quesero cuando fijan, etapa por etapa, límites que se pueden medir.</p>
 </div>
 </div>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-modidiazabal" class="csl-entry" role="listitem">
+Comisión Europea. 2015. <em>Publicación de una solicitud de modificación del pliego de condiciones de «Idiazábal» (2015/C 70/07)</em>. <a href="https://www.mapa.gob.es/gl/alimentacion/temas/calidad-diferenciada/duyanexoviidiazabalv6-5-14_tcm37-78958.pdf">https://www.mapa.gob.es/gl/alimentacion/temas/calidad-diferenciada/duyanexoviidiazabalv6-5-14_tcm37-78958.pdf</a>.
+</div>
+<div id="ref-pliegomanchego" class="csl-entry" role="listitem">
+Junta de Comunidades de Castilla-La Mancha. 2025. <em>Pliego de condiciones de la denominación de origen protegida «Queso Manchego»</em>. <a href="https://apliagri.castillalamancha.es/sites/default/files/2026-07/Pliego_Condiciones_DOP_Queso_Manchego_2025_0.pdf">https://apliagri.castillalamancha.es/sites/default/files/2026-07/Pliego_Condiciones_DOP_Queso_Manchego_2025_0.pdf</a>.
+</div>
+<div id="ref-pliegoidiazabal" class="csl-entry" role="listitem">
+Ministerio de Agricultura, Pesca y Alimentación. 2022. <em>Pliego de condiciones de la denominación de origen protegida «Idiazabal»</em>. <a href="https://www.mapa.gob.es/images/es/supra_idiazabal_mod_menor_2022_07_27docx_tcm30-377643.pdf">https://www.mapa.gob.es/images/es/supra_idiazabal_mod_menor_2022_07_27docx_tcm30-377643.pdf</a>.
+</div>
+<div id="ref-pliegogamoneu" class="csl-entry" role="listitem">
+Ministerio de Agricultura, Pesca y Alimentación. 2024. <em>Pliego de condiciones de la denominación de origen protegida «Gamonéu»</em>. <a href="https://mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/queso_gamoneu_2024_01_12_tcm30-210476.pdf">https://mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/queso_gamoneu_2024_01_12_tcm30-210476.pdf</a>.
+</div>
+<div id="ref-pliegoroncal" class="csl-entry" role="listitem">
+Ministerio de Agricultura, Pesca y Alimentación. s.&nbsp;f. <em>Pliego de condiciones de la denominación de origen protegida «Roncal»</em>. <a href="https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/59790">https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/59790</a>.
+</div>
+<div id="ref-ossauiraty2018" class="csl-entry" role="listitem">
+Syndicat AOP Ossau-Iraty. 2018. <em>Technologie de fabrication du fromage <span>AOP</span> <span>Ossau-Iraty</span></em>. <a href="https://espacepro.ossau-iraty.fr/wp-content/uploads/2018/06/Fromage-02-2018.pdf">https://espacepro.ossau-iraty.fr/wp-content/uploads/2018/06/Fromage-02-2018.pdf</a>.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
