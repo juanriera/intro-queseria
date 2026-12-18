@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 440" font-family="Libertinus Serif">
+<rect x="6" y="6" width="368" height="30" rx="5" fill="#e4eef7"/><text x="190" y="27" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">pH: solo el ácido suelto</text>
+<path d="M82 226H308V352Q308 366 294 366H96Q82 366 82 352Z" fill="#fbf5e3"/><path d="M82 226H308" stroke="#d9c58d" stroke-width="1.5"/>
+<path d="M74 178Q82 178 82 188V352Q82 366 96 366H294Q308 366 308 352V188Q308 178 316 178" fill="none" stroke="#666" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="128" cy="312" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M116 308q6 -10 12 0t12 0M117 320q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="105.4" cy="303.8" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="136.2" cy="289.4" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="150.6" cy="320.2" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="119.8" cy="334.6" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="192" cy="262" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M180 258q6 -10 12 0t12 0M181 270q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="168.0" cy="262.0" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="192.0" cy="238.0" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="216.0" cy="262.0" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="192.0" cy="286.0" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="262" cy="318" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M250 314q6 -10 12 0t12 0M251 326q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="239.4" cy="326.2" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="253.8" cy="295.4" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="284.6" cy="309.8" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="270.2" cy="340.6" r="8" fill="#fff" stroke="#999" stroke-width="1.4"/>
+<circle cx="116.0" cy="256.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="194.0" cy="334.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="268.0" cy="252.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<g transform="translate(11 0)">
+<path d="M228 118C228 72 244 68 262 72" fill="none" stroke="#444" stroke-width="3"/>
+<rect x="222" y="112" width="12" height="60" rx="5" fill="#444"/><rect x="224" y="172" width="8" height="104" fill="#e8eef2" stroke="#444" stroke-width="1.3"/><circle cx="228" cy="280" r="7" fill="#dbe9f3" stroke="#444" stroke-width="1.3"/></g>
+<rect x="270" y="52" width="88" height="58" rx="8" fill="#444"/><rect x="279" y="61" width="70" height="40" rx="4" fill="#e9efd8"/><text x="314" y="89" font-size="24" text-anchor="middle" fill="#222" font-weight="bold">6,7</text>
+<text x="206" y="90" font-size="15" text-anchor="end" fill="#444" font-weight="normal">pH-metro</text>
+<text x="190" y="398" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">Leche fresca: pH 6,7</text>
+<text x="190" y="420" font-size="15" text-anchor="middle" fill="#444" font-weight="normal">el electrodo no detecta el retenido</text>
+</svg>

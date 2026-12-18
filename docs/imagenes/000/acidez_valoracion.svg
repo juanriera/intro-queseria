@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 440" font-family="Libertinus Serif">
+<rect x="6" y="6" width="368" height="30" rx="5" fill="#e4eef7"/><text x="190" y="27" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">Acidez: todo el ácido</text>
+<path d="M82 226H308V352Q308 366 294 366H96Q82 366 82 352Z" fill="#fbf5e3"/><path d="M82 226H308" stroke="#d9c58d" stroke-width="1.5"/>
+<path d="M74 178Q82 178 82 188V352Q82 366 96 366H294Q308 366 308 352V188Q308 178 316 178" fill="none" stroke="#666" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="128" cy="312" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M116 308q6 -10 12 0t12 0M117 320q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="105.4" cy="303.8" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="136.2" cy="289.4" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="150.6" cy="320.2" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="119.8" cy="334.6" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="192" cy="262" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M180 258q6 -10 12 0t12 0M181 270q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="168.0" cy="262.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="192.0" cy="238.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="216.0" cy="262.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="192.0" cy="286.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="262" cy="318" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M250 314q6 -10 12 0t12 0M251 326q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="239.4" cy="326.2" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="253.8" cy="295.4" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="284.6" cy="309.8" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="270.2" cy="340.6" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="116.0" cy="256.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="194.0" cy="334.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="268.0" cy="252.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<path d="M185 48V148L189 160H193L197 148V48" fill="#fff" stroke="#666" stroke-width="1.8"/><path d="M186 84H196V148L192.5 158H189.500L186 148Z" fill="#9cc4e2"/>
+<path d="M185 58h6" stroke="#666" stroke-width="1"/>
+<path d="M185 68h6" stroke="#666" stroke-width="1"/>
+<path d="M185 78h6" stroke="#666" stroke-width="1"/>
+<path d="M185 88h6" stroke="#666" stroke-width="1"/>
+<path d="M185 98h6" stroke="#666" stroke-width="1"/>
+<path d="M185 108h6" stroke="#666" stroke-width="1"/>
+<path d="M185 118h6" stroke="#666" stroke-width="1"/>
+<path d="M185 128h6" stroke="#666" stroke-width="1"/>
+<path d="M185 138h6" stroke="#666" stroke-width="1"/>
+<rect x="180" y="146" width="22" height="6" rx="3" fill="#444"/>
+<path d="M191 170q-6 9 0 12q6 -3 0 -12Z" fill="#5b9bcb"/>
+<path d="M191 194q-6 9 0 12q6 -3 0 -12Z" fill="#5b9bcb"/>
+<text x="170" y="96" font-size="15" text-anchor="end" fill="#444" font-weight="normal">sosa</text><text x="212" y="96" font-size="15" text-anchor="start" fill="#444" font-weight="normal">bureta</text>
+<text x="190" y="398" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">Leche fresca: 15 °D</text>
+<text x="190" y="420" font-size="15" text-anchor="middle" fill="#444" font-weight="normal">la sosa neutraliza el suelto y el retenido</text>
+</svg>

@@ -173,10 +173,11 @@ La composición cambia también a lo largo del año. La @fig-estacional muestra 
 
 ![Variación estacional del contenido de grasa y de proteína y de la leche recibida en una quesería, para la leche de vaca, oveja y cabra. Medias mensuales ponderadas por volumen de 2003 a 2018; la banda indica el intervalo entre el año con el valor mínimo y el año con el valor máximo de cada mes. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/001/estacionalidad_especies.svg){#fig-estacional width=100%}
 
-Esta variación obliga a adaptar la elaboración por dos motivos (@fig-gp-lactosa):
+Esta variación obliga a adaptar la elaboración por tres motivos; los dos primeros se ven en la @fig-gp-lactosa:
 
 - **La relación entre la grasa y la proteína** apenas cambia en la leche de vaca (1,12–1,15) y en la de oveja (1,29–1,35), pero en la de cabra pasa de 1,33 en verano a 1,50 en diciembre. Para obtener siempre el mismo queso hay que corregirla, como se explica en el capítulo sobre la preparación de las leches (@sec-preparacion-leche).
 - **La lactosa** baja al avanzar la lactación y también con la mastitis, porque pasan más sales de la sangre a la leche. En la de vaca, con partos repartidos a lo largo del año, casi no varía (4,83–4,93 %); en la de oveja y la de cabra desciende en la segunda mitad de la campaña, hasta un mínimo cercano al 4,6 %.
+- **La capacidad tampón** (los «asientos» de la comparación inicial) aumenta y disminuye con la proteína y las sales. Una leche más rica, como la de otoño en estos datos, parte de una acidez titulable más alta y su pH baja más despacio, aunque los fermentos produzcan la misma cantidad de ácido; con una leche más pobre ocurre lo contrario. Por eso no conviene guiarse todo el año por los mismos tiempos ni por los mismos grados Dornic, sino por el pH de cada etapa.
 
 ![Variación estacional de la relación grasa/proteína (MG/MP) y de la lactosa en la leche de vaca, oveja y cabra recibida en una quesería. Medias mensuales ponderadas por volumen; relación MG/MP, 2003–2018; lactosa, 2015–2018. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/001/gp_lactosa_especies.svg){#fig-gp-lactosa width=100%}
 
@@ -206,6 +207,7 @@ Los datos de este capítulo proceden de las fuentes siguientes, ordenadas por te
 - **La micela de caseína:** los modelos de su estructura [@Dalgleish2011].
 - **La grasa:** la lipólisis de la leche [@deeth2006] y su efecto en los quesos de cabra [@morgan2001].
 - **Los oligosacáridos de la leche** de vaca, oveja y cabra [@vanleeuwen2020].
+- **La acidez, el pH y el poder tampón** en la práctica de la quesería [@pepcaprin2016].
 - **Los microorganismos de la leche:** [@Mayo2023; @montel2014].
 
 Los temas de este capítulo se tratan con más detalle técnico en *El queso como biorreactor* [@riera2026biorreactor].

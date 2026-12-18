@@ -1,1 +1,177 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="Libertinus Serif"><defs><marker id="f" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#444"/></marker><marker id="r" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#b5321f"/></marker></defs><text x="190.0" y="28.0" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold" font-style="normal">Una proteína es una cadena</text><path d="M45.0 80.7L60.2 80.8L75.4 78.8L90.6 75.0L105.8 70.3L121.0 65.5L136.2 61.6L151.4 59.4L166.6 59.2L181.8 61.1L197.0 64.8L212.2 69.5L227.4 74.3L242.6 78.3L257.8 80.6L273.0 80.8L288.2 78.9L303.4 75.3L318.6 70.6L333.8 65.8" fill="none" stroke="#777" stroke-width="2"/><circle cx="45.0" cy="80.7" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="60.2" cy="80.8" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/><circle cx="75.4" cy="78.8" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="90.6" cy="75.0" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="105.8" cy="70.3" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/><circle cx="121.0" cy="65.5" r="7.2" fill="#8a6fb0" stroke="#444" stroke-width="1"/><circle cx="136.2" cy="61.6" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="151.4" cy="59.4" r="7.2" fill="#c98fa8" stroke="#444" stroke-width="1"/><circle cx="166.6" cy="59.2" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="181.8" cy="61.1" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="197.0" cy="64.8" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/><circle cx="212.2" cy="69.5" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/><circle cx="227.4" cy="74.3" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="242.6" cy="78.3" r="7.2" fill="#8a6fb0" stroke="#444" stroke-width="1"/><circle cx="257.8" cy="80.6" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="273.0" cy="80.8" r="7.2" fill="#c98fa8" stroke="#444" stroke-width="1"/><circle cx="288.2" cy="78.9" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="303.4" cy="75.3" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/><circle cx="318.6" cy="70.6" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/><circle cx="333.8" cy="65.8" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/><text x="190.0" y="112.0" font-size="14.5" text-anchor="middle" fill="#444" font-weight="normal" font-style="normal">cada cuenta es un aminoácido</text><path d="M350 70h52" stroke="#444" stroke-width="2.6" marker-end="url(#f)"/><text x="376.0" y="54.0" font-size="13.5" text-anchor="middle" fill="#b5321f" font-weight="normal" font-style="normal">una enzima</text><text x="376.0" y="92.0" font-size="13.5" text-anchor="middle" fill="#b5321f" font-weight="normal" font-style="normal">la corta</text><path d="M425.0 80.7L440.2 80.8L455.4 78.8L470.6 75.0L485.8 70.3L501.0 65.5L516.2 61.6" fill="none" stroke="#777" stroke-width="2"/><circle cx="425.0" cy="80.7" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="440.2" cy="80.8" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/><circle cx="455.4" cy="78.8" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="470.6" cy="75.0" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="485.8" cy="70.3" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/><circle cx="501.0" cy="65.5" r="7.2" fill="#8a6fb0" stroke="#444" stroke-width="1"/><circle cx="516.2" cy="61.6" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/><path d="M543.4 67.0L558.6 68.6L573.8 71.9L589.0 76.5L604.2 81.4" fill="none" stroke="#777" stroke-width="2"/><circle cx="543.4" cy="67.0" r="7.2" fill="#c98fa8" stroke="#444" stroke-width="1"/><circle cx="558.6" cy="68.6" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="573.8" cy="71.9" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="589.0" cy="76.5" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/><circle cx="604.2" cy="81.4" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/><path d="M631.4 75.9L646.6 77.0L661.8 76.0L677.0 73.0L692.2 68.6L707.4 63.8" fill="none" stroke="#777" stroke-width="2"/><circle cx="631.4" cy="75.9" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="646.6" cy="77.0" r="7.2" fill="#8a6fb0" stroke="#444" stroke-width="1"/><circle cx="661.8" cy="76.0" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="677.0" cy="73.0" r="7.2" fill="#c98fa8" stroke="#444" stroke-width="1"/><circle cx="692.2" cy="68.6" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="707.4" cy="63.8" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/><text x="572.0" y="28.0" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold" font-style="normal">Los trozos son péptidos</text><text x="572.0" y="112.0" font-size="14.5" text-anchor="middle" fill="#444" font-weight="normal" font-style="normal">es la proteólisis de la maduración</text><path d="M40 140H720" stroke="#bbb" stroke-width="1" stroke-dasharray="4 4"/><text x="190.0" y="170.0" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold" font-style="normal">Proteína sérica en la leche cruda</text><path d="M191.3 238.9L207.3 241.2L204.4 253.5L191.5 256.8L172.9 256.6L175.6 240.5L175.8 226.4L189.3 225.8L207.2 223.8L221.7 225.2L222.4 240.3L220.1 254.5L205.7 269.5L191.4 272.6L173.5 271.8L159.7 254.0L160.1 241.1L158.2 222.9L173.6 210.1L189.9 210.3L204.1 207.4" fill="none" stroke="#777" stroke-width="2"/><circle cx="191.3" cy="238.9" r="7.4" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="207.3" cy="241.2" r="7.4" fill="#3f8fb5" stroke="#444" stroke-width="1"/><circle cx="204.4" cy="253.5" r="7.4" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="191.5" cy="256.8" r="7.4" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="172.9" cy="256.6" r="7.4" fill="#e8c93c" stroke="#444" stroke-width="1"/><circle cx="175.6" cy="240.5" r="7.4" fill="#8a6fb0" stroke="#444" stroke-width="1"/><circle cx="175.8" cy="226.4" r="7.4" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="189.3" cy="225.8" r="7.4" fill="#c98fa8" stroke="#444" stroke-width="1"/><circle cx="207.2" cy="223.8" r="7.4" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="221.7" cy="225.2" r="7.4" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="222.4" cy="240.3" r="7.4" fill="#3f8fb5" stroke="#444" stroke-width="1"/><circle cx="220.1" cy="254.5" r="7.4" fill="#e8c93c" stroke="#444" stroke-width="1"/><circle cx="205.7" cy="269.5" r="7.4" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="191.4" cy="272.6" r="7.4" fill="#8a6fb0" stroke="#444" stroke-width="1"/><circle cx="173.5" cy="271.8" r="7.4" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="159.7" cy="254.0" r="7.4" fill="#c98fa8" stroke="#444" stroke-width="1"/><circle cx="160.1" cy="241.1" r="7.4" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="158.2" cy="222.9" r="7.4" fill="#e8c93c" stroke="#444" stroke-width="1"/><circle cx="173.6" cy="210.1" r="7.4" fill="#3f8fb5" stroke="#444" stroke-width="1"/><circle cx="189.9" cy="210.3" r="7.4" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="204.1" cy="207.4" r="7.4" fill="#d7402b" stroke="#444" stroke-width="1"/><text x="190.0" y="312.0" font-size="14.5" text-anchor="middle" fill="#444" font-weight="normal" font-style="normal">plegada, con una forma propia</text><path d="M350 240h52" stroke="#444" stroke-width="2.6" marker-end="url(#f)"/><text x="376.0" y="224.0" font-size="13.5" text-anchor="middle" fill="#b5321f" font-weight="normal" font-style="normal">calor</text><text x="572.0" y="170.0" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold" font-style="normal">Desnaturalizada</text><path d="M468.2 240.0L475.9 253.3L484.9 265.6L498.1 271.9L510.4 263.4L519.4 251.1L527.8 238.3L537.3 226.4L550.8 220.5L563.3 228.7L572.7 240.8L581.6 253.1L592.3 263.9L606.6 264.0L617.0 253.1L625.1 240.2L632.8 227.0L641.3 214.4L653.2 205.3L666.6 211.0L675.8 223.1" fill="none" stroke="#777" stroke-width="2"/><circle cx="468.2" cy="240.0" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="475.9" cy="253.3" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/><circle cx="484.9" cy="265.6" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="498.1" cy="271.9" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="510.4" cy="263.4" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/><circle cx="519.4" cy="251.1" r="7.2" fill="#8a6fb0" stroke="#444" stroke-width="1"/><circle cx="527.8" cy="238.3" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="537.3" cy="226.4" r="7.2" fill="#c98fa8" stroke="#444" stroke-width="1"/><circle cx="550.8" cy="220.5" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="563.3" cy="228.7" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="572.7" cy="240.8" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/><circle cx="581.6" cy="253.1" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/><circle cx="592.3" cy="263.9" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="606.6" cy="264.0" r="7.2" fill="#8a6fb0" stroke="#444" stroke-width="1"/><circle cx="617.0" cy="253.1" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/><circle cx="625.1" cy="240.2" r="7.2" fill="#c98fa8" stroke="#444" stroke-width="1"/><circle cx="632.8" cy="227.0" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/><circle cx="641.3" cy="214.4" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/><circle cx="653.2" cy="205.3" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/><circle cx="666.6" cy="211.0" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/><circle cx="675.8" cy="223.1" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/><text x="572.0" y="312.0" font-size="14.5" text-anchor="middle" fill="#444" font-weight="normal" font-style="normal">pierde la forma, pero no se rompe la cadena</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 486" font-family="Libertinus Serif"><defs><marker id="f" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#444"/></marker></defs>
+<text x="190" y="26" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">Toda proteína es una cadena</text>
+<text x="570" y="26" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">Los trozos son péptidos</text>
+<path d="M57.0 68.0L70.4 71.4L83.8 73.9L97.2 75.0L110.6 74.4L124.0 72.2L137.4 69.0L150.8 65.5L164.2 62.7L177.6 61.2L191.0 61.3L204.4 63.1L217.8 66.0L231.2 69.5L244.6 72.6L258.0 74.6L271.4 74.9L284.8 73.6L298.2 70.9L311.6 67.5" fill="none" stroke="#777" stroke-width="2"/>
+<circle cx="57.0" cy="68.0" r="6.6" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="70.4" cy="71.4" r="6.6" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="83.8" cy="73.9" r="6.6" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="97.2" cy="75.0" r="6.6" fill="#8e6bb0" stroke="#444" stroke-width="1"/>
+<circle cx="110.6" cy="74.4" r="6.6" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="124.0" cy="72.2" r="6.6" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="137.4" cy="69.0" r="6.6" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="150.8" cy="65.5" r="6.6" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="164.2" cy="62.7" r="6.6" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="177.6" cy="61.2" r="6.6" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="191.0" cy="61.3" r="6.6" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="204.4" cy="63.1" r="6.6" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="217.8" cy="66.0" r="6.6" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="231.2" cy="69.5" r="6.6" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="244.6" cy="72.6" r="6.6" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="258.0" cy="74.6" r="6.6" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="271.4" cy="74.9" r="6.6" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="284.8" cy="73.6" r="6.6" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="298.2" cy="70.9" r="6.6" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="311.6" cy="67.5" r="6.6" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<path d="M428.0 74.6L441.4 72.4L454.8 70.2L468.2 68.0L481.6 65.8L495.0 63.6L508.4 61.4" fill="none" stroke="#777" stroke-width="2"/>
+<circle cx="428.0" cy="74.6" r="6.6" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="441.4" cy="72.4" r="6.6" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="454.8" cy="70.2" r="6.6" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="468.2" cy="68.0" r="6.6" fill="#8e6bb0" stroke="#444" stroke-width="1"/>
+<circle cx="481.6" cy="65.8" r="6.6" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="495.0" cy="63.6" r="6.6" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="508.4" cy="61.4" r="6.6" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<path d="M532.0 60.3L545.4 63.4L558.8 66.5L572.2 69.5L585.6 72.6L599.0 75.7" fill="none" stroke="#777" stroke-width="2"/>
+<circle cx="532.0" cy="60.3" r="6.6" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="545.4" cy="63.4" r="6.6" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="558.8" cy="66.5" r="6.6" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="572.2" cy="69.5" r="6.6" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="585.6" cy="72.6" r="6.6" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="599.0" cy="75.7" r="6.6" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<path d="M623.0 74.6L636.4 72.4L649.8 70.2L663.2 68.0L676.6 65.8L690.0 63.6L703.4 61.4" fill="none" stroke="#777" stroke-width="2"/>
+<circle cx="623.0" cy="74.6" r="6.6" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="636.4" cy="72.4" r="6.6" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="649.8" cy="70.2" r="6.6" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="663.2" cy="68.0" r="6.6" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="676.6" cy="65.8" r="6.6" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="690.0" cy="63.6" r="6.6" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="703.4" cy="61.4" r="6.6" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<path d="M351 68H402" stroke="#444" stroke-width="2.6" marker-end="url(#f)"/>
+<text x="377" y="55" font-size="14" text-anchor="middle" fill="#b5321f" font-weight="normal">una enzima</text>
+<text x="377" y="91" font-size="14" text-anchor="middle" fill="#b5321f" font-weight="normal">la corta</text>
+<text x="190" y="106" font-size="15" text-anchor="middle" fill="#444" font-weight="normal">dibujada estirada, para ver las cuentas</text>
+<text x="570" y="106" font-size="15" text-anchor="middle" fill="#444" font-weight="normal">es la proteólisis de la maduración</text>
+<path d="M40 128H720" stroke="#bbb" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="190" y="156" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">Proteína sérica: plegada y compacta</text>
+<text x="570" y="156" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">Desnaturalizada: se despliega</text>
+<path d="M181.3 183.4L194.5 189.2L207.6 195.1L220.8 200.9L228.4 219.2L215.3 213.4L202.1 207.5L189.0 201.6L175.8 195.8L162.6 189.9L157.1 202.4L170.3 208.2L183.4 214.1L196.6 219.9L209.7 225.8L222.9 231.6L217.4 244.1L204.2 238.2L191.0 232.4L177.9 226.5L164.7 220.6L151.6 214.8L159.2 233.1L172.4 238.9L185.5 244.8L198.7 250.6" fill="none" stroke="#777" stroke-width="2"/>
+<circle cx="181.3" cy="183.4" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="194.5" cy="189.2" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="207.6" cy="195.1" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="220.8" cy="200.9" r="7.2" fill="#8e6bb0" stroke="#444" stroke-width="1"/>
+<circle cx="228.4" cy="219.2" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="215.3" cy="213.4" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="202.1" cy="207.5" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="189.0" cy="201.6" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="175.8" cy="195.8" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="162.6" cy="189.9" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="157.1" cy="202.4" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="170.3" cy="208.2" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="183.4" cy="214.1" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="196.6" cy="219.9" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="209.7" cy="225.8" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="222.9" cy="231.6" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="217.4" cy="244.1" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="204.2" cy="238.2" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="191.0" cy="232.4" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="177.9" cy="226.5" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="164.7" cy="220.6" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="151.6" cy="214.8" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="159.2" cy="233.1" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="172.4" cy="238.9" r="7.2" fill="#8e6bb0" stroke="#444" stroke-width="1"/>
+<circle cx="185.5" cy="244.8" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="198.7" cy="250.6" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<path d="M544.0 219.2L547.3 204.4L553.4 190.4L565.9 181.8L579.5 188.5L594.3 191.8L609.4 190.2L623.4 184.2L636.7 191.7L649.2 200.3L642.3 213.9L636.0 227.7L632.2 242.4L620.6 252.2L606.9 245.5L598.7 232.7L583.8 235.3L571.9 225.8L560.8 236.2L549.6 246.4L535.2 251.3L530.6 236.8L522.9 223.7L517.5 209.5L503.1 204.8L490.8 213.7" fill="none" stroke="#777" stroke-width="2"/>
+<circle cx="544.0" cy="219.2" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="547.3" cy="204.4" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="553.4" cy="190.4" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="565.9" cy="181.8" r="7.2" fill="#8e6bb0" stroke="#444" stroke-width="1"/>
+<circle cx="579.5" cy="188.5" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="594.3" cy="191.8" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="609.4" cy="190.2" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="623.4" cy="184.2" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="636.7" cy="191.7" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="649.2" cy="200.3" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="642.3" cy="213.9" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="636.0" cy="227.7" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="632.2" cy="242.4" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="620.6" cy="252.2" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="606.9" cy="245.5" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="598.7" cy="232.7" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="583.8" cy="235.3" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="571.9" cy="225.8" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="560.8" cy="236.2" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="549.6" cy="246.4" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="535.2" cy="251.3" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="530.6" cy="236.8" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="522.9" cy="223.7" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="517.5" cy="209.5" r="7.2" fill="#8e6bb0" stroke="#444" stroke-width="1"/>
+<circle cx="503.1" cy="204.8" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="490.8" cy="213.7" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<path d="M351 217H402" stroke="#444" stroke-width="2.6" marker-end="url(#f)"/>
+<text x="377" y="204" font-size="14" text-anchor="middle" fill="#b5321f" font-weight="normal">calor</text>
+<text x="377" y="240" font-size="14" text-anchor="middle" fill="#b5321f" font-weight="normal">intenso</text>
+<text x="190" y="284" font-size="15" text-anchor="middle" fill="#444" font-weight="normal">tiene una forma propia</text>
+<text x="570" y="284" font-size="15" text-anchor="middle" fill="#444" font-weight="normal">pierde la forma, pero la cadena no se rompe</text>
+<path d="M40 306H720" stroke="#bbb" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="190" y="334" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">Caseína: plegado suelto y abierto</text>
+<text x="570" y="334" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">Apenas cambia</text>
+<path d="M179.6 381.3L183.1 396.1L195.0 405.6L203.6 418.2L213.6 429.6L223.6 441.1L238.7 439.6L250.3 429.7L244.8 415.5L240.8 400.9L226.6 395.6L222.3 381.0L213.7 368.4L201.2 359.8L186.0 359.8L170.8 359.6L155.6 359.3L140.4 360.3L129.7 371.1L136.1 384.9L150.6 389.4L159.8 401.5L171.3 411.5L159.7 421.2L152.3 434.6L141.0 444.7" fill="none" stroke="#777" stroke-width="2"/>
+<circle cx="179.6" cy="381.3" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="183.1" cy="396.1" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="195.0" cy="405.6" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="203.6" cy="418.2" r="7.2" fill="#8e6bb0" stroke="#444" stroke-width="1"/>
+<circle cx="213.6" cy="429.6" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="223.6" cy="441.1" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="238.7" cy="439.6" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="250.3" cy="429.7" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="244.8" cy="415.5" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="240.8" cy="400.9" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="226.6" cy="395.6" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="222.3" cy="381.0" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="213.7" cy="368.4" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="201.2" cy="359.8" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="186.0" cy="359.8" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="170.8" cy="359.6" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="155.6" cy="359.3" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="140.4" cy="360.3" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="129.7" cy="371.1" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="136.1" cy="384.9" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="150.6" cy="389.4" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="159.8" cy="401.5" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="171.3" cy="411.5" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="159.7" cy="421.2" r="7.2" fill="#8e6bb0" stroke="#444" stroke-width="1"/>
+<circle cx="152.3" cy="434.6" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="141.0" cy="444.7" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<path d="M559.6 384.3L565.5 398.4L577.9 406.2L584.8 416.7L592.3 426.7L600.6 438.3L616.4 438.1L630.3 430.3L627.2 417.9L623.7 403.9L607.8 397.8L601.0 381.4L590.8 366.9L578.9 357.0L566.1 357.0L553.2 358.2L538.5 359.9L521.6 362.7L508.3 374.1L513.2 387.2L528.4 389.8L540.0 399.9L553.7 408.6L542.5 418.5L533.5 433.2L519.6 445.4" fill="none" stroke="#777" stroke-width="2"/>
+<circle cx="559.6" cy="384.3" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="565.5" cy="398.4" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="577.9" cy="406.2" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="584.8" cy="416.7" r="7.2" fill="#8e6bb0" stroke="#444" stroke-width="1"/>
+<circle cx="592.3" cy="426.7" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="600.6" cy="438.3" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="616.4" cy="438.1" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="630.3" cy="430.3" r="7.2" fill="#7fb069" stroke="#444" stroke-width="1"/>
+<circle cx="627.2" cy="417.9" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="623.7" cy="403.9" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="607.8" cy="397.8" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="601.0" cy="381.4" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="590.8" cy="366.9" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="578.9" cy="357.0" r="7.2" fill="#e8c93c" stroke="#444" stroke-width="1"/>
+<circle cx="566.1" cy="357.0" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="553.2" cy="358.2" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="538.5" cy="359.9" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="521.6" cy="362.7" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="508.3" cy="374.1" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="513.2" cy="387.2" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<circle cx="528.4" cy="389.8" r="7.2" fill="#3f8fb5" stroke="#444" stroke-width="1"/>
+<circle cx="540.0" cy="399.9" r="7.2" fill="#d7402b" stroke="#444" stroke-width="1"/>
+<circle cx="553.7" cy="408.6" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="542.5" cy="418.5" r="7.2" fill="#8e6bb0" stroke="#444" stroke-width="1"/>
+<circle cx="533.5" cy="433.2" r="7.2" fill="#c98aa8" stroke="#444" stroke-width="1"/>
+<circle cx="519.6" cy="445.4" r="7.2" fill="#ee9a3a" stroke="#444" stroke-width="1"/>
+<path d="M351 402H402" stroke="#444" stroke-width="2.6" marker-end="url(#f)"/>
+<text x="377" y="389" font-size="14" text-anchor="middle" fill="#b5321f" font-weight="normal">calor</text>
+<text x="377" y="425" font-size="14" text-anchor="middle" fill="#b5321f" font-weight="normal">intenso</text>
+<text x="190" y="476" font-size="15" text-anchor="middle" fill="#444" font-weight="normal">no tiene una forma fija que perder</text>
+<text x="570" y="476" font-size="15" text-anchor="middle" fill="#444" font-weight="normal">por eso resiste mejor el calor</text>
+</svg>

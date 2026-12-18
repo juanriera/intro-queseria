@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="Libertinus Serif">
+<defs><marker id="f" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#444"/></marker></defs>
+<g transform="translate(0 0)">
+<rect x="6" y="6" width="368" height="30" rx="5" fill="#e4eef7"/><text x="190" y="27" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">Antes: quedan asientos libres</text>
+<g transform="translate(0 -122)"><path d="M82 226H308V352Q308 366 294 366H96Q82 366 82 352Z" fill="#fbf5e3"/><path d="M82 226H308" stroke="#d9c58d" stroke-width="1.5"/><path d="M74 178Q82 178 82 188V352Q82 366 96 366H294Q308 366 308 352V188Q308 178 316 178" fill="none" stroke="#666" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="128" cy="312" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M116 308q6 -10 12 0t12 0M117 320q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="104.5" cy="303.4" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="136.6" cy="288.5" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="151.5" cy="320.6" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="119.4" cy="335.5" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="138.6" cy="334.7" r="8" fill="none" stroke="#b99a55" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+<circle cx="105.3" cy="322.6" r="8" fill="none" stroke="#b99a55" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+<circle cx="192" cy="262" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M180 258q6 -10 12 0t12 0M181 270q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="167.0" cy="262.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="192.0" cy="237.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="217.0" cy="262.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="192.0" cy="287.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="209.7" cy="279.7" r="8" fill="none" stroke="#b99a55" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+<circle cx="174.3" cy="279.7" r="8" fill="none" stroke="#b99a55" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+<circle cx="262" cy="318" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M250 314q6 -10 12 0t12 0M251 326q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="238.5" cy="326.6" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="253.4" cy="294.5" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="285.5" cy="309.4" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="270.6" cy="341.5" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="251.4" cy="340.7" r="8" fill="none" stroke="#b99a55" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+<circle cx="239.3" cy="307.4" r="8" fill="none" stroke="#b99a55" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+<circle cx="116.0" cy="256.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="194.0" cy="334.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="268.0" cy="252.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+</g>
+<text x="190" y="272" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">acidez: 15 °D</text><text x="190" y="294" font-size="15" text-anchor="middle" fill="#444" font-weight="normal">quince puntos: doce sentados y tres de pie</text></g>
+<g transform="translate(380 0)">
+<rect x="6" y="6" width="368" height="30" rx="5" fill="#e4eef7"/><text x="190" y="27" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">Después: hay más ácido</text>
+<g transform="translate(0 -122)"><path d="M82 226H308V352Q308 366 294 366H96Q82 366 82 352Z" fill="#fbf5e3"/><path d="M82 226H308" stroke="#d9c58d" stroke-width="1.5"/><path d="M74 178Q82 178 82 188V352Q82 366 96 366H294Q308 366 308 352V188Q308 178 316 178" fill="none" stroke="#666" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="128" cy="312" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M116 308q6 -10 12 0t12 0M117 320q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="104.5" cy="303.4" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="136.6" cy="288.5" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="151.5" cy="320.6" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="119.4" cy="335.5" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="138.6" cy="334.7" r="8" fill="#ef9a3a" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="105.3" cy="322.6" r="8" fill="#ef9a3a" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="192" cy="262" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M180 258q6 -10 12 0t12 0M181 270q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="167.0" cy="262.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="192.0" cy="237.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="217.0" cy="262.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="192.0" cy="287.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="209.7" cy="279.7" r="8" fill="#ef9a3a" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="174.3" cy="279.7" r="8" fill="#ef9a3a" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="262" cy="318" r="22" fill="#f6e3b4" stroke="#c8962f" stroke-width="1.6"/><path d="M250 314q6 -10 12 0t12 0M251 326q5 -9 11 0t11 -2" fill="none" stroke="#c8962f" stroke-width="1.6"/>
+<circle cx="238.5" cy="326.6" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="253.4" cy="294.5" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="285.5" cy="309.4" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="270.6" cy="341.5" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="251.4" cy="340.7" r="8" fill="none" stroke="#b99a55" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+<circle cx="239.3" cy="307.4" r="8" fill="none" stroke="#b99a55" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+<circle cx="116.0" cy="256.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="194.0" cy="334.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="268.0" cy="252.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/>
+<circle cx="292.0" cy="276.0" r="8" fill="#ef9a3a" stroke="#b5321f" stroke-width="1.4"/>
+</g>
+<text x="190" y="272" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">acidez: 20 °D</text><text x="190" y="294" font-size="15" text-anchor="middle" fill="#444" font-weight="normal">cinco puntos más: cuatro sentados y uno de pie</text></g>
+<path d="M340 170H420" stroke="#444" stroke-width="2.4" marker-end="url(#f)"/>
+<circle cx="110.0" cy="333.0" r="8" fill="#b5321f" stroke="#b5321f" stroke-width="1.4"/><text x="125" y="338" font-size="15" text-anchor="start" fill="#444" font-weight="normal">ácido de la leche</text>
+<circle cx="285.0" cy="333.0" r="8" fill="#ef9a3a" stroke="#b5321f" stroke-width="1.4"/><text x="300" y="338" font-size="15" text-anchor="start" fill="#444" font-weight="normal">ácido añadido o producido</text>
+<circle cx="540.0" cy="333.0" r="8" fill="none" stroke="#b99a55" stroke-width="1.4" stroke-dasharray="2.5 2"/><text x="555" y="338" font-size="15" text-anchor="start" fill="#444" font-weight="normal">asiento libre</text>
+</svg>
