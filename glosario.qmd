@@ -6,11 +6,15 @@
 
 **Afinado.** véase **maduración**.
 
+**Aminoácido.** Cada una de las unidades que, unidas en cadena, forman las proteínas. Los aminoácidos libres que se acumulan durante la maduración contribuyen al sabor del queso y son el punto de partida de muchos aromas.
+
 **Bacterias lácticas.** Bacterias que fermentan la lactosa a ácido láctico. Son responsables de la acidificación de la leche y de la cuajada, y contribuyen al aroma y a la textura del queso. Se dividen en mesófilas y termófilas según su temperatura óptima de crecimiento.
 
 **Bacteriófago.** Virus que infecta a las bacterias. En la quesería puede destruir los fermentos y detener la acidificación. No afecta a las personas.
 
 **Bactofugación.** Centrifugación de la leche a alta velocidad para eliminar bacterias y, sobre todo, esporas de *Clostridium*.
+
+**Capacidad tampón.** Véase *poder tampón*.
 
 **Caseína.** Principal grupo de proteínas de la leche, que representa alrededor del 80 % de sus proteínas. Se organiza en micelas y es la proteína que forma el queso. Comprende cuatro fracciones: αs1, αs2, β y κ.
 
@@ -36,9 +40,15 @@
 
 **Cuajo.** Preparado enzimático que coagula la leche. El cuajo animal procede del abomaso de rumiantes lactantes y contiene quimosina y pepsina. Existen también coagulantes microbianos, vegetales y quimosina obtenida por fermentación.
 
+**Curva de pH.** Representación de la evolución del pH a lo largo del tiempo. Sirve para seguir la acidificación en la leche, en la cuajada y en el queso, y para comparar unas fabricaciones con otras. También se llama curva de acidificación.
+
 **Desmineralización.** Pérdida de calcio y fosfato de la micela o de la cuajada al descender el pH. Una cuajada muy desmineralizada da pastas frágiles; una poco desmineralizada, pastas firmes y elásticas.
 
+**Desnaturalización.** Pérdida de la forma plegada de una proteína, por el calor u otras causas, sin que se rompa la cadena de aminoácidos. Afecta a las proteínas séricas y a las enzimas, que pierden su actividad; las caseínas, sin una forma fija, apenas se alteran con el calor.
+
 **Desuerado.** Separación del suero del coágulo. Fija la humedad, la mineralización y el pH de la cuajada.
+
+**Efecto tampón.** Véase *poder tampón*.
 
 **Emulsión.** Mezcla de dos líquidos que no se disuelven entre sí, uno de ellos repartido en gotas dentro del otro. En la leche, la grasa forma una emulsión en el agua.
 
@@ -53,6 +63,8 @@
 **Finos.** Partículas pequeñas de cuajada que se desprenden durante el corte y la agitación y se pierden con el suero, reduciendo el rendimiento.
 
 **Fosfato cálcico coloidal.** Fosfato cálcico asociado a las micelas de caseína, que actúa como cemento entre las fracciones de caseína. Se solubiliza al acidificarse la leche.
+
+**Grado Dornic (°D).** Véase *acidez titulable*.
 
 **Grano.** Fragmento de coágulo obtenido por el corte. Su tamaño condiciona la salida del suero: cuanto más pequeño es el grano, más seca resulta la cuajada.
 
@@ -94,13 +106,15 @@
 
 **Pasteurización.** Tratamiento térmico de la leche que destruye los microorganismos patógenos, por ejemplo a 72 °C durante 15 s. Elimina también buena parte de la flora natural.
 
+**Péptido.** Cadena corta de aminoácidos, resultado de la rotura de una proteína. Algunos péptidos son amargos.
+
 **Perfil sensorial.** Conjunto de los atributos sensoriales de un queso, con el valor y el intervalo de aceptación de cada uno.
 
-**pH.** Medida de la acidez real (concentración de protones libres). La leche fresca tiene un pH de 6,6–6,7; el pH desciende durante la acidificación y condiciona la coagulación, el desuerado y la textura.
+**pH.** Medida de la acidez real (concentración de protones libres). La leche fresca tiene un pH de 6,6–6,8; el pH desciende durante la acidificación y condiciona la coagulación, el desuerado y la textura.
 
 **Plasmina.** Enzima propia de la leche que corta las caseínas. Resiste la pasteurización y actúa durante la maduración.
 
-**Poder tampón.** Capacidad de la leche, de la cuajada o del queso para resistir los cambios de pH. Cuanto mayor es, más ácido hace falta para que el pH baje.
+**Poder tampón.** Capacidad de la leche, de la cuajada o del queso para resistir los cambios de pH. Cuanto mayor es, más ácido hace falta para que el pH baje. En la leche se debe sobre todo a las caseínas y a las sales, y varía con la composición. También se llama **capacidad tampón** o **efecto tampón**.
 
 **Postacidificación.** Acidificación que se produce después del salado, cuando queda lactosa residual. Provoca exudación de suero y defectos de sabor y textura.
 
@@ -110,9 +124,11 @@
 
 **Proteólisis.** Degradación de las proteínas, sobre todo de las caseínas, en péptidos y aminoácidos. Es la transformación central de la maduración y determina la textura y buena parte del aroma.
 
+**Protón (H⁺).** Partícula con carga positiva que los ácidos liberan en el agua. El pH depende de la cantidad de protones libres; en el capítulo inicial se les llama «ácido suelto».
+
 **Psicrótrofos.** Microorganismos capaces de crecer en la leche refrigerada. Algunos producen enzimas que resisten la pasteurización y causan defectos en el queso.
 
-**Punto isoeléctrico.** pH al que las caseínas pierden su carga neta y precipitan (pH ≈ 4,6). Es el fundamento de la coagulación ácida.
+**Punto isoeléctrico.** pH al que se anula la carga eléctrica neta de una proteína. Cada proteína tiene el suyo; el de las caseínas está en torno a 4,6. A ese pH las caseínas dejan de repelerse, se unen y precipitan, lo que constituye el fundamento de la coagulación ácida.
 
 **Rendimiento quesero.** Cantidad de queso obtenida a partir de una cantidad de leche. Se expresa en litros de leche por kilogramo de queso o, con más rigor, mediante los coeficientes de recuperación de la grasa y de la proteína.
 
@@ -124,7 +140,7 @@
 
 **Siembra.** Adición de fermentos a la leche. Puede hacerse con fermentos tradicionales, mediante una cuba de fermentos o por siembra directa con fermentos concentrados.
 
-**Sinéresis.** Contracción de la red del gel, que expulsa el suero retenido en su interior. Es el mecanismo del desuerado.
+**Sinéresis.** Contracción espontánea de la red del gel, que expulsa el suero retenido en su interior. Es el mecanismo del desuerado; el quesero la facilita y la regula con el corte, la agitación y el calentamiento.
 
 **Termización.** Tratamiento térmico moderado, menos intenso que la pasteurización, que reduce la carga microbiana de la leche conservando parte de su flora.
 
