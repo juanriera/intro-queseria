@@ -43,7 +43,15 @@ La idea central es sencilla: **la caseína es la estructura del queso y la grasa
 
 Estos componentes se encuentran en la leche en tres estados a la vez (@fig-emulsion). La grasa forma una **emulsión** de glóbulos; las caseínas, una **suspensión coloidal** de micelas; y la lactosa, las sales y las proteínas séricas, una **disolución**. Cada parte se comporta de forma distinta: las micelas coagulan y forman la red, la grasa queda atrapada en ella y lo disuelto se va con el suero, salvo lo que contiene el agua que retiene el queso.
 
-![La leche como emulsión, suspensión coloidal y disolución. Elaboración propia.](imagenes/001/leche_emulsion_suspension.svg){#fig-emulsion width=95%}
+![La leche como emulsión, suspensión coloidal y disolución, vista a tres aumentos sucesivos. Cada círculo amplía la zona marcada en el anterior: 10 veces y después 20 veces, 200 en total. Los tamaños de las proteínas séricas, la lactosa y los iones son orientativos. Elaboración propia.](imagenes/001/leche_emulsion_suspension.svg){#fig-emulsion width=100%}
+
+| | Emulsión | Suspensión coloidal | Disolución |
+|:---|:---|:---|:---|
+| **Fase dispersa** | Gotas de grasa | Partículas coloidales hidratadas | Moléculas e iones disueltos |
+| **Separación** | Centrífuga (desnatado) | Coagulación; retención en membrana | No sedimenta; pasa al suero |
+| **En el queso** | Atrapada en el gel | Forma la red del gel | Solo lo disuelto en el agua retenida |
+
+: Las tres fases de la leche y su comportamiento en la quesería. {#tbl-fases-leche}
 
 Además del extracto seco total, en quesería se utiliza el **extracto seco magro** (ESM), que es el extracto seco sin la grasa. También importa la **relación entre la grasa y la proteína**, que orienta hacia un tipo de queso u otro y se ajusta en la preparación de la leche.
 
