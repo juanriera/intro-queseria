@@ -47,7 +47,7 @@
 <circle cx="452.9" cy="49" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
 <text x="452.9" y="106" font-size="14" text-anchor="middle" fill="#444" font-weight="normal">bicarbonato</text>
 <text x="452.9" y="122" font-size="14" text-anchor="middle" fill="#444" font-weight="normal">en agua</text>
-<path d="M234.3 132L60 178H700L380.0 132Z" fill="#999" fill-opacity=".14"/>
+<path d="M234.3 132L60 178H700L380.0 132Z" fill="#f1f1f1"/>
 <text x="380.0" y="168" font-size="17" text-anchor="middle" fill="#1f5f99" font-weight="bold">La zona del queso</text>
 <rect x="60" y="178" width="640" height="30" fill="url(#h)"/>
 <path d="M60.0 208v8" stroke="#444" stroke-width="1.3"/>

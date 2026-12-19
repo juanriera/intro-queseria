@@ -6,7 +6,6 @@
 /.quarto/
 /_freeze/
 /_jupyter/
-/_libro/
 /_book/
 /_documentos/
 /_capitulo_pdf/
@@ -14,3 +13,8 @@
 
 **/*.quarto_ipynb
 /*_files/
+
+/imprenta/
+/portada/
+/_A4/
+/_pdf_tmp/

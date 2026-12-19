@@ -161,7 +161,7 @@ perfil <- tribble(
          estado = if_else(cata >= min & cata <= max, "Dentro del intervalo", "Fuera del intervalo"))
 
 ggplot(perfil, aes(y = y)) +
-  geom_ribbon(aes(xmin = min, xmax = max), fill = "#0072B2", alpha = 0.18, orientation = "y") +
+  geom_ribbon(aes(xmin = min, xmax = max), fill = "#D1E6F1", orientation = "y") +
   geom_path(aes(x = ideal), colour = "#0072B2", linewidth = 0.9) +
   geom_point(aes(x = cata, colour = estado), size = 2.8) +
   scale_x_continuous(limits = c(1, 10), breaks = 1:10) +

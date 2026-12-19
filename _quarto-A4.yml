@@ -1,0 +1,21 @@
+project:
+  output-dir: _pdf_tmp
+
+book:
+  output-file: "introduccion-tecnologia-quesera-A4"
+
+format:
+  typst:
+    toc-depth: 2
+    number-sections: true
+    include-in-header:
+      text: |
+        #show heading.where(level: 3): set heading(numbering: none)
+        #show heading.where(level: 4): set heading(numbering: none)
+        #show heading.where(level: 5): set heading(numbering: none)
+        #set bibliography(title: none)
+        #set par(spacing: 0.9em)
+        #show table.cell: set par(justify: false)
+        #show table.cell: set text(hyphenate: false)
+    template-partials:
+      - estilos/A4/typst-show.typ

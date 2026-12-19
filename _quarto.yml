@@ -34,21 +34,6 @@ execute:
   dev: ragg
 format:
   html: default
-  typst:
-    toc-depth: 2
-    number-sections: true
-    include-in-header:
-      text: |
-        #show heading.where(level: 3): set heading(numbering: none)
-        #show heading.where(level: 4): set heading(numbering: none)
-        #show heading.where(level: 5): set heading(numbering: none)
-        #set bibliography(title: none)
-        #set par(spacing: 0.9em)
-        #show table.cell: set par(justify: false)
-        #show table.cell: set text(hyphenate: false)
-    typst-template-params:
-      supplement-chapter: "Capítulo"
-      supplement-part: "Parte"
 #  docx: default
 
 bibliography: referencias.bib
