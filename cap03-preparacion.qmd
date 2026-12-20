@@ -129,6 +129,8 @@ ggplot(acidificacion, aes(tiempo_h, pH, colour = tipo, linetype = fermento)) +
 
 Los fermentos tradicionales se mantienen por repicados sucesivos a partir de la propia fabricación o de lactosuero fermentado. Conservan una flora compleja y adaptada, responsable en buena medida del carácter de los quesos artesanos, pero su composición es difícil de controlar y su estabilidad, limitada.
 
+El ejemplo más conocido es el **suero fermentado** del Parmigiano Reggiano y del Grana Padano. Parte del suero de la fabricación se incuba hasta el día siguiente, desde unos 55 °C y dejando que la temperatura baje poco a poco, y con él se siembra la leche de la nueva elaboración. El calor y la acidez seleccionan bacterias termófilas, sobre todo *Lactobacillus helveticus* [@gobbetti2018, pp. 68--69].
+
 #### Cuba de fermentos
 
 En la fabricación semiindustrial, el fermento madre se propaga en una cuba dedicada a partir de un cultivo seleccionado, garantizando una cantidad y una actividad regulares para sembrar las cubas de fabricación. Exige rigor higiénico para evitar contaminaciones y ataques por bacteriófagos.
