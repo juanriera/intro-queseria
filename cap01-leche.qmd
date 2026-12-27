@@ -53,6 +53,17 @@ Estos componentes se encuentran en la leche en tres estados a la vez (@fig-emuls
 
 : Las tres fases de la leche y su comportamiento en la quesería. {#tbl-fases-leche}
 
+::: {.callout-note}
+## Para hacerse una idea: la leche a escala del sistema solar
+Si un glóbulo graso medio, de 4 µm (4 milésimas de milímetro), se ampliara hasta el tamaño del Sol, un nanómetro (una millonésima de milímetro) mediría unos 350 km. A esa escala:
+
+- una **micela de caseína** media (150 nm) sería un planeta como Urano o Neptuno, de unos 50 000 km de diámetro;
+- las **proteínas séricas** (1–10 nm) serían satélites de 350 a 3500 km, los mayores como la Luna;
+- la **lactosa y las sales** (0,1–1 nm) serían asteroides de 35 a 350 km.
+
+La comparación sirve solo para los tamaños, no para las distancias.
+:::
+
 Además del extracto seco total, en quesería se utiliza el **extracto seco magro** (ESM), que es el extracto seco sin la grasa. También importa la **relación entre la grasa y la proteína**, que orienta hacia un tipo de queso u otro y se ajusta en la preparación de la leche.
 
 La composición cambia mucho de una especie a otra (@tbl-especies). La leche de oveja, más rica en grasa y en caseína, rinde bastante más queso por litro que la de vaca. La de cabra se parece más a la de vaca, pero varía mucho más.
@@ -88,7 +99,7 @@ En la leche no están sueltas, sino agrupadas en **micelas**, partículas formad
 - **La κ-caseína está en la superficie.** Sobresale como una capa pilosa que mantiene separadas las micelas. El cuajo corta esa capa y libera un fragmento, el caseinomacropéptido; las micelas, sin protección, se unen y la leche coagula.
 - **El fosfato cálcico actúa como cemento.** Mantiene unidas las caseínas en el interior de la micela. Cuando la leche se acidifica, ese cemento se disuelve y la micela pierde cohesión, como se explica más adelante, en el apartado sobre el equilibrio mineral.
 
-![Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Elaboración propia a partir de Dalgleish [@Dalgleish2011].](imagenes/001/micela_caseina.svg){#fig-micela width=90%}
+![Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Representación artística sin escala, generada con inteligencia artificial, con rótulos de elaboración propia; modelo descrito por Dalgleish [@Dalgleish2011].](imagenes/001/micela_caseina_3d.svg){#fig-micela width=100%}
 
 De estos dos rasgos nacen las dos formas de cuajar la leche, con cuajo y con ácido, que se estudian en el capítulo de la coagulación (@sec-coagulacion).
 
@@ -211,7 +222,7 @@ La leche combina una emulsión de grasa, una suspensión de micelas de caseína 
 ## Para saber más
 Los datos de este capítulo proceden de las fuentes siguientes, ordenadas por temas.
 
-- **La composición de la leche:** las diferencias entre especies [@Roy2020] y, en general, la química de la leche, incluidos el equilibrio mineral, la acidez y los cambios durante la lactación [@Walstra2006; @tetrapak2025].
+- **La composición de la leche:** las diferencias entre especies [@Roy2020] y, en general, la química de la leche, incluidos el tamaño de sus componentes, el equilibrio mineral, la acidez y los cambios durante la lactación [@Walstra2006; @tetrapak2025].
 - **La micela de caseína:** los modelos de su estructura [@Dalgleish2011].
 - **La grasa:** la lipólisis de la leche [@deeth2006] y su efecto en los quesos de cabra [@morgan2001].
 - **Los oligosacáridos de la leche** de vaca, oveja y cabra [@vanleeuwen2020].
