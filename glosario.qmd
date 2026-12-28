@@ -42,6 +42,8 @@
 
 **Curva de pH.** Representación de la evolución del pH a lo largo del tiempo. Sirve para seguir la acidificación en la leche, en la cuajada y en el queso, y para comparar unas fabricaciones con otras. También se llama curva de acidificación.
 
+**Delta T (ΔT).** Diferencia entre la temperatura de la cámara y la de evaporación del fluido frigorífico. Cuanto mayor es, más agua se condensa en el evaporador y más se reseca el aire.
+
 **Desmineralización.** Pérdida de calcio y fosfato de la micela o de la cuajada al descender el pH. Una cuajada muy desmineralizada da pastas frágiles; una poco desmineralizada, pastas firmes y elásticas.
 
 **Desnaturalización.** Pérdida de la forma plegada de una proteína, por el calor u otras causas, sin que se rompa la cadena de aminoácidos. Afecta a las proteínas séricas y a las enzimas, que pierden su actividad; las caseínas, sin una forma fija, apenas se alteran con el calor.
@@ -124,7 +126,7 @@
 
 **Proteólisis.** Degradación de las proteínas, sobre todo de las caseínas, en péptidos y aminoácidos. Es la transformación central de la maduración y determina la textura y buena parte del aroma.
 
-**Protón (H⁺).** Partícula con carga positiva que los ácidos liberan en el agua. El pH depende de la cantidad de protones libres; en el capítulo inicial se les llama «ácido suelto».
+**Protón (H⁺).** Partícula con carga positiva que los ácidos liberan en el agua. En realidad no queda aislado, sino unido a moléculas de agua (H₃O⁺, ion hidronio), pero por sencillez se habla de protones. El pH depende de la cantidad de protones libres, es decir, no retenidos por las caseínas y las sales; en el capítulo inicial se les llama «ácido suelto».
 
 **Psicrótrofos.** Microorganismos capaces de crecer en la leche refrigerada. Algunos producen enzimas que resisten la pasteurización y causan defectos en el queso.
 

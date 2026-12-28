@@ -6,7 +6,7 @@ lang: es
 number-depth: 1
 number-sections: true
 book:
-   title: "Introducción a la tecnología quesera"
+   title: "Introducción a la ciencia y la tecnología del queso"
    author: "Juan Riera "
    date: 2026-12-15
    chapters:

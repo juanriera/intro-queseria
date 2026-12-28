@@ -58,6 +58,7 @@ return {
       if t:match("^En pocas") then return envuelve("breve", t, cont) end
       if t:match("^Resumen") then return envuelve("resumen", t, cont) end
       if t:match("^Para saber") then return envuelve("saber-mas", t, cont) end
+      if c.attr and c.attr.classes:includes("columna") then return envuelve("recuadro-columna", t, cont) end
       return envuelve("recuadro", t, cont)
     end,
   }

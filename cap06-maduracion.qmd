@@ -53,7 +53,7 @@ La actividad de agua de los quesos disminuye con su humedad, desde valores próx
 
 ### Enzimas naturales de la leche
 
-La [**plasmina**]{.glos}, proteasa nativa termorresistente, contribuye a la proteólisis, en especial en las pastas cocidas, donde resiste el calentamiento del grano. La **lipasa** natural interviene en la lipólisis, con mayor peso en los quesos de leche cruda, donde conserva su actividad, como veremos en la @sec-leche-cruda. Otras enzimas de la leche, como las fosfatasas, participan de forma secundaria en las transformaciones de la cuajada.
+La [**plasmina**]{.glos}, proteasa nativa termorresistente, contribuye a la [proteólisis]{.glos}, en especial en las pastas cocidas, donde resiste el calentamiento del grano. La **lipasa** natural interviene en la lipólisis, con mayor peso en los quesos de leche cruda, donde conserva su actividad, como veremos en la @sec-leche-cruda. Otras enzimas de la leche, como las fosfatasas, participan de forma secundaria en las transformaciones de la cuajada.
 
 ### Cuajo
 
@@ -106,7 +106,7 @@ La actividad de agua, fijada por el salado y por la humedad de la cámara, contr
 
 ### Humedad ambiente
 
-La humedad relativa de la cámara regula el intercambio de agua entre el queso y el aire y, con él, la desecación de la corteza. Se mantiene alta, de forma orientativa entre el 80 y el 95 %: del 80–85 % en los quesos de corteza seca, del 85–90 % en las pastas blandas enmohecidas, del 85–95 % en los azules y del 90–95 % en los de corteza lavada. Una humedad insuficiente reseca la corteza y puede provocar defectos como la corteza cartonosa; un exceso favorece el desarrollo de flora indeseable. El equilibrio entre la humedad ambiente y la actividad de agua del queso determina la dirección y la velocidad de la pérdida de peso durante la maduración.
+La humedad relativa de la cámara regula el intercambio de agua entre el queso y el aire y, con él, la desecación de la corteza. Se mantiene alta, de forma orientativa entre el 80 y el 95 %: del 80–85 % en los quesos de corteza seca, del 85–90 % en las pastas blandas enmohecidas, del 85–95 % en los azules y del 90–95 % en los de corteza lavada. Una humedad insuficiente, combinada con un secado demasiado agresivo, reseca la corteza y puede agrietarla; un exceso favorece el desarrollo de flora indeseable. El equilibrio entre la humedad ambiente y la actividad de agua del queso determina la dirección y la velocidad de la pérdida de peso durante la maduración.
 
 ### Aireación y composición de la atmósfera
 

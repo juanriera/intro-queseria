@@ -33,7 +33,7 @@ En resumen, la cata es más analítica y profesional, mientras que la degustaci�
 
 **Olfato.** La intensidad de los olores depende de la volatilidad de las moléculas odoríferas, que aumenta con la temperatura. Las moléculas aromáticas llegan al epitelio olfativo, ubicado en la cavidad nasal, por dos vías: directamente al inhalarlas o de manera **retronasal**, cuando el alimento en la boca libera aromas que ascienden hacia la nariz (@fig-vias-olfativas). La adaptación olfativa hace que, con el tiempo, dejemos de percibir ciertos olores con la misma intensidad.
 
-![Las dos vías del olfato. Por la vía ortonasal, las moléculas aromáticas entran por la nariz al inspirar; por la retronasal, las que libera el queso en la boca suben por la nasofaringe al espirar. Esquema simplificado. Elaboración propia.](imagenes/009/vias_olfativas.svg){#fig-vias-olfativas .ancha ancho="115mm" lugar="bottom" width=80%}
+![Las dos vías del olfato. Por la vía ortonasal, las moléculas aromáticas entran por la nariz al inspirar; por la retronasal, las que libera el queso en la boca suben por la nasofaringe al espirar. Esquema simplificado. Elaboración propia.](imagenes/009/vias_olfativas.svg){#fig-vias-olfativas width=100%}
 
 **Gusto.** Se percibe en las papilas gustativas, que están principalmente en la lengua, pero también en el paladar y la garganta. Se basa en cinco sensaciones básicas: dulce, salado, ácido, amargo y **umami**. Esta última la producen sobre todo los compuestos de glutamato, presentes de forma natural en alimentos como el queso añejo.
 

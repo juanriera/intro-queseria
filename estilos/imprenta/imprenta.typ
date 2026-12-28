@@ -5,6 +5,8 @@
 #let sangrado = 0.125in // KDP: 0,125 pulgadas arriba, abajo y en el borde exterior
 
 #let azul = rgb("#1F3A5F")
+// Libro abierto que precede a las remisiones a capítulos
+#let icono-libro = box(height: 0.68em, baseline: 0.04em, image(bytes("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 18'><g fill='none' stroke='#1F3A5F' stroke-width='1.9' stroke-linejoin='round' stroke-linecap='round'><path d='M12 3.6C9.6 1.7 6 1.1 1.2 1.3V14.6C6 14.4 9.6 15 12 16.8C14.4 15 18 14.4 22.8 14.6V1.3C18 1.1 14.4 1.7 12 3.6Z'/><path d='M12 3.6V16.8'/></g></svg>"), format: "svg", height: 100%, alt: "Véase"))
 #let ocre = rgb("#B5651D")
 #let azul-claro = rgb("#E3EBF3")
 #let crema = rgb("#FBF1DC")
@@ -100,6 +102,13 @@
 #let resumen = ancho.with(azul-claro, azul)
 #let saber-mas = ancho.with(crema, ocre)
 #let recuadro = ancho.with(crema, ocre)
+// Con la clase .columna, el recuadro ocupa solo la columna de texto
+#let recuadro-columna(t, cuerpo) = block(
+  width: 100%, breakable: false, fill: crema, inset: (x: 12pt, y: 10pt), above: 1.4em, below: 1.6em, {
+    set text(font: sans, size: 9.2pt)
+    set par(justify: false)
+    rotulo(t, color: ocre); cuerpo
+  })
 
 // ---------- Títulos ----------
 #let titulo-apendices(it) = it.numbering == none and it.body == [Apéndices]
@@ -215,6 +224,8 @@
   set figure(placement: auto)
   set place(clearance: 1.4em)
   show math.equation.where(block: true): it => encajar(it)
+  // Remisiones a capítulos y apartados: con un libro abierto y en negrita (las de figuras, tablas y citas no cambian)
+  show ref: it => if it.element != none and it.element.func() == heading { icono-libro + sym.wj + h(0.25em) + sym.wj + strong(it) } else { it }
   doc
   pagina-creditos()
 }

@@ -1,4 +1,4 @@
-# Del pasto al queso {#sec-introduccion}
+# Del pasto a la leche {#sec-introduccion}
 
 ::: {.callout-note}
 ## En este capítulo veremos:
@@ -6,14 +6,13 @@
 - Los dos métodos de conservación en los que se basa el queso, la desecación y el salado.
 - La influencia de los pastos y de la microbiota en el sabor del queso.
 - Las características de la leche de algunas razas bovinas y su aptitud quesera.
-- Qué aporta la pasteurización de la leche y de qué depende la seguridad de los quesos de leche cruda.
 :::
 
 ```{=typst}
 #v(3em)
 ```
 
-En este capítulo exploraremos los procesos fundamentales que contribuyen al desarrollo de las características del queso, en particular su textura y sabor. Para comprender mejor la diversidad de productos que se obtienen a partir de una única materia prima, la leche, analizaremos los métodos de elaboración que permiten esta transformación.
+De una única materia prima, la leche, se obtiene una enorme diversidad de quesos. Una parte de esa diversidad se debe a la forma de elaborarlos, pero otra empieza mucho antes: en los pastos y en las razas del ganado. De ese origen trata este capítulo.
 
 Como veremos en el último capítulo (@sec-cata), la cata de un queso implica un análisis sensorial que nos ayuda a emitir un juicio informado. Tener un conocimiento básico sobre la tecnología quesera nos permite interpretar mejor el queso, comprendiendo tanto sus virtudes como sus posibles defectos.
 
@@ -26,15 +25,13 @@ Históricamente, el uso de estos métodos para prolongar la vida útil del queso
 
 Los principales procesos de fabricación del queso son la acidificación, la [coagulación]{.glos}, la eliminación de agua y la maduración. Cada una de estas etapas afecta a las siguientes y funciona como un cruce ferroviario donde cada decisión determina un camino sin retorno. En otras palabras, los errores en las primeras fases de elaboración no pueden corregirse más adelante: si un queso no ha sido elaborado correctamente en sus primeras fases, ningún proceso de maduración podrá otorgarle las características que debió haber desarrollado desde el inicio.
 
-Estudiaremos cada una de estas etapas en los capítulos siguientes, pero antes veremos las etapas previas, que incluyen las características de la leche y los procesos de preparación para la elaboración; y veremos algunas diferencias entre los quesos de leche cruda y de leche pasteurizada.
-
-## La materia prima: la leche, las vacas y los pastos
+Estudiaremos estas etapas a partir del capítulo dedicado a la elaboración y la clasificación de los quesos (@sec-generalidades). Antes veremos de qué dependen las características de la leche.
 
 La leche aporta las materias primas esenciales del queso (proteínas, grasas y lactosa), que serán transformadas a lo largo del proceso de elaboración, junto con compuestos aromáticos precursores, que darán lugar a los perfiles sensoriales específicos del queso.
 
 Para obtener productos de alta calidad, es esencial considerar aspectos que influyen en la aptitud quesera de la leche, como su composición química, la genética del ganado, la alimentación y el manejo de los animales. La genética influye en la cantidad y tipo de proteínas presentes en la leche. Las [caseínas]{.glos def="caseína"}, principales proteínas de la leche, son esenciales para la coagulación, pues forman la matriz estructural del queso al interactuar con el [cuajo]{.glos} y los [fermentos]{.glos} lácticos. La grasa contribuye a la textura y al desarrollo de aromas y sabores característicos, mientras que minerales como el calcio influyen en la firmeza y la estabilidad del gel durante la coagulación.
 
-### Los pastos naturales y su contribución al sabor del queso
+## Los pastos naturales y su contribución al sabor del queso
 La alimentación del ganado, especialmente el consumo de pasto natural y la diversidad florística del pasto, tiene un impacto directo en la tipicidad y calidad del queso. La variedad de plantas, hierbas y flores que conforman la dieta de los animales aporta compuestos aromáticos únicos a la leche, que luego se reflejan en los perfiles sensoriales del queso. Los terpenos y otros metabolitos secundarios presentes en las plantas pasan a la leche y al queso, y permiten diferenciar los quesos según su origen geográfico y el ecosistema en el que se producen. La alimentación con pastos diversos ayuda a explicar por qué los quesos elaborados en regiones con una rica biodiversidad vegetal tienen características sensoriales únicas y mayor complejidad aromática.
 
 - **Diversidad botánica**: Los pastos con una alta variedad de especies herbáceas y florísticas generan una leche con mayor complejidad de sabores. Esto es evidente en quesos elaborados en zonas montañosas, sobre todo en terrenos de sustratos calizos, donde la flora aporta matices únicos por su mayor diversidad. En el Beaufort, por ejemplo, los quesos de pastos alpinos situados a más de 2.200 m resultaron más salados y ácidos, y de aroma más intenso y especiado, que los de altitudes medias [@coulon2004].
@@ -72,7 +69,7 @@ Lo contrario empobrece el pasto:
 
 El pasto influye también por otra vía: los microorganismos. Los de la leche cruda proceden de la piel y las mucosas de los animales, en contacto con las plantas y los suelos, y también de los utensilios, del ordeño y del ambiente de la quesería. Los veremos en el capítulo siguiente (@sec-microorganismos-leche).
 
-### Influencia de las razas bovinas
+## Influencia de las razas bovinas
 
 La calidad de la leche es un factor esencial en la producción de quesos, ya que influye directamente en el rendimiento, la textura y el sabor del producto final. Diversos aspectos determinan su aptitud quesera, incluyendo la composición química, la genética del ganado, la alimentación y el manejo de los animales.
 
@@ -116,37 +113,13 @@ Producción anual y relación grasa/proteína de la leche en diferentes razas de
 
 :::
 
-### Los tratamientos de la leche: ¿leche cruda o leche pasteurizada?
-
-Aunque apenas tiene efectos sobre las propiedades alimentarias y nutricionales, la [pasteurización]{.glos} tiene un efecto muy importante en la pérdida de sabor y aroma en el queso, a causa de la reducción de la microbiota nativa y de la inactivación de enzimas proteolíticas y lipolíticas que actúan durante la maduración del queso. De hecho, uno de los valores principales de la gran diversidad en la microbiota láctea salvaje es la complejidad y riqueza de aromas que van a producir en la fase de maduración; a esa microbiota nativa se atribuye principalmente el sabor más intenso de los quesos de leche cruda, que maduran más deprisa y contienen más cantidad de la mayoría de los compuestos aromáticos [@montel2014, p. 142]. A cambio, la pasteurización, cuando está realizada y controlada correctamente, destruye los principales microorganismos patógenos de la leche y ofrece un margen de seguridad que facilita la distribución a gran escala.
-
-Aun así, hay quesos de leche cruda de gran prestigio que se distribuyen a gran escala. Por pliego de condiciones, el Comté y el Parmigiano Reggiano se elaboran con leche cruda: del primero se comercializaron unas 65 000 toneladas en 2024 y del segundo se produjeron unos cuatro millones de piezas, con casi la mitad de las ventas fuera de Italia. En Francia, en torno al 15 % de todos los quesos es de leche cruda, pero la proporción sube al 76 % del tonelaje en los que tienen denominación de origen protegida [@cnaol2025, pp. 4 y 7; @beverfood2025; @Fox2017, p. 705]. En España también hay denominaciones que la exigen, como Idiazabal.
-
-La seguridad de un queso, sea de leche cruda o pasteurizada, depende ante todo de la higiene en toda la cadena: la sanidad del ganado, el ordeño, la conservación de la leche, las instalaciones y el manejo del producto. En la leche cruda, además, la acidificación, el calentamiento de la cuajada y la maduración actúan como barreras sucesivas frente a los patógenos. La pasteurización no sustituye a la higiene: también se contaminan quesos de leche pasteurizada, por un tratamiento defectuoso o por contaminación posterior [@eugster2019, p. 49; @montel2014, p. 137]. En Estados Unidos, de 90 brotes atribuidos al queso entre 1998 y 2011, 44 se debieron a quesos de leche pasteurizada y 38 a quesos de leche cruda, aunque estos últimos se consumen mucho menos [@gould2014; @jackson2018].
-
-El riesgo tampoco es igual en todos los quesos de leche cruda. Es mayor en las [pastas]{.glos def="pasta"} blandas y en las prensadas no cocidas de maduración corta, y menor en las prensadas cocidas. Por eso la agencia francesa de seguridad alimentaria (Anses) recomienda que los niños pequeños, las embarazadas, los mayores de 65 años y las personas inmunodeprimidas eviten los quesos de leche cruda, salvo los de pasta prensada cocida, como el Gruyère o el Comté [@anses2026]. Mantener ese nivel de control exige inversiones que no siempre están al alcance de los pequeños fabricantes.
-
-Las diferencias de sabor entre los quesos de leche cruda y los de leche pasteurizada se forman durante la maduración. Por eso las trataremos en ese capítulo (@sec-leche-cruda), cuando ya conozcamos los microorganismos y las enzimas que intervienen en ella.
-
-## Procesos en la elaboración de un queso
-El objetivo de la fabricación de queso es la eliminación del agua de la leche para quedarse con las materias nobles desde el punto de vista alimenticio. Esto se consigue de dos formas:
-
-- Durante la fabricación, eliminando suero, lo que conlleva la pérdida de proteínas solubles, y algo de grasa y minerales.
-- Durante la maduración, eliminando agua por evaporación.
-
-La @fig-etapas resume las etapas y señala en cuáles se pierde agua.
-
-![Etapas de la elaboración de un queso. En azul, las etapas en las que el queso pierde suero o agua. Es un esquema general: no todos los quesos pasan por todas ellas. Elaboración propia.](imagenes/000/etapas_elaboracion.jpg){#fig-etapas .ancha ancho="141mm" lugar="bottom" width=88%}
-
-De la primera tratan los capítulos dedicados a la coagulación (@sec-coagulacion) y al desuerado (@sec-desuerado); de la segunda, el de la maduración (@sec-maduración). Antes conviene conocer con más detalle la materia prima, que es el objeto del capítulo siguiente.
-
 ```{=typst}
 #v(0.5em)
 ```
 
 ::: {.callout-note}
 ## Resumen
-El queso nació como una forma de conservar los nutrientes de la leche mediante la desecación y el salado. La composición química de la leche, la raza y la alimentación del ganado condicionan su aptitud quesera, y los pastos naturales y la microbiota de cada región aportan matices propios al sabor. La pasteurización aporta seguridad, pero reduce la complejidad aromática; la seguridad de cualquier queso, también la de los de leche cruda, depende de la higiene en toda la cadena. La fabricación del queso consiste en eliminar agua de la leche, primero con el suero y después por evaporación.
+El queso nació como una forma de conservar los nutrientes de la leche mediante la desecación y el salado. La composición química de la leche, la raza y la alimentación del ganado condicionan su aptitud quesera, y los pastos naturales y la microbiota de cada región aportan matices propios al sabor.
 :::
 
 ::: {.callout-tip}
@@ -156,7 +129,6 @@ Los datos de este capítulo proceden de las fuentes siguientes, ordenadas por te
 - **Los pastos y el sabor del queso:** el efecto de la alimentación y del manejo [@coulon2004; @martin2005], los quesos de Abondance [@bugaud2001], el trébol [@steinshamn2010], el ajo [@rossi2018] y la formación de aromas durante la maduración [@mcsweeney2000].
 - **La conservación de los prados:** el abandono y la intensificación [@hempel2025], la siega [@oliveira2022] y el concurso de las *prairies fleuries* [@ofbconcurso; @parcforets].
 - **Las razas:** las variantes de la κ-caseína [@demarchi2008; @guevara2014; @zicarelli2021], la parda suiza [@strodthoff2025], la producción de la parda de montaña [@mapa2019] y la asturiana de la montaña [@menendez2003; @delavega2000].
-- **La leche cruda:** la microbiota [@Mayo2023; @montel2014], la seguridad [@eugster2019; @gould2014; @jackson2018; @anses2026], el mercado [@cnaol2025; @beverfood2025; @Fox2017] y los pliegos que la exigen [@pliegocomte; @disciplinareparmigiano; @pliegoidiazabal].
 
 Para un tratamiento más técnico de los temas de este libro, puede consultarse *El queso como biorreactor* [@riera2026biorreactor].
 :::

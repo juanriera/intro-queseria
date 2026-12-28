@@ -27,6 +27,8 @@ La leche es la materia prima de toda fabricación quesera, y su composición con
 
 La leche de vaca contiene alrededor de un 87 % de agua y un 13 % de extracto seco. La @tbl-composicion recoge sus componentes y lo que más interesa al quesero: si acaban en el queso o se van con el suero.
 
+![La leche como emulsión, suspensión coloidal y disolución, vista a tres aumentos sucesivos. Cada círculo amplía la zona marcada en el anterior: 10 veces y después 20 veces, 200 en total. Los tamaños de las proteínas séricas, la lactosa y los iones son orientativos. Elaboración propia.](imagenes/001/leche_emulsion_suspension.svg){#fig-emulsion .ancha ancho="141mm" width=100%}
+
 | Componente | Contenido habitual (%) | Función en quesería | Dónde acaba |
 |:---|:---:|:---|:---|
 | Agua | 86–88 | disuelve la lactosa, las sales y las proteínas séricas | la mayor parte, en el suero |
@@ -42,8 +44,6 @@ La leche de vaca contiene alrededor de un 87 % de agua y un 13 % de extracto sec
 La idea central es sencilla: **la caseína es la estructura del queso y la grasa, su relleno principal**. El queso es una red de caseína que atrapa grasa y agua.
 
 Estos componentes se encuentran en la leche en tres estados a la vez (@fig-emulsion). La grasa forma una [**emulsión**]{.glos} de glóbulos; las caseínas, una **suspensión coloidal** de micelas; y la lactosa, las sales y las proteínas séricas, una **disolución**. Cada parte se comporta de forma distinta: las micelas coagulan y forman la red, la grasa queda atrapada en ella y lo disuelto se va con el suero, salvo lo que contiene el agua que retiene el queso. La @tbl-fases-leche resume estas diferencias.
-
-![La leche como emulsión, suspensión coloidal y disolución, vista a tres aumentos sucesivos. Cada círculo amplía la zona marcada en el anterior: 10 veces y después 20 veces, 200 en total. Los tamaños de las proteínas séricas, la lactosa y los iones son orientativos. Elaboración propia.](imagenes/001/leche_emulsion_suspension.svg){#fig-emulsion .ancha ancho="141mm" width=100%}
 
 | | Emulsión | Suspensión coloidal | Disolución |
 |:---|:---|:---|:---|
@@ -177,6 +177,13 @@ Algunas propiedades de la leche se miden en la recepción para comprobar su cali
 El aguado y el desnatado tienen efectos opuestos sobre la masa volumétrica y pueden enmascararse si se hacen a la vez; el punto de congelación es más fiable para detectar el agua.
 
 El **pH** y la [**acidez titulable**]{.glos} no miden lo mismo. El pH indica la concentración de [protones]{.glos def="protón"} libres; la acidez titulable, la cantidad de base necesaria para neutralizar la leche. La leche recién ordeñada ya tiene unos 15 °D sin contener ácido láctico: se deben a las caseínas, los fosfatos y los citratos, que le dan su **capacidad tampón**, es decir, su resistencia a los cambios de pH. Por eso, al principio de la fermentación, se produce bastante ácido sin que el pH baje mucho. Para el quesero, el pH es el dato más útil, porque determina el estado de la caseína y del calcio.
+
+::: {.callout-note .columna}
+## Grados Dornic y grados decimonormales
+La acidez titulable se mide con sosa, y el resultado depende de la concentración de esta. Un **grado Dornic (°D)** corresponde a 0,1 mL de sosa N/9 gastados en 10 mL de leche y equivale a 0,1 g de ácido láctico por litro. Con sosa decimonormal (N/10), que es más diluida, se gasta un 11 % más de volumen y el resultado se expresa en **grados decimonormales**, que se definen igual que los grados Thörner (°Th) [@Fabro2006].
+
+Para pasar de grados decimonormales a grados Dornic se multiplica por 0,9: una leche de 15 °D tiene unos 16,7 grados decimonormales. Por eso, al anotar o comparar una acidez, hay que indicar siempre la unidad.
+:::
 
 ## Los microorganismos de la leche {#sec-microorganismos-leche}
 

@@ -2,6 +2,8 @@
 // Lo usan las dos versiones: A4 (pantalla y corrección) e imprenta (170 × 240 mm).
 
 #let azul = rgb("#1F4E79")
+// Libro abierto que precede a las remisiones a capítulos
+#let icono-libro = box(height: 0.68em, baseline: 0.04em, image(bytes("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 18'><g fill='none' stroke='#1F4E79' stroke-width='1.9' stroke-linejoin='round' stroke-linecap='round'><path d='M12 3.6C9.6 1.7 6 1.1 1.2 1.3V14.6C6 14.4 9.6 15 12 16.8C14.4 15 18 14.4 22.8 14.6V1.3C18 1.1 14.4 1.7 12 3.6Z'/><path d='M12 3.6V16.8'/></g></svg>"), format: "svg", height: 100%, alt: "Véase"))
 #let sangrado = 3mm
 #let es-apendice = state("appendix-state", none)
 
@@ -133,5 +135,7 @@
   show heading.where(level: 1): it => titulo-capitulo(it, imprenta)
   show image: it => if imprenta { encajar-imagen(it) } else { it }
   show math.equation.where(block: true): it => if imprenta { encajar(it) } else { it }
+  // Remisiones a capítulos y apartados: con un libro abierto y en negrita (las de figuras, tablas y citas no cambian)
+  show ref: it => if it.element != none and it.element.func() == heading { icono-libro + sym.wj + h(0.25em) + sym.wj + strong(it) } else { it }
   doc
 }

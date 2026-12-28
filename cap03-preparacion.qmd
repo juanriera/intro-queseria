@@ -1,4 +1,4 @@
-# Preparación de las leches de quesería {#sec-preparacion-leche}
+# La preparación de la leche {#sec-preparacion-leche}
 
 ::: {.callout-note}
 ## En este capítulo veremos:
@@ -6,7 +6,8 @@
 - Por qué es necesario estandarizar la leche antes de la coagulación.
 - Las técnicas de estandarización de las materias nitrogenadas y de la materia grasa, y su efecto sobre la composición.
 - El ajuste de los equilibrios salinos, del pH de cuajado y del contenido de lactosa.
-- Los tratamientos de estandarización biológica y las formas de siembra con fermentos lácticos.
+- En qué consisten la termización, la pasteurización y la higienización, qué aporta la pasteurización y de qué depende la seguridad de los quesos de leche cruda.
+- Las bacterias lácticas y las formas de siembra.
 :::
 
 ::: {.callout-tip}
@@ -16,11 +17,11 @@ La leche cambia con la estación, la raza y la alimentación, pero el queso debe
 ```{=typst}
 #v(1em)
 ```
-La leche recibida en la quesería es variable en composición y en flora microbiana. Para obtener una fabricación regular y reproducible es preciso ajustarla previamente. Esta preparación tiene dos vertientes: la **estandarización fisicoquímica**, que fija la composición y las condiciones de coagulación, y la **estandarización biológica**, que controla la flora e impone la acidificación deseada.
+La leche recibida en la quesería es variable en composición y en flora microbiana. Para obtener una fabricación regular y reproducible es preciso ajustarla previamente. Esta preparación tiene dos vertientes: la **estandarización fisicoquímica**, que fija la composición y las condiciones de coagulación, y la **estandarización biológica**, que controla la flora e impone la acidificación deseada. De la primera trata el apartado siguiente; de la segunda, los dedicados al tratamiento térmico y a los fermentos.
 
-## Estandarización fisicoquímica
+## La estandarización
 
-### Estandarización en materias nitrogenadas proteicas (MNP)
+### La proteína
 
 El contenido en proteína de la leche determina el rendimiento y la firmeza del gel. Estandarizarlo permite compensar la variabilidad estacional y, en la industria, aumentar la concentración proteica de partida. Las técnicas disponibles se resumen en la @tbl-membranas y se distinguen por lo que retienen y lo que dejan pasar.
 
@@ -35,39 +36,73 @@ El contenido en proteína de la leche determina el rendimiento y la firmeza del 
 
 La **eliminación de agua por evaporación o por ósmosis inversa** concentra la leche en su conjunto, sin modificar las proporciones relativas de los solutos. La **nanofiltración** retiene la lactosa y las proteínas pero deja pasar parte de las sales monovalentes, de modo que concentra y desmineraliza parcialmente. La [**ultrafiltración**]{.glos} retiene las proteínas (caseínas y séricas) y la grasa, dejando pasar el agua, la lactosa y las sales solubles: eleva la relación proteína/lactosa y es la base de las tecnologías de fabricación a partir de [retentados]{.glos def="retentado"}, como el procedimiento MMV, aplicado industrialmente a la elaboración de quesos frescos y de Feta. El enriquecimiento puede lograrse también por adición de retentado de **microfiltración**, obtenido por concentración de la caseína nativa micelar, que la separa de las proteínas séricas.
 
-### Estandarización en materia grasa de las leches
+### La grasa
 
-#### Estandarización cuantitativa
+La estandarización cuantitativa consiste en ajustar el contenido graso de la leche al valor requerido por la fabricación, habitualmente definido por la relación materia grasa/proteína o por la materia grasa sobre extracto seco del queso. Se realiza por desnatado centrífugo parcial (menos frecuente es el desnatado total), seguido de la readición de la nata necesaria, lo que permite fijar con precisión el nivel de grasa. La nata puede proceder de compra externa, o del desnatado de leche de aprovisionamiento o compra, o del suero de fabricación. En centros de producción importantes y bien equipados, existen sistemas de [estandarización]{.glos} en línea que realizan todo este proceso automáticamente en función de la consigna que se proporcione al sistema.
 
-Consiste en ajustar el contenido graso de la leche al valor requerido por la fabricación, habitualmente definido por la relación materia grasa/proteína o por la materia grasa sobre extracto seco del queso. Se realiza por desnatado centrífugo parcial (menos frecuente es el desnatado total), seguido de la readición de la nata necesaria, lo que permite fijar con precisión el nivel de grasa. La nata puede proceder de compra externa, o del desnatado de leche de aprovisionamiento o compra, o del suero de fabricación. En centros de producción importantes y bien equipados, existen sistemas de [estandarización]{.glos} en línea que realizan todo este proceso automáticamente en función de la consigna que se proporcione al sistema.
+La estandarización cualitativa actúa sobre el estado físico de la materia grasa más que sobre su cantidad. La homogeneización reduce el tamaño de los glóbulos grasos y los recubre de caseína, lo que modifica su integración en el gel, la retención de agua y la sensibilidad a la lipólisis. Se emplea de forma selectiva, ya que puede favorecer defectos de sabor en algunos quesos.
 
-#### Estandarización cualitativa
-
-Actúa sobre el estado físico de la materia grasa más que sobre su cantidad. La homogeneización reduce el tamaño de los glóbulos grasos y los recubre de caseína, lo que modifica su integración en el gel, la retención de agua y la sensibilidad a la lipólisis. Se emplea de forma selectiva, ya que puede favorecer defectos de sabor en algunos quesos.
-
-### Equilibrios salinos, ajuste del pH y contenido de lactosa
-
-#### Equilibrios salinos
-
-La aptitud de la leche a la coagulación depende del equilibrio del calcio y del fosfato entre la fase soluble y la fase coloidal, descrito en el capítulo dedicado a la leche (@sec-leche). La refrigeración desplaza este equilibrio hacia la fase soluble y reduce el calcio coloidal; los tratamientos térmicos lo desplazan en sentido contrario e insolubilizan parte del calcio soluble. En ambos casos disminuye la aptitud a la coagulación. Para restaurarla se recurre a la adición de cloruro cálcico en dosis reguladas, que refuerza la firmeza del gel y acorta el [tiempo de coagulación]{.glos}.
-
-#### pH de cuajado
-
-El pH de la leche en el momento de añadir el cuajo condiciona la coagulación enzimática. Un pH ligeramente inferior al de la leche fresca acelera la acción del cuajo y refuerza la firmeza del gel. Este ajuste se consigue por preacidificación con fermentos o, en determinadas tecnologías, por acidificación directa, y se desarrolla en el capítulo sobre la coagulación (@sec-coagulacion).
-
-#### Lactosa
+### La lactosa
 
 El contenido de lactosa determina la capacidad de acidificación de la leche, ya que es el sustrato de las bacterias lácticas. En las tecnologías basadas en retentados de ultrafiltración, la concentración proteica se acompaña de una reducción relativa de la lactosa, lo que modifica la acidificación posterior y debe tenerse en cuenta al conducir la fabricación.
 
-## Estandarización biológica
+### Los equilibrios salinos
+
+La aptitud de la leche a la coagulación depende del equilibrio del calcio y del fosfato entre la fase soluble y la fase coloidal, descrito en el capítulo dedicado a la leche (@sec-leche). La refrigeración desplaza este equilibrio hacia la fase soluble y reduce el calcio coloidal; los tratamientos térmicos lo desplazan en sentido contrario e insolubilizan parte del calcio soluble. En ambos casos disminuye la aptitud a la coagulación. Para restaurarla se recurre a la adición de cloruro cálcico en dosis reguladas, que refuerza la firmeza del gel y acorta el [tiempo de coagulación]{.glos}.
+
+### El pH de cuajado
+
+El pH de la leche en el momento de añadir el cuajo condiciona la coagulación enzimática. Un pH ligeramente inferior al de la leche fresca acelera la acción del cuajo y refuerza la firmeza del gel. Este ajuste se consigue por preacidificación con fermentos o, en determinadas tecnologías, por acidificación directa, y se desarrolla en el capítulo sobre la coagulación (@sec-coagulacion).
+
+## El tratamiento térmico y la higienización
 
 ### Leches refrigeradas
 
-La refrigeración prolonga la conservación de la leche cruda pero favorece el desarrollo de flora psicrótrofa, capaz de producir enzimas termorresistentes. Además, el frío solubiliza parte del calcio y del fosfato coloidales, lo que degrada la aptitud a la coagulación. Un calentamiento moderado previo, o termización, permite recuperar en parte estas propiedades y reducir la carga microbiana.
+La refrigeración prolonga la conservación de la leche cruda pero favorece el desarrollo de flora psicrótrofa, capaz de producir enzimas termorresistentes. Además, el frío solubiliza parte del calcio y del fosfato coloidales, lo que degrada la aptitud a la coagulación. Un calentamiento moderado previo, o [termización]{.glos}, permite recuperar en parte estas propiedades y reducir la carga microbiana.
 
-### Esquemas tecnológicos
+### Los tratamientos térmicos
 
-Según el tratamiento térmico aplicado, se distinguen fabricaciones con leche cruda, termizada o pasteurizada. La leche cruda conserva su flora nativa y su potencial aromático, pero exige un control sanitario estricto; la pasteurización aporta seguridad a costa de eliminar la flora natural, que debe reponerse mediante la siembra de fermentos. La elección del esquema condiciona el carácter del queso (@sec-leche-cruda).
+El calor destruye los microorganismos, y cuanto más alta es la temperatura, menos tiempo hace falta. Los tratamientos se definen, por tanto, por una temperatura y un tiempo (@tbl-tratamientos).
+
+::: {.ancha ancho="141mm"}
+| Tratamiento | En qué consiste | Qué se consigue |
+|:-------------------------|:-------------------------------------------|:--------------------------------------------------|
+| Termización | 63–65 °C durante 15–20 s | reducir la flora psicrótrofa |
+| Pasteurización baja | 63 °C durante 30 min | destruir los patógenos y gran parte de la flora |
+| Pasteurización alta | 72–75 °C durante 15–20 s | destruir los patógenos y gran parte de la flora |
+| Bactofugación | centrifugación a alta velocidad | separar en torno al 95 % de las esporas |
+| Microfiltración | filtración a través de una membrana | separar en torno al 99 % de las esporas |
+
+: Tratamientos de la leche para reducir su carga microbiana. Temperaturas y tiempos según Tetra Pak [@tetrapak2025] y Bisig [@bisig2022]; eliminación de esporas según Hill y Ferrer [@hillferrer2021, cap. 10]. {#tbl-tratamientos}
+:::
+
+La **termización** es un calentamiento suave que se aplica sobre todo a la leche que va a conservarse en frío, para frenar los psicrótrofos. Mantiene una parte de la flora y de las enzimas naturales, pero no ofrece las garantías de la pasteurización.
+
+La [**pasteurización**]{.glos} destruye los microorganismos patógenos. Puede hacerse de dos maneras. En la *baja*, la leche se calienta en una cuba y se mantiene media hora a la temperatura elegida. En la *alta*, circula en continuo por un intercambiador, entre placas calentadas por la otra cara; permanece a la temperatura máxima unos segundos y se enfría cediendo su calor a la leche fría que entra. Para comprobar que el tratamiento ha sido suficiente se analiza la fosfatasa alcalina, una enzima de la leche que se destruye en esas mismas condiciones [@tetrapak2025, cap. 2].
+
+La leche pasteurizada no es estéril: las esporas resisten. Tampoco conviene calentarla más, porque las proteínas séricas se desnaturalizan, se unen a la κ-caseína y dificultan la acción del cuajo.
+
+### La higienización
+
+Las esporas que resisten el calor pueden separarse por medios físicos. Interesa sobre todo eliminar las de *Clostridium tyrobutyricum*, que causan la hinchazón tardía de los quesos de maduración larga (@sec-defectos). La [**bactofugación**]{.glos} aprovecha que las bacterias y las esporas son más densas que la leche y las separa en una centrífuga. La **microfiltración** las retiene con una membrana de poro muy fino. Es más eficaz, pero solo puede aplicarse a la leche desnatada, porque los glóbulos de grasa no atraviesan la membrana [@hillferrer2021, cap. 10].
+
+### Leche cruda, termizada o pasteurizada
+
+Según el tratamiento térmico aplicado, se distinguen fabricaciones con leche cruda, termizada o pasteurizada. La leche cruda conserva su flora nativa y su potencial aromático, pero exige un control sanitario estricto; la pasteurización aporta seguridad a costa de eliminar la flora natural, que debe reponerse mediante la siembra de fermentos.
+
+Aunque apenas tiene efectos sobre las propiedades alimentarias y nutricionales, la pasteurización tiene un efecto muy importante en la pérdida de sabor y aroma en el queso, a causa de la reducción de la microbiota nativa y de la inactivación de enzimas proteolíticas y lipolíticas que actúan durante la maduración del queso. De hecho, uno de los valores principales de la gran diversidad en la microbiota láctea salvaje es la complejidad y riqueza de aromas que van a producir en la fase de maduración; a esa microbiota nativa se atribuye principalmente el sabor más intenso de los quesos de leche cruda, que maduran más deprisa y contienen más cantidad de la mayoría de los compuestos aromáticos [@montel2014, p. 142]. A cambio, la pasteurización, cuando está realizada y controlada correctamente, destruye los principales microorganismos patógenos de la leche y ofrece un margen de seguridad que facilita la distribución a gran escala.
+
+Aun así, hay quesos de leche cruda de gran prestigio que se distribuyen a gran escala. Por pliego de condiciones, el Comté y el Parmigiano Reggiano se elaboran con leche cruda: del primero se comercializaron unas 65 000 toneladas en 2024 y del segundo se produjeron unos cuatro millones de piezas, con casi la mitad de las ventas fuera de Italia. En Francia, en torno al 15 % de todos los quesos es de leche cruda, pero la proporción sube al 76 % del tonelaje en los que tienen denominación de origen protegida [@cnaol2025, pp. 4 y 7; @beverfood2025; @Fox2017, p. 705]. En España también hay denominaciones que la exigen, como Idiazabal.
+
+La seguridad de un queso, sea de leche cruda o pasteurizada, depende ante todo de la higiene en toda la cadena: la sanidad del ganado, el ordeño, la conservación de la leche, las instalaciones y el manejo del producto. En la leche cruda, además, la acidificación, el calentamiento de la cuajada y la maduración actúan como barreras sucesivas frente a los patógenos. La pasteurización no sustituye a la higiene: también se contaminan quesos de leche pasteurizada, por un tratamiento defectuoso o por contaminación posterior [@eugster2019, p. 49; @montel2014, p. 137]. En Estados Unidos, de 90 brotes atribuidos al queso entre 1998 y 2011, 44 se debieron a quesos de leche pasteurizada y 38 a quesos de leche cruda, aunque estos últimos se consumen mucho menos [@gould2014; @jackson2018].
+
+El riesgo tampoco es igual en todos los quesos de leche cruda. Es mayor en las [pastas]{.glos def="pasta"} blandas y en las prensadas no cocidas de maduración corta, y menor en las prensadas cocidas. Por eso la agencia francesa de seguridad alimentaria (Anses) recomienda que los niños pequeños, las embarazadas, los mayores de 65 años y las personas inmunodeprimidas eviten los quesos de leche cruda, salvo los de pasta prensada cocida, como el Gruyère o el Comté [@anses2026]. Mantener ese nivel de control exige inversiones que no siempre están al alcance de los pequeños fabricantes.
+
+Las diferencias de sabor entre los quesos de leche cruda y los de leche pasteurizada se forman durante la maduración y se tratan en ese capítulo (@sec-leche-cruda).
+
+## La siembra de los fermentos
+
+El calor que hace segura la leche elimina también las bacterias que la acidificarían. Por eso, el último paso de la preparación es añadirlas: es la [siembra]{.glos} de los fermentos. En la leche cruda también se añaden a menudo, para que la acidificación sea regular.
 
 ### Bacterias lácticas
 
@@ -83,7 +118,7 @@ Las bacterias lácticas son el agente central de la fabricación: acidifican el 
 ```{r}
 #| label: fig-acidificacion
 #| fig-width: 7
-#| fig-height: 4.6
+#| fig-height: 3.8
 #| fig-cap: "Curvas de acidificación orientativas según la tecnología quesera y el tipo de fermento: evolución del pH durante las primeras 36 h (datos ilustrativos)."
 #| echo: false
 #| warning: false
@@ -123,17 +158,22 @@ ggplot(acidificacion, aes(tiempo_h, pH, colour = tipo, linetype = fermento)) +
   theme(legend.position = "bottom", legend.box = "vertical",
         legend.key.width = unit(0.9, "cm"))
 ```
-### Las diferentes formas de siembra
+
+### Las formas de siembra
 
 #### Fermentos tradicionales
 
 Los fermentos tradicionales se mantienen por repicados sucesivos a partir de la propia fabricación o de lactosuero fermentado. Conservan una flora compleja y adaptada, responsable en buena medida del carácter de los quesos artesanos, pero su composición es difícil de controlar y su estabilidad, limitada.
 
-El ejemplo más conocido es el **suero fermentado** del Parmigiano Reggiano y del Grana Padano. Parte del suero de la fabricación se incuba hasta el día siguiente, desde unos 55 °C y dejando que la temperatura baje poco a poco, y con él se siembra la leche de la nueva elaboración. El calor y la acidez seleccionan bacterias termófilas, sobre todo *Lactobacillus helveticus* [@gobbetti2018, pp. 68--69].
+El ejemplo más conocido es el **suero fermentado** del Parmigiano Reggiano y del Grana Padano. Parte del suero de la fabricación se incuba hasta el día siguiente, desde unos 55 °C y dejando que la temperatura baje poco a poco, y con él se siembra la leche de la nueva elaboración. El calor y la acidez seleccionan bacterias termófilas, sobre todo *Lactobacillus helveticus* [@gobbetti2018, pp. 68--69]. El cultivo que resulta es muy ácido, con un pH de 3,2 a 3,6, y se añade a la leche en una proporción cercana al 3 %.
+
+En Italia se preparan otros dos cultivos naturales. El **cultivo en leche** parte de leche cruda que se calienta a unos 63 °C durante 15 minutos y se deja acidificar a 42–46 °C durante unas horas; en él predomina *Streptococcus thermophilus*. El otro aprovecha el suero que queda después de hacer la ricotta, sobre todo en las queserías de leche de oveja.
+
+En estos cultivos siempre hay [bacteriófagos]{.glos def="bacteriófago"}, y esa convivencia continua selecciona bacterias resistentes a ellos. Su composición cambia de una quesería a otra y con la estación, lo que da tipicidad a los quesos, pero también irregularidad [@gobbetti2018, pp. 67--70].
 
 #### Cuba de fermentos
 
-En la fabricación semiindustrial, el fermento madre se propaga en una cuba dedicada a partir de un cultivo seleccionado, garantizando una cantidad y una actividad regulares para sembrar las cubas de fabricación. Exige rigor higiénico para evitar contaminaciones y ataques por [bacteriófagos]{.glos def="bacteriófago"}.
+En la fabricación semiindustrial, el fermento madre se propaga en una cuba dedicada a partir de un cultivo seleccionado, garantizando una cantidad y una actividad regulares para sembrar las cubas de fabricación. Exige rigor higiénico para evitar contaminaciones y ataques por bacteriófagos.
 
 #### Siembra directa
 
@@ -145,12 +185,12 @@ La siembra directa emplea fermentos concentrados, liofilizados o congelados, que
 
 ::: {.callout-note}
 ## Resumen
-La preparación de la leche condiciona la regularidad de la fabricación. La estandarización fisicoquímica ajusta las materias nitrogenadas (por evaporación, ósmosis inversa, nanofiltración, ultrafiltración o microfiltración) y la materia grasa, tanto en cantidad como en estado físico, además de corregir los equilibrios salinos, el pH de cuajado y el contenido de lactosa. La estandarización biológica controla la flora mediante el tratamiento térmico y la termización de las leches refrigeradas, y repone o impone la flora útil mediante la siembra de bacterias lácticas, en forma de fermentos tradicionales, de cuba o de siembra directa. El dominio de estas operaciones determina la aptitud de la leche a coagular y el carácter final del queso.
+La preparación de la leche condiciona la regularidad de la fabricación. La estandarización fisicoquímica ajusta las materias nitrogenadas y la materia grasa, tanto en cantidad como en estado físico, además de corregir los equilibrios salinos, el pH de cuajado y el contenido de lactosa. La estandarización biológica controla la flora mediante el tratamiento térmico y la termización de las leches refrigeradas, y repone o impone la flora útil mediante la siembra de bacterias lácticas. La pasteurización aporta seguridad a costa de aroma, y ningún tratamiento sustituye a la higiene. De estas operaciones dependen la aptitud de la leche para coagular y el carácter del queso.
 :::
 
 ::: {.callout-tip}
 ## Para saber más
-Las bacterias lácticas y sus temperaturas de trabajo se describen en el libro electrónico de Hill y Ferrer, de acceso libre [@hillferrer2021].
+Las bacterias lácticas y sus temperaturas de trabajo se describen en el libro electrónico de Hill y Ferrer, de acceso libre [@hillferrer2021]. Los fermentos naturales italianos, con sus protocolos y su microbiología, se explican en *The Cheeses of Italy*, de Gobbetti, Neviani y Fox [@gobbetti2018, pp. 67--70]. Sobre la leche cruda: la microbiota [@Mayo2023; @montel2014], la seguridad [@eugster2019; @gould2014; @jackson2018; @anses2026], el mercado [@cnaol2025; @beverfood2025; @Fox2017] y los pliegos que la exigen [@pliegocomte; @disciplinareparmigiano; @pliegoidiazabal].
 
 Los temas de este capítulo se tratan con más detalle técnico en *El queso como biorreactor* [@riera2026biorreactor].
 :::
