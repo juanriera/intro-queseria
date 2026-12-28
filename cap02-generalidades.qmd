@@ -51,7 +51,7 @@ La diversidad quesera obliga a clasificar los quesos según varios criterios com
 
 : Criterios de clasificación de los quesos. {#tbl-criterios}
 
-Combinando estos ejes se delimitan las grandes familias tecnológicas, que comparten un mismo esquema de fabricación y un perfil característico (@tbl-familias). Esta clasificación por familias es la que estructura el estudio comparado de las tecnologías.
+Combinando estos ejes se delimitan las grandes familias tecnológicas, que comparten un mismo esquema de fabricación y un perfil característico (@tbl-familias). Esta clasificación por familias es la que estructura el estudio comparado de las tecnologías. La @fig-lenoir muestra otra clasificación tecnológica, aplicada a los quesos franceses.
 
 | Familia | Coagulación | Humedad | Maduración característica |
 |:-------------------|--------------|---------|:------------------------|
