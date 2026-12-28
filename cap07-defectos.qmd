@@ -43,7 +43,7 @@ La refrigeración prolongada favorece la flora psicrótrofa, capaz de producir p
 
 Un desuerado irregular deja suero retenido en el interior de la cuajada, que se aprecia después en el queso como una zona de color y textura distintos (@fig-desuerado-irregular).
 
-![Queso tradicional (Gamonéu) con desuerado irregular: la cuajada retuvo suero en el interior, que aparece como una zona más amarilla y de textura distinta. Fotografía: Juan Riera.](imagenes/007/foto_gamoneu_desuerado_irregular.jpg){#fig-desuerado-irregular width=75%}
+![Queso tradicional (Gamonéu) con desuerado irregular: la cuajada retuvo suero en el interior, que aparece como una zona más amarilla y de textura distinta. [Fotografía: Juan Riera.]{.credito}](imagenes/007/foto_gamoneu_desuerado_irregular.jpg){#fig-desuerado-irregular width=75%}
 
 ## Defectos de maduración
 

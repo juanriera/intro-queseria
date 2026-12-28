@@ -15,9 +15,9 @@ El queso es el producto obtenido por coagulación de la leche y separación del 
 
 ## Clasificación y reglamentación
 
-Desde el punto de vista normativo, el queso se define como el producto, fresco o madurado, sólido o semisólido, obtenido por coagulación de la leche (entera, parcial o totalmente desnatada) y separación del lactosuero. La norma general del Codex Alimentarius para el queso establece el marco internacional, que las legislaciones nacionales y de la Unión Europea completan regulando las denominaciones, la composición mínima y los sistemas de protección de la calidad diferenciada, como las denominaciones de origen protegidas (DOP) y las indicaciones geográficas protegidas (IGP).
+Desde el punto de vista normativo, el queso se define como el producto, fresco o madurado, sólido o semisólido, obtenido por coagulación de la leche (entera, parcial o totalmente desnatada) y separación del [lactosuero]{.glos}. La norma general del Codex Alimentarius para el queso establece el marco internacional, que las legislaciones nacionales y de la Unión Europea completan regulando las denominaciones, la composición mínima y los sistemas de protección de la calidad diferenciada, como las denominaciones de origen protegidas (DOP) y las indicaciones geográficas protegidas (IGP).
 
-La propia norma del Codex establece dos clasificaciones normalizadas. La primera designa el queso según su **consistencia**, expresada mediante la humedad del queso desgrasado o HFD (sigla francesa de *humidité du fromage dégraissé*, habitual en la bibliografía técnica; en el Codex, HSMG, humedad sin materia grasa), definida como el peso de la humedad dividido por el peso del queso una vez descontada la grasa (@tbl-codex-consistencia). La segunda lo designa según el contenido de **grasa en el extracto seco** (GES) (@tbl-codex-grasa). Los intervalos de HFD se solapan de forma deliberada en la norma.
+La propia norma del Codex establece dos clasificaciones normalizadas. La primera designa el queso según su **consistencia**, expresada mediante la humedad del queso desgrasado o HFD (sigla francesa de *humidité du fromage dégraissé*, habitual en la bibliografía técnica; en el Codex, HSMG, humedad sin materia grasa), definida como el peso de la humedad dividido por el peso del queso una vez descontada la grasa (@tbl-codex-consistencia). La segunda lo designa según el contenido de **grasa en el extracto seco** ([GES]{.glos def="grasa sobre extracto seco"}) (@tbl-codex-grasa). Los intervalos de HFD se solapan de forma deliberada en la norma.
 
 | HFD (%) | Denominación |
 |---|---|
@@ -64,13 +64,13 @@ Combinando estos ejes se delimitan las grandes familias tecnológicas, que compa
 
 : Grandes familias tecnológicas de quesos. {#tbl-familias}
 
-![Clasificación de los quesos según Lenoir et al. [@lenoir1985], que muestra la diversidad de tecnologías queseras en Francia. Los asteriscos indican términos añadidos en la traducción del diagrama original francés para evitar confusiones tecnológicas al traducir pâte molle (literalmente «pasta blanda», pero que designa técnicamente una tecnología quesera sin prensado durante la elaboración). Fuente: adaptado de Almena-Aliste y Mietton [@almenaaliste2014].](imagenes/002/clasificacion-quesos-lenoir.png)
+![Clasificación de los quesos según Lenoir et al. [@lenoir1985], que muestra la diversidad de tecnologías queseras en Francia. Los asteriscos indican términos añadidos en la traducción del diagrama original francés para evitar confusiones tecnológicas al traducir pâte molle (literalmente «pasta blanda», pero que designa técnicamente una tecnología quesera sin prensado durante la elaboración). Fuente: adaptado de Almena-Aliste y Mietton [@almenaaliste2014].](imagenes/002/clasificacion-quesos-lenoir.png){#fig-lenoir .apaisada ancho="165mm"}
 
 ## Estandarización fisicoquímica y biológica de las leches
 
 Antes de la coagulación, la leche se ajusta para garantizar una fabricación regular y reproducible. La **estandarización fisicoquímica** persigue fijar la composición, sobre todo la relación materia grasa/proteína, mediante el desnatado parcial o la adición de nata, y en la industria también mediante la concentración de la proteína por técnicas de membrana. Puede completarse con el ajuste del calcio y del pH para restaurar la aptitud a la coagulación.
 
-La **estandarización biológica** actúa sobre la flora microbiana. Comprende los tratamientos térmicos (termización o pasteurización) que reducen la flora patógena y de alteración, las técnicas de higienización como la bactofugación y la microfiltración, y, sobre todo, la siembra con fermentos lácticos seleccionados, que impone una acidificación controlada frente a la flora nativa. El detalle de estas operaciones se aborda en el capítulo dedicado a la preparación de las leches de quesería (@sec-preparacion-leche).
+La **estandarización biológica** actúa sobre la flora microbiana. Comprende los tratamientos térmicos ([termización]{.glos} o pasteurización) que reducen la flora patógena y de alteración, las técnicas de higienización como la [bactofugación]{.glos} y la microfiltración, y, sobre todo, la [siembra]{.glos} con fermentos lácticos seleccionados, que impone una acidificación controlada frente a la flora nativa. El detalle de estas operaciones se aborda en el capítulo dedicado a la preparación de las leches de quesería (@sec-preparacion-leche).
 
 ## Coagulación
 
@@ -94,25 +94,25 @@ El desuerado separa el lactosuero del coágulo por sinéresis y fija la humedad,
 
 ### Factores de desuerado de los geles láctico y de cuajo
 
-El gel láctico, desmineralizado, apenas se contrae y se drena por gravedad; el gel de cuajo, mineralizado, exuda de forma activa y responde al corte, la agitación, el calentamiento y el prensado. Sobre este último se dispone, por tanto, de un amplio margen de control tecnológico.
+El gel láctico, desmineralizado, apenas se contrae y se drena por gravedad; el gel de cuajo, mineralizado, exuda de forma activa y responde al corte, la agitación, el calentamiento y el [prensado]{.glos}. Sobre este último se dispone, por tanto, de un amplio margen de control tecnológico.
 
 ### Balance de materia, rendimientos y tasas de recuperación
 
 El desuerado reparte los componentes de la leche entre la cuajada y el suero. La grasa y la caseína se concentran mayoritariamente en el queso, mientras que la lactosa, las sales solubles y las proteínas séricas pasan al suero. La eficiencia de este reparto se cuantifica mediante los coeficientes de recuperación de la materia grasa y de la materia proteica. La @fig-composicion muestra este reparto para 1 L de leche de vaca.
 
-![Composición del queso y del suero obtenidos a partir de 1 L de leche de vaca. La sal del queso (1,77 g) no procede de la leche: se añade en el salado. Elaboración propia.](imagenes/002/composicion_leche_queso_suero.svg){#fig-composicion width=90%}
+![Composición del queso y del suero obtenidos a partir de 1 L de leche de vaca. La sal del queso (1,77 g) no procede de la leche: se añade en el salado. Elaboración propia.](imagenes/002/composicion_leche_queso_suero.svg){#fig-composicion .ancha ancho="114mm" width=90%}
 
 ### Cinéticas de desuerado y de acidificación: diversidad quesera
 
-Durante el desuerado se desarrollan simultáneamente dos procesos: la pérdida de suero y la acidificación por las bacterias lácticas. La relación temporal entre ambos determina el grado de desmineralización de la cuajada y, con él, la textura del queso.
+Durante el desuerado se desarrollan simultáneamente dos procesos: la pérdida de suero y la acidificación por las bacterias lácticas. La relación temporal entre ambos determina el grado de [desmineralización]{.glos} de la cuajada y, con él, la textura del queso.
 
 ### Desacoplamiento de las cinéticas de desuerado y acidificación
 
-Actuando sobre la temperatura, el tratamiento del grano y la actividad de los fermentos, el quesero desacopla ambas cinéticas: puede desecar la cuajada antes de que se acidifique, obteniendo pastas mineralizadas y elásticas, o dejar que la acidez se adelante, obteniendo pastas desmineralizadas y frágiles. Este desacoplamiento es el principal recurso para generar la diversidad quesera.
+Actuando sobre la temperatura, el tratamiento del [grano]{.glos} y la actividad de los fermentos, el quesero desacopla ambas cinéticas: puede desecar la cuajada antes de que se acidifique, obteniendo pastas mineralizadas y elásticas, o dejar que la acidez se adelante, obteniendo pastas desmineralizadas y frágiles. Este desacoplamiento es el principal recurso para generar la diversidad quesera.
 
 La @fig-cuajadas muestra este desacoplamiento para los tres tipos de cuajada. El desplazamiento hacia la derecha indica desuerado y el descenso, acidificación; la letra M marca el moldeo. La **cuajada láctica** se acidifica antes de desuerarse, por lo que pierde el calcio con el suero y queda muy desmineralizada; es además una cuajada húmeda, con una HFD superior al 80 %. La **cuajada enzimática** sigue el orden contrario: pierde la mayor parte del suero en la cuba, sin apenas acidificarse, y cuando el pH desciende, ya en el molde, conserva la mayor parte de su calcio, con un pH final de 5,15 a 5,35 [@almenaaliste2014]. Las **cuajadas mixtas**, a las que corresponde la mayoría de las tecnologías, ocupan el espacio comprendido entre las dos líneas discontinuas: unas se aproximan al modelo láctico y otras, al enzimático. Cuanto más se adelanta el desuerado respecto a la acidificación, más mineralizada y elástica es la pasta; la @tbl-parametros-familias recoge los valores de pH y de calcio de cada familia.
 
-![Formación de las cuajadas láctica, mixtas y enzimática según el orden y la intensidad de la acidificación y del desuerado. Las líneas discontinuas delimitan las cuajadas mixtas. El eje de desuerado es cualitativo. Redibujada y traducida a partir de Almena-Aliste y Mietton [@almenaaliste2014, fig. 3].](imagenes/002/cuajadas_ph_desuerado.svg){#fig-cuajadas width=90%}
+![Formación de las cuajadas láctica, mixtas y enzimática según el orden y la intensidad de la acidificación y del desuerado. Las líneas discontinuas delimitan las cuajadas mixtas. El eje de desuerado es cualitativo. Redibujada y traducida a partir de Almena-Aliste y Mietton [@almenaaliste2014, fig. 3].](imagenes/002/cuajadas_ph_desuerado.svg){#fig-cuajadas .ancha ancho="141mm" width=90%}
 
 ## Maduración o afinado
 
@@ -126,7 +126,7 @@ Los agentes de la maduración actúan sobre cuatro sustratos principales: la lac
 
 #### Enzimas de la leche
 
-La plasmina y la lipasa nativa, presentes de forma natural en la leche, intervienen en la proteólisis y la lipólisis, con mayor peso en los quesos elaborados con leche cruda y en las pastas cocidas.
+La plasmina y la lipasa nativa, presentes de forma natural en la leche, intervienen en la [proteólisis]{.glos} y la lipólisis, con mayor peso en los quesos elaborados con leche cruda y en las pastas cocidas.
 
 #### Enzimas coagulantes
 
@@ -152,7 +152,7 @@ Proceden sobre todo de la calidad de la leche: presencia de inhibidores, leches 
 
 #### Defectos de textura e hinchazones
 
-Comprenden las pastas demasiado secas o *coulantes* y, sobre todo, las hinchazones por producción de gas: hinchazones precoces, debidas a flora contaminante como los coliformes, y hinchazones tardías o butíricas, provocadas por bacterias esporuladas del género *Clostridium*.
+Comprenden las pastas demasiado secas o *coulantes* y, sobre todo, las [hinchazones]{.glos def="hinchazón"} por producción de gas: hinchazones precoces, debidas a flora contaminante como los coliformes, y hinchazones tardías o butíricas, provocadas por bacterias esporuladas del género *Clostridium*.
 
 #### Defectos de aspecto
 
@@ -160,7 +160,7 @@ Incluyen el desarrollo de mohos indeseables, las alteraciones de la corteza y lo
 
 #### Defectos de sabor y aroma
 
-Los más frecuentes son el amargor, ligado a la acumulación de péptidos amargos durante una proteólisis mal conducida, y el enranciamiento, debido a una lipólisis excesiva.
+Los más frecuentes son el amargor, ligado a la acumulación de [péptidos]{.glos def="péptido"} amargos durante una proteólisis mal conducida, y el enranciamiento, debido a una lipólisis excesiva.
 
 ```{=typst}
 #v(3em)

@@ -16,11 +16,11 @@ Desuerar es sacar el suero de la cuajada. La pregunta clave es qué ocurre antes
 ```{=typst}
 #v(1em)
 ```
-El desuerado es la etapa en la que el coágulo cede el lactosuero y se transforma en una cuajada de humedad controlada. Es una fase determinante porque fija tres variables que condicionan toda la evolución posterior del queso durante la maduración: el contenido de agua, el grado de mineralización de la pasta y su pH. Una misma leche puede dar lugar a familias de queso muy distintas según cómo se conduzca esta operación, de modo que el desuerado es, junto con la coagulación, el punto de bifurcación tecnológica que define la diversidad quesera.
+El [desuerado]{.glos} es la etapa en la que el coágulo cede el lactosuero y se transforma en una cuajada de humedad controlada. Es una fase determinante porque fija tres variables que condicionan toda la evolución posterior del queso durante la maduración: el contenido de agua, el grado de mineralización de la pasta y su pH. Una misma leche puede dar lugar a familias de queso muy distintas según cómo se conduzca esta operación, de modo que el desuerado es, junto con la coagulación, el punto de bifurcación tecnológica que define la diversidad quesera.
 
 ## Mecanismo del desuerado
 
-El desuerado se produce por **sinéresis**: la red proteica del gel se contrae y expulsa la fase acuosa retenida en su interior. La contracción se debe a la reorganización de los enlaces entre proteínas, que aproxima las cadenas y reduce el volumen ocupado por la red. La intensidad y la velocidad del fenómeno dependen de la naturaleza del coágulo (es decir, del equilibrio entre enlaces proteicos y grado de mineralización) y se ven favorecidas por el aumento de temperatura, el descenso del pH, la agitación y la aplicación de presión.
+El desuerado se produce por [**sinéresis**]{.glos}: la red proteica del gel se contrae y expulsa la fase acuosa retenida en su interior. La contracción se debe a la reorganización de los enlaces entre proteínas, que aproxima las cadenas y reduce el volumen ocupado por la red. La intensidad y la velocidad del fenómeno dependen de la naturaleza del coágulo (es decir, del equilibrio entre enlaces proteicos y grado de mineralización) y se ven favorecidas por el aumento de temperatura, el descenso del pH, la agitación y la aplicación de presión.
 
 ### Coágulo ácido
 
@@ -56,9 +56,9 @@ Sobre el coágulo de cuajo, la conducción del desuerado descansa en tres operac
 
 El corte del gel, que se hace con liras (@fig-corte-lira), multiplica la superficie de exudación (@fig-corte-superficie). Cuanto más fino es el grano, mayor es la relación superficie/volumen y más intensa y rápida es la salida de suero: los granos finos conducen a pastas secas y los granos gruesos a pastas húmedas. Así, un queso de pasta blanda se corta en dados grandes, del tamaño de una nuez, mientras que una pasta prensada cocida se reduce a granos del tamaño de un grano de trigo o de maíz.
 
-![Superficie de desuerado y corte con liras. (a) Al dividir el lado del cubo por dos, el número de granos se multiplica por ocho y la superficie total se duplica. (b) Con dos liras, una de cuchillas verticales que se pasa dos veces (a lo largo y a lo ancho) y otra de cuchillas horizontales que se pasa una vez, se obtienen cubos; con tres cuchillas por lira, 64 cubos por cada cubo inicial, como en el panel (a). Elaboración propia.](imagenes/005/corte_cuajada_superficie.svg){#fig-corte-superficie width=100%}
+![Superficie de desuerado y corte con liras. (a) Al dividir el lado del cubo por dos, el número de granos se multiplica por ocho y la superficie total se duplica. (b) Con dos liras, una de cuchillas verticales que se pasa dos veces (a lo largo y a lo ancho) y otra de cuchillas horizontales que se pasa una vez, se obtienen cubos; con tres cuchillas por lira, 64 cubos por cada cubo inicial, como en el panel (a). Elaboración propia.](imagenes/005/corte_cuajada_superficie.svg){#fig-corte-superficie .ancha ancho="141mm" width=100%}
 
-El corte debe ser limpio y regular. Un corte brusco, o un gel demasiado blando, rompe la cuajada y libera **finos** (partículas pequeñas que se pierden con el suero y reducen el rendimiento) además de grasa. Tras el corte, la superficie de los granos tiende a formar una película menos permeable, por lo que la agitación posterior es necesaria para mantener activa la exudación. El tamaño de grano es, en cualquier caso, la primera palanca de control de la humedad final.
+El corte debe ser limpio y regular. Un corte brusco, o un gel demasiado blando, rompe la cuajada y libera [**finos**]{.glos} (partículas pequeñas que se pierden con el suero y reducen el rendimiento) además de grasa. Tras el corte, la superficie de los granos tiende a formar una película menos permeable, por lo que la agitación posterior es necesaria para mantener activa la exudación. El tamaño de grano es, en cualquier caso, la primera palanca de control de la humedad final.
 
 El tamaño uniforme del grano es clave para evitar variaciones en la concentración de lactosa, lo que podría generar irregularidades en la acidificación y afectar a la calidad del producto final. Si algunos granos son más grandes que otros, el contenido de suero varía, provocando diferencias en el desarrollo del sabor y la textura.
 
@@ -68,7 +68,7 @@ El tamaño uniforme del grano es clave para evitar variaciones en la concentraci
 
 ![](imagenes/005/agitacion_cuba_usda.jpg)
 
-A la izquierda, corte manual de la cuajada con una lira en una cuba abierta; detrás de la lira, el gel ya dividido en cubos. A la derecha, agitación manual: los cubos se mantienen en suspensión en el suero con una pala. Fotos: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.
+A la izquierda, corte manual de la cuajada con una lira en una cuba abierta; detrás de la lira, el gel ya dividido en cubos. A la derecha, agitación manual: los cubos se mantienen en suspensión en el suero con una pala. [Fotos: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.]{.credito}
 :::
 
 #### Agitación
@@ -95,7 +95,7 @@ En el molde (@fig-moldeo) continúa el desuerado por dos vías: la soldadura de 
 
 Debido a la fragilidad de la cuajada, en quesos como el Camembert o el Brie se emplea la técnica de moldeo *à la louche*, utilizando un cucharón para depositar con suavidad la cuajada en el molde. El extracto seco en estos quesos se alcanza mediante la pérdida gradual de suero provocada por el incremento de la acidez, una vez moldeados. Un manejo incorrecto en esta etapa será causa de defectos en la textura y la maduración.
 
-![Moldeo manual: los granos de cuajada se reparten con parte del suero en moldes cilíndricos perforados. Foto: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.](imagenes/005/moldeo_manual_usda.jpg){#fig-moldeo width=48%}
+![Moldeo manual: los granos de cuajada se reparten con parte del suero en moldes cilíndricos perforados. [Foto: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.]{.credito}](imagenes/005/moldeo_manual_usda.jpg){#fig-moldeo .margen width=48%}
 
 ### Acidificación
 
@@ -105,7 +105,7 @@ El contraste se aprecia bien en dos casos opuestos. En un queso láctico, la aci
 
 ### Salado
 
-En algunas tecnologías el salado interviene ya en esta fase, en forma de salado en grano antes del moldeado. La sal ejerce una presión osmótica que provoca una sinéresis adicional y contribuye a desecar la cuajada, además de iniciar el control de la actividad de agua. Es el caso del Cantal, en el que se mezcla sal seca con la cuajada troceada antes del moldeado.
+En algunas tecnologías el salado interviene ya en esta fase, en forma de salado en grano antes del [moldeado]{.glos}. La sal ejerce una presión osmótica que provoca una sinéresis adicional y contribuye a desecar la cuajada, además de iniciar el control de la actividad de agua. Es el caso del Cantal, en el que se mezcla sal seca con la cuajada troceada antes del moldeado.
 
 
 ## Características fisicoquímicas de las clases de queso tras el salado
@@ -118,7 +118,7 @@ Proceden de coágulos ácidos drenados por gravedad. Son muy desmineralizadas, d
 
 ### Cuajadas mixtas de dominante láctica
 
-La acidez predomina sobre la acción del cuajo. Conservan algo más de mineralización que las lácticas y presentan pastas blandas. Corresponden a numerosos quesos de coágulo mixto y desuerado espontáneo, entre ellos las pastas blandas de corteza florida, como el Camembert o el Brie.
+La acidez predomina sobre la acción del cuajo. Conservan algo más de mineralización que las lácticas y presentan pastas blandas. Corresponden a numerosos quesos de coágulo mixto y desuerado espontáneo, entre ellos las pastas blandas de [corteza florida]{.glos}, como el Camembert o el Brie.
 
 ### Cuajadas mixtas de predominio enzimático
 
@@ -143,7 +143,7 @@ Los valores de la @tbl-clases son orientativos y deben ajustarse a cada tecnolog
 
 ## Rendimiento quesero
 
-El **rendimiento quesero** relaciona la cantidad de queso obtenida con la leche transformada. Su expresión más inmediata es el rendimiento bruto en **litros de leche por kilogramo de queso** (L/kg), un indicador de uso corriente en la explotación por su sencillez de cálculo.
+El [**rendimiento quesero**]{.glos} relaciona la cantidad de queso obtenida con la leche transformada. Su expresión más inmediata es el rendimiento bruto en **litros de leche por kilogramo de queso** (L/kg), un indicador de uso corriente en la explotación por su sencillez de cálculo.
 
 Este indicador presenta, sin embargo, inconvenientes que limitan su valor técnico. Depende fuertemente de la humedad del queso (un queso más húmedo incorpora más agua y reduce los L/kg sin que la transformación sea más eficiente) y de la composición de la leche, ya que una leche más rica en grasa y proteína rinde más queso por litro. Por ello no permite comparar fabricaciones entre sí ni evaluar la eficiencia real de la transferencia de los componentes de la leche a la cuajada. Es, en definitiva, un dato de gestión más que un parámetro tecnológico.
 

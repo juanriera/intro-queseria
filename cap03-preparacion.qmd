@@ -33,13 +33,13 @@ El contenido en proteína de la leche determina el rendimiento y la firmeza del 
 
 : Técnicas de concentración y estandarización proteica según su umbral de corte. {#tbl-membranas}
 
-La **eliminación de agua por evaporación o por ósmosis inversa** concentra la leche en su conjunto, sin modificar las proporciones relativas de los solutos. La **nanofiltración** retiene la lactosa y las proteínas pero deja pasar parte de las sales monovalentes, de modo que concentra y desmineraliza parcialmente. La **ultrafiltración** retiene las proteínas (caseínas y séricas) y la grasa, dejando pasar el agua, la lactosa y las sales solubles: eleva la relación proteína/lactosa y es la base de las tecnologías de fabricación a partir de retentados, como el procedimiento MMV, aplicado industrialmente a la elaboración de quesos frescos y de Feta. El enriquecimiento puede lograrse también por adición de retentado de **microfiltración**, obtenido por concentración de la caseína nativa micelar, que la separa de las proteínas séricas.
+La **eliminación de agua por evaporación o por ósmosis inversa** concentra la leche en su conjunto, sin modificar las proporciones relativas de los solutos. La **nanofiltración** retiene la lactosa y las proteínas pero deja pasar parte de las sales monovalentes, de modo que concentra y desmineraliza parcialmente. La [**ultrafiltración**]{.glos} retiene las proteínas (caseínas y séricas) y la grasa, dejando pasar el agua, la lactosa y las sales solubles: eleva la relación proteína/lactosa y es la base de las tecnologías de fabricación a partir de [retentados]{.glos def="retentado"}, como el procedimiento MMV, aplicado industrialmente a la elaboración de quesos frescos y de Feta. El enriquecimiento puede lograrse también por adición de retentado de **microfiltración**, obtenido por concentración de la caseína nativa micelar, que la separa de las proteínas séricas.
 
 ### Estandarización en materia grasa de las leches
 
 #### Estandarización cuantitativa
 
-Consiste en ajustar el contenido graso de la leche al valor requerido por la fabricación, habitualmente definido por la relación materia grasa/proteína o por la materia grasa sobre extracto seco del queso. Se realiza por desnatado centrífugo parcial (menos frecuente es el desnatado total), seguido de la readición de la nata necesaria, lo que permite fijar con precisión el nivel de grasa. La nata puede proceder de compra externa, o del desnatado de leche de aprovisionamiento o compra, o del suero de fabricación. En centros de producción importantes y bien equipados, existen sistemas de estandarización en línea que realizan todo este proceso automáticamente en función de la consigna que se proporcione al sistema.
+Consiste en ajustar el contenido graso de la leche al valor requerido por la fabricación, habitualmente definido por la relación materia grasa/proteína o por la materia grasa sobre extracto seco del queso. Se realiza por desnatado centrífugo parcial (menos frecuente es el desnatado total), seguido de la readición de la nata necesaria, lo que permite fijar con precisión el nivel de grasa. La nata puede proceder de compra externa, o del desnatado de leche de aprovisionamiento o compra, o del suero de fabricación. En centros de producción importantes y bien equipados, existen sistemas de [estandarización]{.glos} en línea que realizan todo este proceso automáticamente en función de la consigna que se proporcione al sistema.
 
 #### Estandarización cualitativa
 
@@ -49,7 +49,7 @@ Actúa sobre el estado físico de la materia grasa más que sobre su cantidad. L
 
 #### Equilibrios salinos
 
-La aptitud de la leche a la coagulación depende del equilibrio del calcio y del fosfato entre la fase soluble y la fase coloidal, descrito en el capítulo dedicado a la leche (@sec-leche). La refrigeración desplaza este equilibrio hacia la fase soluble y reduce el calcio coloidal; los tratamientos térmicos lo desplazan en sentido contrario e insolubilizan parte del calcio soluble. En ambos casos disminuye la aptitud a la coagulación. Para restaurarla se recurre a la adición de cloruro cálcico en dosis reguladas, que refuerza la firmeza del gel y acorta el tiempo de coagulación.
+La aptitud de la leche a la coagulación depende del equilibrio del calcio y del fosfato entre la fase soluble y la fase coloidal, descrito en el capítulo dedicado a la leche (@sec-leche). La refrigeración desplaza este equilibrio hacia la fase soluble y reduce el calcio coloidal; los tratamientos térmicos lo desplazan en sentido contrario e insolubilizan parte del calcio soluble. En ambos casos disminuye la aptitud a la coagulación. Para restaurarla se recurre a la adición de cloruro cálcico en dosis reguladas, que refuerza la firmeza del gel y acorta el [tiempo de coagulación]{.glos}.
 
 #### pH de cuajado
 
@@ -71,7 +71,7 @@ Según el tratamiento térmico aplicado, se distinguen fabricaciones con leche c
 
 ### Bacterias lácticas
 
-Las bacterias lácticas son el agente central de la fabricación: acidifican el medio, contribuyen al aroma y participan en la textura. Se agrupan según su temperatura óptima de crecimiento (@tbl-bacterias). Según la vía metabólica se distinguen las homofermentativas, que producen casi exclusivamente ácido láctico, y las heterofermentativas, que generan además compuestos aromáticos y gas. La velocidad y la intensidad de la acidificación dependen del tipo de fermento y de la tecnología (@fig-acidificacion).
+Las bacterias lácticas son el agente central de la fabricación: acidifican el medio, contribuyen al aroma y participan en la textura. Se agrupan según su temperatura óptima de crecimiento (@tbl-bacterias). Según la vía metabólica se distinguen las homofermentativas, que producen casi exclusivamente ácido láctico, y las [heterofermentativas]{.glos}, que generan además compuestos aromáticos y gas. La velocidad y la intensidad de la acidificación dependen del tipo de fermento y de la tecnología (@fig-acidificacion).
 
 | Grupo | Especies representativas | Temperatura óptima | Función principal |
 |:---|---|---|---|
@@ -133,7 +133,7 @@ El ejemplo más conocido es el **suero fermentado** del Parmigiano Reggiano y de
 
 #### Cuba de fermentos
 
-En la fabricación semiindustrial, el fermento madre se propaga en una cuba dedicada a partir de un cultivo seleccionado, garantizando una cantidad y una actividad regulares para sembrar las cubas de fabricación. Exige rigor higiénico para evitar contaminaciones y ataques por bacteriófagos.
+En la fabricación semiindustrial, el fermento madre se propaga en una cuba dedicada a partir de un cultivo seleccionado, garantizando una cantidad y una actividad regulares para sembrar las cubas de fabricación. Exige rigor higiénico para evitar contaminaciones y ataques por [bacteriófagos]{.glos def="bacteriófago"}.
 
 #### Siembra directa
 

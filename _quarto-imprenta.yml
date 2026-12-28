@@ -8,14 +8,21 @@ format:
   typst:
     toc-depth: 2
     number-sections: true
+    font-paths: estilos/fuentes
+    filters:
+      - at: pre-ast
+        path: estilos/imprenta/margen.lua
+      - estilos/imprenta/definiciones.lua
+    # 170 mm: 17 interior + 100 texto + 5 calle + 36 columna + 12 exterior (el sangrado se suma aparte)
+    margin-geometry:
+      inner: { far: 17mm, width: 0mm, separation: 0mm }
+      outer: { far: 12mm, width: 36mm, separation: 5mm }
+      clearance: 8pt
     include-in-header:
       text: |
         #show heading.where(level: 3): set heading(numbering: none)
         #show heading.where(level: 4): set heading(numbering: none)
         #show heading.where(level: 5): set heading(numbering: none)
         #set bibliography(title: none)
-        #set par(spacing: 0.9em)
-        #show table.cell: set par(justify: false)
-        #show table.cell: set text(hyphenate: false)
     template-partials:
       - estilos/imprenta/typst-show.typ

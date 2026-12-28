@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="DejaVu Sans, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Arial, Helvetica, sans-serif">
 <defs><marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
-<rect width="1000" height="560" fill="white"/>
+<rect width="1000" height="640" fill="white"/>
 <g id="panel_a">
 <g id="a_micela1">
 <line x1="165.0" y1="139.2" x2="173.9" y2="139.0" stroke="#2f6aa3" stroke-width="1.6" stroke-linecap="round"/>
@@ -378,27 +378,9 @@
 <line x1="300" y1="195" x2="365" y2="195" stroke="#333" stroke-width="2.5" marker-end="url(#flecha)"/>
 <line x1="630" y1="195" x2="695" y2="195" stroke="#333" stroke-width="2.5" marker-end="url(#flecha)"/>
 </g>
-<g id="rotulos" font-size="15" text-anchor="middle" fill="#222">
-<text x="20" y="40" font-weight="bold" font-size="20" text-anchor="start">a</text>
-<text x="170" y="355" font-weight="bold">Micelas con la capa de κ-caseína</text><text x="170" y="375" font-weight="bold">intacta, atacadas por la quimosina</text>
-<text x="170" y="400" font-size="13" font-style="italic" fill="#444">La κ-caseína de la superficie forma una</text>
-<text x="170" y="418" font-size="13" font-style="italic" fill="#444">capa pilosa hidrófila que mantiene las</text>
-<text x="170" y="436" font-size="13" font-style="italic" fill="#444">micelas separadas (repulsión estérica</text>
-<text x="170" y="454" font-size="13" font-style="italic" fill="#444">y electrostática).</text>
-<text x="350" y="40" font-weight="bold" font-size="20" text-anchor="start">b</text>
-<text x="500" y="355" font-weight="bold">Micelas despojadas de κ-caseína;</text><text x="500" y="375" font-weight="bold">el CMP pasa a la fase acuosa</text>
-<text x="500" y="400" font-size="13" font-style="italic" fill="#444">La quimosina hidroliza de forma específica</text>
-<text x="500" y="418" font-size="13" font-style="italic" fill="#444">el enlace Phe105–Met106: la para-κ-caseína</text>
-<text x="500" y="436" font-size="13" font-style="italic" fill="#444">queda en la micela y el CMP, soluble,</text>
-<text x="500" y="454" font-size="13" font-style="italic" fill="#444">pasa al suero.</text>
-<text x="680" y="40" font-weight="bold" font-size="20" text-anchor="start">c</text>
-<text x="830" y="355" font-weight="bold">Micelas de paracaseína</text><text x="830" y="375" font-weight="bold">en agregación</text>
-<text x="830" y="400" font-size="13" font-style="italic" fill="#444">Sin la capa pilosa, las micelas pierden</text>
-<text x="830" y="418" font-size="13" font-style="italic" fill="#444">su estabilidad y se agregan con ayuda</text>
-<text x="830" y="436" font-size="13" font-style="italic" fill="#444">del calcio hasta formar el gel.</text>
-</g>
-<g id="leyenda" font-size="14" fill="#222">
+<g id="rotulos" font-size="18" text-anchor="middle" fill="#222"><text x="20" y="40" font-weight="bold" font-size="23" text-anchor="start">a</text><text x="350" y="40" font-weight="bold" font-size="23" text-anchor="start">b</text><text x="680" y="40" font-weight="bold" font-size="23" text-anchor="start">c</text><text x="170" y="358" font-weight="bold">Micelas con la capa</text><text x="170" y="380" font-weight="bold">de κ-caseína intacta,</text><text x="170" y="402" font-weight="bold">atacadas por la quimosina</text><text x="170" y="430" font-size="17.5" font-style="italic" fill="#444">La κ-caseína de la superficie</text><text x="170" y="452" font-size="17.5" font-style="italic" fill="#444">forma una capa pilosa hidrófila</text><text x="170" y="474" font-size="17.5" font-style="italic" fill="#444">que mantiene las micelas</text><text x="170" y="496" font-size="17.5" font-style="italic" fill="#444">separadas (repulsión estérica</text><text x="170" y="518" font-size="17.5" font-style="italic" fill="#444">y electrostática).</text><text x="500" y="358" font-weight="bold">Micelas despojadas</text><text x="500" y="380" font-weight="bold">de κ-caseína; el CMP pasa</text><text x="500" y="402" font-weight="bold">a la fase acuosa</text><text x="500" y="430" font-size="17.5" font-style="italic" fill="#444">La quimosina hidroliza de forma</text><text x="500" y="452" font-size="17.5" font-style="italic" fill="#444">específica el enlace Phe105–Met106:</text><text x="500" y="474" font-size="17.5" font-style="italic" fill="#444">la para-κ-caseína queda en la</text><text x="500" y="496" font-size="17.5" font-style="italic" fill="#444">micela y el CMP, soluble,</text><text x="500" y="518" font-size="17.5" font-style="italic" fill="#444">pasa al suero.</text><text x="830" y="358" font-weight="bold">Micelas de paracaseína</text><text x="830" y="380" font-weight="bold">en agregación</text><text x="830" y="430" font-size="17.5" font-style="italic" fill="#444">Sin la capa pilosa, las micelas</text><text x="830" y="452" font-size="17.5" font-style="italic" fill="#444">pierden su estabilidad y se</text><text x="830" y="474" font-size="17.5" font-style="italic" fill="#444">agregan con ayuda del calcio</text><text x="830" y="496" font-size="17.5" font-style="italic" fill="#444">hasta formar el gel.</text></g>
+<g id="leyenda" transform="translate(0 62)" font-size="17.5" fill="#222">
 <circle cx="40" cy="495" r="13" fill="#f4ead3" stroke="#8a6d3b" stroke-width="2"/><text x="62" y="500">micela de caseína</text><circle cx="270" cy="495" r="13" fill="#f0c987" stroke="#8a6d3b" stroke-width="2"/><text x="292" y="500">micela de paracaseína</text>
-<line x1="34" y1="535" x2="46" y2="535" stroke="#2f6aa3" stroke-width="1.6"/><line x1="34" y1="529" x2="46" y2="529" stroke="#2f6aa3" stroke-width="1.6"/><line x1="34" y1="541" x2="46" y2="541" stroke="#2f6aa3" stroke-width="1.6"/><text x="62" y="540">caseinomacropéptido (CMP), extremo C-terminal de la κ-caseína: capa pilosa en la micela; libre tras el corte Phe105–Met106</text>
+<line x1="34" y1="535" x2="46" y2="535" stroke="#2f6aa3" stroke-width="1.6"/><line x1="34" y1="529" x2="46" y2="529" stroke="#2f6aa3" stroke-width="1.6"/><line x1="34" y1="541" x2="46" y2="541" stroke="#2f6aa3" stroke-width="1.6"/><text x="62" y="540">caseinomacropéptido (CMP), extremo C-terminal de la κ-caseína:</text><text x="62" y="562">capa pilosa en la micela; libre tras el corte Phe105–Met106</text>
 <line x1="500" y1="495" x2="515" y2="495" stroke="#c0392b" stroke-width="2"/><circle cx="521" cy="495" r="6.5" fill="white" stroke="#c0392b" stroke-width="2"/><circle cx="521" cy="495" r="2.3" fill="#c0392b"/><text x="536" y="500">quimosina</text>
 </g></svg>

@@ -39,13 +39,13 @@ El descenso progresivo del pH, provocado por las bacterias lácticas o por adici
 
 #### Influencia de los parámetros de coagulación sobre las características de los geles
 
-La firmeza y la textura del gel ácido dependen de varios parámetros. La velocidad de acidificación condiciona la regularidad de la red: una acidificación lenta y homogénea da geles más ordenados. La temperatura de coagulación influye en la firmeza y en la sinéresis posterior. El tratamiento térmico previo de la leche tiene un efecto notable: la desnaturalización de las proteínas séricas, que entonces se incorporan a la red, aumenta la firmeza del gel y su capacidad de retención de agua, un efecto aprovechado en los productos de coágulo ácido. Por último, la concentración proteica de partida determina la densidad de la red.
+La firmeza y la textura del gel ácido dependen de varios parámetros. La velocidad de acidificación condiciona la regularidad de la red: una acidificación lenta y homogénea da geles más ordenados. La temperatura de coagulación influye en la firmeza y en la sinéresis posterior. El tratamiento térmico previo de la leche tiene un efecto notable: la [desnaturalización]{.glos} de las proteínas séricas, que entonces se incorporan a la red, aumenta la firmeza del gel y su capacidad de retención de agua, un efecto aprovechado en los productos de coágulo ácido. Por último, la concentración proteica de partida determina la densidad de la red.
 
 ### Coagulación enzimática
 
 #### Enzimas coagulantes
 
-Las enzimas coagulantes hidrolizan de forma específica la κ-caseína. Se distinguen varios orígenes (@tbl-coagulantes). El cuajo animal, extraído del abomaso de rumiantes lactantes, contiene quimosina y pepsina. Los coagulantes microbianos proceden de hongos y aportan proteasas de sustitución. La quimosina obtenida por fermentación, producida por microorganismos recombinantes, ofrece una enzima pura y de actividad constante. Los coagulantes vegetales, como los extractos de flor de cardo (*Cynara cardunculus*), se emplean tradicionalmente en quesos de oveja de la península ibérica (como la Torta del Casar, el Queso de La Serena o el portugués Serra da Estrela) a los que confieren una proteólisis intensa y un ligero amargor característicos.
+Las enzimas coagulantes hidrolizan de forma específica la κ-caseína. Se distinguen varios orígenes (@tbl-coagulantes). El cuajo animal, extraído del abomaso de rumiantes lactantes, contiene quimosina y pepsina. Los coagulantes microbianos proceden de [hongos]{.glos def="hongo"} y aportan proteasas de sustitución. La quimosina obtenida por fermentación, producida por microorganismos recombinantes, ofrece una enzima pura y de actividad constante. Los coagulantes vegetales, como los extractos de flor de cardo (*Cynara cardunculus*), se emplean tradicionalmente en quesos de oveja de la península ibérica (como la Torta del Casar, el Queso de La Serena o el portugués Serra da Estrela) a los que confieren una proteólisis intensa y un ligero amargor característicos.
 
 | Tipo | Origen | Composición o ejemplo |
 |:---|:---|:---|
@@ -60,7 +60,7 @@ Las enzimas coagulantes hidrolizan de forma específica la κ-caseína. Se disti
 
 La coagulación por cuajo se describe en dos fases (@fig-quimosina). En la **fase enzimática o primaria**, la enzima hidroliza específicamente el enlace Phe105–Met106 de la κ-caseína, liberando el caseinomacropéptido a la fase acuosa y dejando la para-κ-caseína unida a la micela. Al eliminarse la capa estabilizadora, la micela queda desprotegida. En la **fase de agregación o secundaria**, las micelas desestabilizadas se unen entre sí en presencia de calcio y forman la red del gel. La agregación no comienza de forma apreciable hasta que se ha hidrolizado una fracción elevada de la κ-caseína, por lo que ambas fases se solapan parcialmente en el tiempo.
 
-![Representación esquemática de la coagulación enzimática de la leche: (a) micelas de caseína con la capa de κ-caseína intacta, atacadas por la quimosina; (b) micelas despojadas de κ-caseína, con el caseinomacropéptido liberado a la fase acuosa; (c) micelas de paracaseína en agregación. Adaptado de Fox et al. [@Fox2017, fig. 7.6a–c].](imagenes/004/quimosina_micelas.svg){#fig-quimosina width=100%}
+![Representación esquemática de la coagulación enzimática de la leche: (a) micelas de caseína con la capa de κ-caseína intacta, atacadas por la quimosina; (b) micelas despojadas de κ-caseína, con el caseinomacropéptido liberado a la fase acuosa; (c) micelas de paracaseína en agregación. Adaptado de Fox et al. [@Fox2017, fig. 7.6a–c].](imagenes/004/quimosina_micelas.svg){#fig-quimosina .ancha ancho="141mm" width=100%}
 
 #### Factores de la coagulación por cuajo
 
@@ -68,7 +68,7 @@ La coagulación enzimática está gobernada por varios factores; la reacción se
 
 ### Termogelificación
 
-La termogelificación es la formación de un gel por acción del calor, debida a la desnaturalización y agregación de las proteínas séricas. A diferencia de las caseínas, las proteínas del suero gelifican al calentarse, propiedad que se aprovecha en la elaboración de determinados productos a partir del lactosuero o de leches con alta proporción de proteínas séricas.
+La [termogelificación]{.glos} es la formación de un gel por acción del calor, debida a la desnaturalización y agregación de las proteínas séricas. A diferencia de las caseínas, las proteínas del suero gelifican al calentarse, propiedad que se aprovecha en la elaboración de determinados productos a partir del lactosuero o de leches con alta proporción de proteínas séricas.
 
 ## Seguimiento de la coagulación
 
@@ -104,13 +104,13 @@ En la práctica, la evolución de la firmeza del gel puede registrarse con un la
 
 Es el método tradicional: el quesero observa el aspecto y la consistencia del gel, y aprecia el punto de corte mediante pruebas manuales sobre la superficie de la cuajada (@fig-gel-cuajo). Depende de la experiencia y no aporta una medida objetiva.
 
-![Gel de cuajo en la prueba de corte con el dedo: el gel se abre con bordes netos. Foto: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.](imagenes/004/prueba_corte_usda.jpg){#fig-gel-cuajo width=75%}
+![Gel de cuajo en la prueba de corte con el dedo: el gel se abre con bordes netos. [Foto: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.]{.credito}](imagenes/004/prueba_corte_usda.jpg){#fig-gel-cuajo .margen width=75%}
 
 ### Métodos físicos
 
 Los **métodos reológicos** miden la firmeza del gel y el tiempo de coagulación a partir de su respuesta mecánica, y constituyen la referencia de laboratorio.
 
-![Lactodinamógrafo. (a) Principio de medida: mientras la leche es líquida el péndulo apenas se desplaza; cuando gelifica, el gel lo arrastra con la oscilación del bloque. (b) Trazados con el tiempo en el eje vertical, hacia abajo. En el trazado A se indican los parámetros: \* adición del cuajo; *r*, tiempo de coagulación; *k*~20~, tiempo desde el inicio de la gelificación hasta una anchura del trazo de 20 mm; *a*~t~, anchura del trazo a un tiempo fijo desde la adición del cuajo. El trazado B corresponde a una leche de coagulación lenta. Esquema cualitativo, sin escala. Elaboración propia.](imagenes/004/lactodinamografo.svg){#fig-lactodinamografo width="100%"}
+![Lactodinamógrafo. (a) Principio de medida: mientras la leche es líquida el péndulo apenas se desplaza; cuando gelifica, el gel lo arrastra con la oscilación del bloque. (b) Trazados con el tiempo en el eje vertical, hacia abajo. En el trazado A se indican los parámetros: \* adición del cuajo; *r*, tiempo de coagulación; *k*~20~, tiempo desde el inicio de la gelificación hasta una anchura del trazo de 20 mm; *a*~t~, anchura del trazo a un tiempo fijo desde la adición del cuajo. El trazado B corresponde a una leche de coagulación lenta. Esquema cualitativo, sin escala. Elaboración propia.](imagenes/004/lactodinamografo.svg){#fig-lactodinamografo .ancha ancho="141mm" lugar="bottom" width="100%"}
 
  Los **métodos de recuento de partículas** siguen la agregación progresiva de las micelas. El **método ultrasónico** registra la variación de la velocidad y la atenuación de los ultrasonidos al formarse la red. Los **métodos ópticos**, basados en la turbidez o la reflexión de la luz, permiten un seguimiento en línea mediante sensores instalados en la cuba.
 

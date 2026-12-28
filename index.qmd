@@ -6,7 +6,7 @@ Juan Riera\
 
 ## Licencia
 
-Esta obra se distribuye bajo licencia Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0), salvo las figuras en cuyo pie se indica otra licencia.
+Esta obra se distribuye bajo licencia Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0), salvo las imágenes para las que se indica otra licencia en su pie o en los créditos de las imágenes.
 
 Eres libre de compartir y adaptar el contenido de esta obra siempre que:
 

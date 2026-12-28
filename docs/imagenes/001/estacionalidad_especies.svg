@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Arial, Helvetica, sans-serif">
 <style>
-.h{font-size:22px;font-weight:bold;fill:#222} .k{font-size:15px;fill:#333} .kv{font-size:15px;fill:#888} .ax2{font-size:16px;fill:#333} .axv2{font-size:15px;fill:#888} .l{font-size:17px;fill:#222}
+.h{font-size:26px;font-weight:bold;fill:#222} .k{font-size:21px;fill:#333} .kv{font-size:21px;fill:#888} .ax2{font-size:21px;fill:#333} .axv2{font-size:21px;fill:#888} .l{font-size:21.5px;fill:#222}
 .ax{stroke:#444;stroke-width:1.5} .axv{stroke:#bbb;stroke-width:1} .gr{stroke:#e5e5e5;stroke-width:1} .bar{fill:#dfe6ee}
 .mg{stroke:#d4a017;stroke-width:3;fill:none} .mgd{fill:#d4a017} .mgb{fill:#f7eed5;stroke:none}
 .pr{stroke:#2B4BA0;stroke-width:3;fill:none} .prd{fill:#2B4BA0} .prb{fill:#dfe4f1;stroke:none}
@@ -40,18 +40,18 @@
 <text x="508.0" y="125.0" class="kv" text-anchor="start">6</text>
 <text x="508.0" y="55.0" class="kv" text-anchor="start">8</text>
 <line x1="80" y1="330" x2="500" y2="330" class="ax"/><line x1="80" y1="50" x2="80" y2="330" class="ax"/><line x1="500" y1="50" x2="500" y2="330" class="axv"/>
-<text x="97.5" y="352.0" class="k" text-anchor="middle">E</text>
-<text x="132.5" y="352.0" class="k" text-anchor="middle">F</text>
-<text x="167.5" y="352.0" class="k" text-anchor="middle">M</text>
-<text x="202.5" y="352.0" class="k" text-anchor="middle">A</text>
-<text x="237.5" y="352.0" class="k" text-anchor="middle">M</text>
-<text x="272.5" y="352.0" class="k" text-anchor="middle">J</text>
-<text x="307.5" y="352.0" class="k" text-anchor="middle">J</text>
-<text x="342.5" y="352.0" class="k" text-anchor="middle">A</text>
-<text x="377.5" y="352.0" class="k" text-anchor="middle">S</text>
-<text x="412.5" y="352.0" class="k" text-anchor="middle">O</text>
-<text x="447.5" y="352.0" class="k" text-anchor="middle">N</text>
-<text x="482.5" y="352.0" class="k" text-anchor="middle">D</text>
+<text x="97.5" y="356.0" class="k" text-anchor="middle">E</text>
+<text x="132.5" y="356.0" class="k" text-anchor="middle">F</text>
+<text x="167.5" y="356.0" class="k" text-anchor="middle">M</text>
+<text x="202.5" y="356.0" class="k" text-anchor="middle">A</text>
+<text x="237.5" y="356.0" class="k" text-anchor="middle">M</text>
+<text x="272.5" y="356.0" class="k" text-anchor="middle">J</text>
+<text x="307.5" y="356.0" class="k" text-anchor="middle">J</text>
+<text x="342.5" y="356.0" class="k" text-anchor="middle">A</text>
+<text x="377.5" y="356.0" class="k" text-anchor="middle">S</text>
+<text x="412.5" y="356.0" class="k" text-anchor="middle">O</text>
+<text x="447.5" y="356.0" class="k" text-anchor="middle">N</text>
+<text x="482.5" y="356.0" class="k" text-anchor="middle">D</text>
 <text x="22.0" y="190.0" class="ax2" text-anchor="middle" transform="rotate(-90 22 190)">Contenido (%)</text>
 <text x="558.0" y="190.0" class="axv2" text-anchor="middle" transform="rotate(-90 558 190)">Leche recibida (millones de L/mes)</text>
 <polygon class="mgb" points="97.5,112.0 132.5,111.9 167.5,121.1 202.5,147.8 237.5,159.5 272.5,166.7 307.5,164.9 342.5,168.5 377.5,136.3 412.5,102.6 447.5,102.5 482.5,123.4 482.5,167.8 447.5,173.0 412.5,193.7 377.5,212.2 342.5,235.5 307.5,250.8 272.5,253.9 237.5,254.2 202.5,229.5 167.5,212.7 132.5,193.9 97.5,176.5"/>
@@ -109,18 +109,18 @@
 <text x="1108.0" y="125.0" class="kv" text-anchor="start">1,2</text>
 <text x="1108.0" y="55.0" class="kv" text-anchor="start">1,6</text>
 <line x1="680" y1="330" x2="1100" y2="330" class="ax"/><line x1="680" y1="50" x2="680" y2="330" class="ax"/><line x1="1100" y1="50" x2="1100" y2="330" class="axv"/>
-<text x="697.5" y="352.0" class="k" text-anchor="middle">E</text>
-<text x="732.5" y="352.0" class="k" text-anchor="middle">F</text>
-<text x="767.5" y="352.0" class="k" text-anchor="middle">M</text>
-<text x="802.5" y="352.0" class="k" text-anchor="middle">A</text>
-<text x="837.5" y="352.0" class="k" text-anchor="middle">M</text>
-<text x="872.5" y="352.0" class="k" text-anchor="middle">J</text>
-<text x="907.5" y="352.0" class="k" text-anchor="middle">J</text>
-<text x="942.5" y="352.0" class="k" text-anchor="middle">A</text>
-<text x="977.5" y="352.0" class="k" text-anchor="middle">S</text>
-<text x="1012.5" y="352.0" class="k" text-anchor="middle">O</text>
-<text x="1047.5" y="352.0" class="k" text-anchor="middle">N</text>
-<text x="1082.5" y="352.0" class="k" text-anchor="middle">D</text>
+<text x="697.5" y="356.0" class="k" text-anchor="middle">E</text>
+<text x="732.5" y="356.0" class="k" text-anchor="middle">F</text>
+<text x="767.5" y="356.0" class="k" text-anchor="middle">M</text>
+<text x="802.5" y="356.0" class="k" text-anchor="middle">A</text>
+<text x="837.5" y="356.0" class="k" text-anchor="middle">M</text>
+<text x="872.5" y="356.0" class="k" text-anchor="middle">J</text>
+<text x="907.5" y="356.0" class="k" text-anchor="middle">J</text>
+<text x="942.5" y="356.0" class="k" text-anchor="middle">A</text>
+<text x="977.5" y="356.0" class="k" text-anchor="middle">S</text>
+<text x="1012.5" y="356.0" class="k" text-anchor="middle">O</text>
+<text x="1047.5" y="356.0" class="k" text-anchor="middle">N</text>
+<text x="1082.5" y="356.0" class="k" text-anchor="middle">D</text>
 <text x="622.0" y="190.0" class="ax2" text-anchor="middle" transform="rotate(-90 622 190)">Contenido (%)</text>
 <text x="1158.0" y="190.0" class="axv2" text-anchor="middle" transform="rotate(-90 1158 190)">Leche recibida (millones de L/mes)</text>
 <polygon class="mgb" points="697.5,98.0 732.5,124.9 767.5,142.3 802.5,158.6 837.5,149.6 872.5,146.6 907.5,137.7 942.5,133.3 977.5,111.0 1012.5,92.7 1047.5,79.1 1082.5,73.9 1082.5,165.0 1047.5,139.3 1012.5,133.4 977.5,153.2 942.5,174.6 907.5,189.3 872.5,197.7 837.5,194.2 802.5,195.9 767.5,199.1 732.5,177.7 697.5,172.5"/>

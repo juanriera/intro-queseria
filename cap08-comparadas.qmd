@@ -19,7 +19,7 @@ Las grandes familias de quesos resultan de combinar de forma distinta las operac
 | Familia | Coagulación | Tratamiento del grano | Moldeado / prensado | Maduración |
 |:---|:---|:---|:---|:---|
 | Frescos | ácida | mínimo | drenaje por gravedad | ausente o corta |
-| Pasta blanda | mixta | corte grueso, sin cocción | autodesuerado, sin prensar | flora de superficie |
+| Pasta blanda | mixta | corte grueso, sin cocción | auto­desuerado, sin prensar | flora de superficie |
 | Pasta azul | enzimática o mixta | corte medio | poco prensado, picado | moho interno |
 | Prensada no cocida | mixta de predominio enzimático | corte medio | prensado | media-larga |
 | Prensada cocida | enzimática (cuajo) | corte fino, cocción | prensado fuerte | larga |
@@ -124,13 +124,13 @@ ggplot(familias, aes(humedad, pH)) +
 
 La @tbl-parametros-familias reúne los parámetros tecnológicos característicos de cada familia, desde la coagulación hasta el desmoldeo, y la composición del queso resultante.
 
-::: {#tbl-parametros-familias}
+::: {#tbl-parametros-familias .apaisada ancho="168mm"}
 ::: {.content-visible when-format="html"}
 ![](imagenes/008/tabla-tecnologias-queso-horizontal.svg){width=100% fig-alt="Tabla de parámetros tecnológicos de las pastas frescas enzimáticas y fermentadas, blandas, prensadas no cocidas, prensadas cocidas y duras."}
 :::
 
 ::: {.content-visible unless-format="html"}
-![](imagenes/008/tabla-tecnologias-queso.svg){width=100%}
+![](imagenes/008/tabla-tecnologias-queso.svg){width=100% src-apaisada="imagenes/008/tabla-tecnologias-queso-horizontal.svg"}
 :::
 
 Parámetros tecnológicos y composición de las grandes familias de quesos.
@@ -172,7 +172,7 @@ El dominio del desacoplamiento entre desuerado y acidificación permite crear es
 
 ## Un ejemplo completo: el queso Ossau-Iraty
 
-![Queso DOP Ossau-Iraty. Imagen reproducida de la página web de la [DOP Ossau-Iraty](https://www.ossau-iraty.fr/)](imagenes/008/packshot-tomes.webp){width=65% fig-alt="Dos quesos Ossau-Iraty enteros, uno de ellos abierto, y una cuña."}
+![Queso DOP Ossau-Iraty. [Imagen reproducida de la página web de la [DOP Ossau-Iraty](https://www.ossau-iraty.fr/)]{.credito}](imagenes/008/packshot-tomes.webp){#fig-ossau-queso width=65% fig-alt="Dos quesos Ossau-Iraty enteros, uno de ellos abierto, y una cuña."}
 
 El Ossau-Iraty es un queso de oveja de pasta prensada del Bearne y del País Vasco francés, con denominación de origen protegida (DOP). Como todos los quesos con DOP, tiene un pliego de condiciones, el documento que establece cómo debe elaborarse. El sindicato que gestiona la denominación lo resume en un diagrama de flujo (@fig-ossau-iraty), que permite repasar en un queso real las etapas estudiadas en los capítulos anteriores:
 
@@ -181,7 +181,7 @@ El Ossau-Iraty es un queso de oveja de pasta prensada del Bearne y del País Vas
 - **Algunas etapas son facultativas.** Una es el deslactosado, que sustituye una parte del suero por agua: elimina lactosa y limita así la acidificación posterior.
 - **No todas las queserías trabajan igual.** El tratamiento térmico y el deslactosado solo se admiten en la industria; el tamizado con ortigas, en la granja; y el queso de puerto, elaborado en los pastos de montaña, tiene sus propias condiciones.
 
-![Elaboración del Ossau-Iraty y condiciones de cada etapa. Traducido y redibujado a partir del diagrama del Syndicat AOP Ossau-Iraty, de febrero de 2018 [@ossauiraty2018].](imagenes/008/diagrama_ossau_iraty.svg){#fig-ossau-iraty width=96% fig-alt="Diagrama de flujo con las etapas de elaboración del Ossau-Iraty, desde la leche cruda de oveja hasta el etiquetado, y las condiciones que debe cumplir cada una."}
+![Elaboración del Ossau-Iraty y condiciones de cada etapa. Traducido y redibujado a partir del diagrama del Syndicat AOP Ossau-Iraty, de febrero de 2018 [@ossauiraty2018].](imagenes/008/diagrama_ossau_iraty.svg){#fig-ossau-iraty .pagina ancho="126mm" width=96% fig-alt="Diagrama de flujo con las etapas de elaboración del Ossau-Iraty, desde la leche cruda de oveja hasta el etiquetado, y las condiciones que debe cumplir cada una."}
 
 ```{=typst}
 #v(3em)

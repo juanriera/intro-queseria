@@ -14,7 +14,7 @@
 #v(3em)
 ```
 
-El término **cata** proviene del verbo **catar**, que significa probar o examinar algo con atención, especialmente en el contexto de alimentos y bebidas. Su origen se encuentra en el latín *captare*, que significa *captar* o *percibir*. Con el tiempo, la palabra evolucionó en español para referirse a la degustación meticulosa de productos como el vino y el queso, donde se analizan sus características sensoriales, como el aroma, el sabor y la textura. Conocer la tecnología de un queso ayuda a interpretarlo: las diferencias en los procesos de obtención están detrás de sus características y, en algunos casos, de sus defectos.
+El término [**cata**]{.glos} proviene del verbo **catar**, que significa probar o examinar algo con atención, especialmente en el contexto de alimentos y bebidas. Su origen se encuentra en el latín *captare*, que significa *captar* o *percibir*. Con el tiempo, la palabra evolucionó en español para referirse a la degustación meticulosa de productos como el vino y el queso, donde se analizan sus características sensoriales, como el aroma, el sabor y la textura. Conocer la tecnología de un queso ayuda a interpretarlo: las diferencias en los procesos de obtención están detrás de sus características y, en algunos casos, de sus defectos.
 
 ## Cata y degustación
 
@@ -33,7 +33,7 @@ En resumen, la cata es más analítica y profesional, mientras que la degustaci�
 
 **Olfato.** La intensidad de los olores depende de la volatilidad de las moléculas odoríferas, que aumenta con la temperatura. Las moléculas aromáticas llegan al epitelio olfativo, ubicado en la cavidad nasal, por dos vías: directamente al inhalarlas o de manera **retronasal**, cuando el alimento en la boca libera aromas que ascienden hacia la nariz (@fig-vias-olfativas). La adaptación olfativa hace que, con el tiempo, dejemos de percibir ciertos olores con la misma intensidad.
 
-![Las dos vías del olfato. Por la vía ortonasal, las moléculas aromáticas entran por la nariz al inspirar; por la retronasal, las que libera el queso en la boca suben por la nasofaringe al espirar. Esquema simplificado. Elaboración propia.](imagenes/009/vias_olfativas.svg){#fig-vias-olfativas width=80%}
+![Las dos vías del olfato. Por la vía ortonasal, las moléculas aromáticas entran por la nariz al inspirar; por la retronasal, las que libera el queso en la boca suben por la nasofaringe al espirar. Esquema simplificado. Elaboración propia.](imagenes/009/vias_olfativas.svg){#fig-vias-olfativas .ancha ancho="115mm" lugar="bottom" width=80%}
 
 **Gusto.** Se percibe en las papilas gustativas, que están principalmente en la lengua, pero también en el paladar y la garganta. Se basa en cinco sensaciones básicas: dulce, salado, ácido, amargo y **umami**. Esta última la producen sobre todo los compuestos de glutamato, presentes de forma natural en alimentos como el queso añejo.
 
@@ -73,7 +73,7 @@ Para facilitar la interpretación de los diferentes aromas por los catadores, se
 
 Es necesario definir una rueda de sabores particular para cada grupo tecnológico, o incluso para cada queso; muchos de ellos pueden coincidir entre familias, y otros serán específicos de un queso concreto. De la misma manera, el hecho de que aparezcan determinados sabores y aromas puede ser una referencia sensorial de un tipo de queso, mientras que otros pueden excluir a un queso de una categoría, como una DOP, y algunos pueden ser rasgos de identidad de un elaborador. El olor a amoniaco, por ejemplo, aparece en el Camembert muy maduro al final de su vida útil, como consecuencia de una fuerte proteólisis.
 
-![Ejemplo de rueda de aromas, con las familias y los ejemplos de la @tbl-aromas. Elaboración propia a partir de la rueda de los quesos de pasta dura y semidura de Agroscope [@agroscope2020].](imagenes/009/rueda_aromas.svg){#fig-rueda-aromas width=80%}
+![Ejemplo de rueda de aromas, con las familias y los ejemplos de la @tbl-aromas. Elaboración propia a partir de la rueda de los quesos de pasta dura y semidura de Agroscope [@agroscope2020].](imagenes/009/rueda_aromas.svg){#fig-rueda-aromas .ancha ancho="103mm" width=80%}
 
 ## La realización de la cata
 
@@ -106,7 +106,7 @@ Imaginemos que participamos en un jurado para elegir el mejor queso en un festiv
 
 Si son **quesos de autor**, no sujetos a ningún pliego de condiciones, los productos responden a lo que sus fabricantes han decidido presentar. Por lo tanto, el papel del jurado será decidir si el producto gusta o no gusta, y podrá añadir las razones en forma de comentarios. La forma más sencilla de hacerlo es ordenar los quesos por preferencia, asignando un 1 al preferido, y sumar las puntuaciones de todos los catadores: el valor más bajo corresponde al queso ganador. El método establece una clasificación simple, sin ninguna conclusión respecto a la magnitud de las diferencias. En sentido estricto, esto no es una cata analítica, sino una prueba de preferencia.
 
-Si son **quesos sujetos a un pliego de condiciones**, como los de una DOP, deberían tener un **perfil sensorial** perfectamente definido, con los intervalos de validez que haya decidido el consejo regulador. En este caso, la tarea del jurado tiene dos partes: verificar que el producto está dentro de las especificaciones y, una vez verificado, emitir un juicio sobre su aceptabilidad. No tendría sentido, por ejemplo, puntuar con un 10 un Emmental que no tenga los ojos característicos de la fermentación propiónica, tanto en número como en tamaño y posición. Al contrario, un Gruyère con grandes ojos nunca podrá ser bien puntuado, aunque su sabor y textura sean excelentes.
+Si son **quesos sujetos a un pliego de condiciones**, como los de una DOP, deberían tener un [**perfil sensorial**]{.glos} perfectamente definido, con los intervalos de validez que haya decidido el consejo regulador. En este caso, la tarea del jurado tiene dos partes: verificar que el producto está dentro de las especificaciones y, una vez verificado, emitir un juicio sobre su aceptabilidad. No tendría sentido, por ejemplo, puntuar con un 10 un Emmental que no tenga los ojos característicos de la fermentación propiónica, tanto en número como en tamaño y posición. Al contrario, un Gruyère con grandes ojos nunca podrá ser bien puntuado, aunque su sabor y textura sean excelentes.
 
 Los dos casos corresponden a preguntas distintas, y cada pregunta requiere un tipo de prueba:
 

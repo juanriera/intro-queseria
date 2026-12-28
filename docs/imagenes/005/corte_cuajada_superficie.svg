@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
-<rect width="1600" height="1100" fill="white"/>
-<text x="40" y="48" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="start" font-weight="bold" fill="#222" >(a) Al reducir el lado a la mitad, la superficie de desuerado se duplica</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1130" viewBox="0 0 1600 1130">
+<rect width="1600" height="1130" fill="white"/>
+<text x="40" y="48" font-family="Arial, Helvetica, sans-serif" font-size="31" text-anchor="start" font-weight="bold" fill="#222" >(a) Al reducir el lado a la mitad, la superficie de desuerado se duplica</text>
 <polygon points="90.0,242.0 182.0,150.0 412.0,150.0 320.0,242.0" fill="#FBF5E8" stroke="#2E3F5C" stroke-width="1.6" stroke-linejoin="round"/>
 <polygon points="320.0,242.0 412.0,150.0 412.0,380.0 320.0,472.0" fill="#E6D6B4" stroke="#2E3F5C" stroke-width="1.6" stroke-linejoin="round"/>
 <polygon points="90.0,242.0 320.0,242.0 320.0,472.0 90.0,472.0" fill="#F4EAD5" stroke="#2E3F5C" stroke-width="1.6" stroke-linejoin="round"/>
-<text x="251.0" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" font-weight="normal" fill="#222" >1 cubo de 1 cm</text>
-<text x="251.0" y="560.0" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" font-weight="bold" fill="#B8860B" >Superficie: 6 cm²</text>
+<text x="251.0" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="28.5" text-anchor="middle" font-weight="normal" fill="#222" >1 cubo de 1 cm</text>
+<text x="251.0" y="562.0" font-family="Arial, Helvetica, sans-serif" font-size="28.5" text-anchor="middle" font-weight="bold" fill="#B8860B" >Superficie: 6 cm²</text>
 <polygon points="647.6,313.4 692.0,269.0 803.0,269.0 758.6,313.4" fill="#FBF5E8" stroke="#2E3F5C" stroke-width="1.5" stroke-linejoin="round"/>
 <polygon points="758.6,313.4 803.0,269.0 803.0,380.0 758.6,424.4" fill="#E6D6B4" stroke="#2E3F5C" stroke-width="1.5" stroke-linejoin="round"/>
 <polygon points="647.6,313.4 758.6,313.4 758.6,424.4 647.6,424.4" fill="#F4EAD5" stroke="#2E3F5C" stroke-width="1.5" stroke-linejoin="round"/>
@@ -30,8 +30,8 @@
 <polygon points="719.0,242.0 763.4,197.6 874.4,197.6 830.0,242.0" fill="#FBF5E8" stroke="#2E3F5C" stroke-width="1.5" stroke-linejoin="round"/>
 <polygon points="830.0,242.0 874.4,197.6 874.4,308.6 830.0,353.0" fill="#E6D6B4" stroke="#2E3F5C" stroke-width="1.5" stroke-linejoin="round"/>
 <polygon points="719.0,242.0 830.0,242.0 830.0,353.0 719.0,353.0" fill="#F4EAD5" stroke="#2E3F5C" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="761.0" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" font-weight="normal" fill="#222" >8 cubos de 0,5 cm</text>
-<text x="761.0" y="560.0" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" font-weight="bold" fill="#B8860B" >Superficie: 12 cm²</text>
+<text x="761.0" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="28.5" text-anchor="middle" font-weight="normal" fill="#222" >8 cubos de 0,5 cm</text>
+<text x="761.0" y="562.0" font-family="Arial, Helvetica, sans-serif" font-size="28.5" text-anchor="middle" font-weight="bold" fill="#B8860B" >Superficie: 12 cm²</text>
 <polygon points="1180.8,348.2 1202.0,327.0 1255.0,327.0 1233.8,348.2" fill="#FBF5E8" stroke="#2E3F5C" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon points="1233.8,348.2 1255.0,327.0 1255.0,380.0 1233.8,401.2" fill="#E6D6B4" stroke="#2E3F5C" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon points="1180.8,348.2 1233.8,348.2 1233.8,401.2 1180.8,401.2" fill="#F4EAD5" stroke="#2E3F5C" stroke-width="1.2" stroke-linejoin="round"/>
@@ -224,31 +224,31 @@
 <polygon points="1287.0,242.0 1308.2,220.8 1361.2,220.8 1340.0,242.0" fill="#FBF5E8" stroke="#2E3F5C" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon points="1340.0,242.0 1361.2,220.8 1361.2,273.8 1340.0,295.0" fill="#E6D6B4" stroke="#2E3F5C" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon points="1287.0,242.0 1340.0,242.0 1340.0,295.0 1287.0,295.0" fill="#F4EAD5" stroke="#2E3F5C" stroke-width="1.2" stroke-linejoin="round"/>
-<text x="1271.0" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" font-weight="normal" fill="#222" >64 cubos de 0,25 cm</text>
-<text x="1271.0" y="560.0" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" font-weight="bold" fill="#B8860B" >Superficie: 24 cm²</text>
+<text x="1271.0" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="28.5" text-anchor="middle" font-weight="normal" fill="#222" >64 cubos de 0,25 cm</text>
+<text x="1271.0" y="562.0" font-family="Arial, Helvetica, sans-serif" font-size="28.5" text-anchor="middle" font-weight="bold" fill="#B8860B" >Superficie: 24 cm²</text>
 <line x1="440" y1="357.0" x2="496" y2="357.0" stroke="#B8860B" stroke-width="6"/>
 <polygon points="510,357.0 490,344.0 490,370.0" fill="#B8860B"/>
 <line x1="950" y1="357.0" x2="1006" y2="357.0" stroke="#B8860B" stroke-width="6"/>
 <polygon points="1020,357.0 1000,344.0 1000,370.0" fill="#B8860B"/>
-<text x="800.0" y="602.0" font-family="Arial, Helvetica, sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#555" font-style="italic">Volumen constante (1 cm³): superficie total = 6 / lado. El recorrido del suero se reduce también a la mitad.</text>
+<text x="800.0" y="606.0" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#555" font-style="italic">Volumen constante (1 cm³): superficie total = 6 / lado. El recorrido del suero se reduce también a la mitad.</text>
 <line x1="40" y1="635" x2="1560" y2="635" stroke="#BBB" stroke-width="1.5" stroke-dasharray="6 6"/>
-<text x="40" y="690" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="start" font-weight="bold" fill="#222" >(b) Corte con liras: tres pasadas con dos liras</text>
+<text x="40" y="692" font-family="Arial, Helvetica, sans-serif" font-size="31" text-anchor="start" font-weight="bold" fill="#222" >(b) Corte con liras: tres pasadas con dos liras</text>
 <line x1="165.0" y1="810" x2="165.0" y2="740" stroke="#2E3F5C" stroke-width="5" stroke-linecap="round"/>
 <rect x="110.0" y="724" width="110" height="18" rx="9" fill="#FBF5E8" stroke="#2E3F5C" stroke-width="2"/>
 <rect x="90" y="810" width="150" height="190" fill="none" stroke="#2E3F5C" stroke-width="4"/>
 <line x1="127.5" y1="810" x2="127.5" y2="1000" stroke="#B8860B" stroke-width="3"/>
 <line x1="165.0" y1="810" x2="165.0" y2="1000" stroke="#B8860B" stroke-width="3"/>
 <line x1="202.5" y1="810" x2="202.5" y2="1000" stroke="#B8860B" stroke-width="3"/>
-<text x="165" y="1040" font-family="Arial, Helvetica, sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#222" >Lira de cuchillas</text>
-<text x="165" y="1066" font-family="Arial, Helvetica, sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#222" >verticales</text>
+<text x="165" y="1042" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#222" >Lira de</text><text x="165" y="1073" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#222" >cuchillas</text><text x="165" y="1104" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#222" >verticales</text>
+
 <line x1="405.0" y1="810" x2="405.0" y2="740" stroke="#2E3F5C" stroke-width="5" stroke-linecap="round"/>
 <rect x="350.0" y="724" width="110" height="18" rx="9" fill="#FBF5E8" stroke="#2E3F5C" stroke-width="2"/>
 <rect x="330" y="810" width="150" height="190" fill="none" stroke="#2E3F5C" stroke-width="4"/>
 <line x1="330" y1="857.5" x2="480" y2="857.5" stroke="#B8860B" stroke-width="3"/>
 <line x1="330" y1="905.0" x2="480" y2="905.0" stroke="#B8860B" stroke-width="3"/>
 <line x1="330" y1="952.5" x2="480" y2="952.5" stroke="#B8860B" stroke-width="3"/>
-<text x="405" y="1040" font-family="Arial, Helvetica, sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#222" >Lira de cuchillas</text>
-<text x="405" y="1066" font-family="Arial, Helvetica, sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#222" >horizontales</text>
+<text x="405" y="1042" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#222" >Lira de</text><text x="405" y="1073" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#222" >cuchillas</text><text x="405" y="1104" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#222" >horizontales</text>
+
 <polygon points="650.0,840.0 718.0,772.0 888.0,772.0 820.0,840.0" fill="#FBF5E8" stroke="#2E3F5C" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="820.0,840.0 888.0,772.0 888.0,942.0 820.0,1010.0" fill="#E6D6B4" stroke="#2E3F5C" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="650.0,840.0 820.0,840.0 820.0,1010.0 650.0,1010.0" fill="#F4EAD5" stroke="#2E3F5C" stroke-width="2" stroke-linejoin="round"/>
@@ -258,8 +258,8 @@
 <line x1="735.0" y1="840.0" x2="803.0" y2="772.0" stroke="#B8860B" stroke-width="2.6"/>
 <line x1="777.5" y1="840.0" x2="777.5" y2="1010.0" stroke="#B8860B" stroke-width="2.6"/>
 <line x1="777.5" y1="840.0" x2="845.5" y2="772.0" stroke="#B8860B" stroke-width="2.6"/>
-<text x="770" y="1050" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#222" >1.ª pasada</text>
-<text x="770" y="1078" font-family="Arial, Helvetica, sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#222" >lira vertical, a lo largo</text>
+<text x="770" y="1050" font-family="Arial, Helvetica, sans-serif" font-size="28.5" text-anchor="middle" font-weight="bold" fill="#222" >1.ª pasada</text>
+<text x="770" y="1082" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#222" >lira vertical,</text><text x="770" y="1113" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#222" >a lo largo</text>
 <line x1="900" y1="920" x2="936" y2="920" stroke="#B8860B" stroke-width="6"/>
 <polygon points="950,920 930,907 930,933" fill="#B8860B"/>
 <polygon points="960.0,840.0 1028.0,772.0 1198.0,772.0 1130.0,840.0" fill="#FBF5E8" stroke="#2E3F5C" stroke-width="2" stroke-linejoin="round"/>
@@ -277,8 +277,8 @@
 <line x1="1087.5" y1="840.0" x2="1155.5" y2="772.0" stroke="#B8860B" stroke-width="2.6"/>
 <line x1="1011.0" y1="789.0" x2="1181.0" y2="789.0" stroke="#B8860B" stroke-width="2.6"/>
 <line x1="1181.0" y1="789.0" x2="1181.0" y2="959.0" stroke="#B8860B" stroke-width="2.6"/>
-<text x="1080" y="1050" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#222" >2.ª pasada</text>
-<text x="1080" y="1078" font-family="Arial, Helvetica, sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#222" >lira vertical, a lo ancho</text>
+<text x="1080" y="1050" font-family="Arial, Helvetica, sans-serif" font-size="28.5" text-anchor="middle" font-weight="bold" fill="#222" >2.ª pasada</text>
+<text x="1080" y="1082" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#222" >lira vertical,</text><text x="1080" y="1113" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#222" >a lo ancho</text>
 <line x1="1210" y1="920" x2="1246" y2="920" stroke="#B8860B" stroke-width="6"/>
 <polygon points="1260,920 1240,907 1240,933" fill="#B8860B"/>
 <polygon points="1270.0,840.0 1338.0,772.0 1508.0,772.0 1440.0,840.0" fill="#FBF5E8" stroke="#2E3F5C" stroke-width="2" stroke-linejoin="round"/>
@@ -302,6 +302,6 @@
 <line x1="1491.0" y1="789.0" x2="1491.0" y2="959.0" stroke="#B8860B" stroke-width="2.6"/>
 <line x1="1270.0" y1="967.5" x2="1440.0" y2="967.5" stroke="#B8860B" stroke-width="2.6"/>
 <line x1="1440.0" y1="967.5" x2="1508.0" y2="899.5" stroke="#B8860B" stroke-width="2.6"/>
-<text x="1390" y="1050" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#222" >3.ª pasada</text>
-<text x="1390" y="1078" font-family="Arial, Helvetica, sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#222" >lira horizontal</text>
+<text x="1390" y="1050" font-family="Arial, Helvetica, sans-serif" font-size="28.5" text-anchor="middle" font-weight="bold" fill="#222" >3.ª pasada</text>
+<text x="1390" y="1082" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="normal" fill="#222" >lira horizontal</text>
 </svg>
