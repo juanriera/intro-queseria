@@ -13,7 +13,7 @@ razas <- tribble(
   "Normanda", 6500, 4.35, 3.50, "normanda.png", "derecha",
   "Jersey", 5250, 5.50, 4.00, "jersey.png", "derecha",
   "Parda alpina (Suiza)", 7000, 4.10, 3.45, "parda-alpina.png", "derecha",
-  "Parda alpina\n(Asturias)", 1800, 3.70, 3.50, "parda-alpina.png", "derecha",
+  "Parda alpina\n(Asturias)", 1800, 3.70, 3.50, "parda-alpina.png", "arriba",
   "Frisona", 10000, 3.80, 3.20, "frisona.png", "arriba",
   "Abondance", 5500, 4.00, 3.45, "abondance.png", "izquierda",
   "Tarine", 6000, 4.10, 3.45, "tarine.png", "izquierda",
@@ -24,9 +24,11 @@ razas <- tribble(
     mgmp = mg / mp,
     msu = mg + mp,
     diametro = 1.35 * sqrt(msu / max(msu)),   # en cm; superficie proporcional a la MSU
-    # la parda (Asturias) se desplaza para que no tape a la casina; una línea la une a su punto
-    x_img = if_else(str_detect(raza, "Asturias"), produccion + 900, produccion),
-    y_img = if_else(str_detect(raza, "Asturias"), mgmp + 0.045, mgmp),
+        # la casina y la parda (Asturias) comparten una posición intermedia, ligeramente solapadas
+    x_img = case_when(str_detect(raza, "Asturias") ~ 1915,
+                      str_detect(raza, "montaña") ~ 1235,
+                      .default = produccion),
+    y_img = if_else(str_detect(raza, "Asturias|montaña"), 1.054, mgmp),
     etiqueta = paste0(raza, "\nMSU ", format(msu, nsmall = 2, decimal.mark = ",", trim = TRUE), " %")
   )
 
@@ -53,9 +55,6 @@ medallon_raza <- function(x_img, y_img, imagen, diametro, etiqueta, lado, ...) {
 
 g <- ggplot(razas, aes(produccion, mgmp)) +
   pmap(razas, medallon_raza) +
-  geom_segment(aes(xend = produccion + 0.62 * (x_img - produccion), yend = mgmp + 0.62 * (y_img - mgmp)), data = filter(razas, x_img != produccion),
-               colour = "#5B4636", linewidth = 0.6) +
-  geom_point(data = filter(razas, x_img != produccion), colour = "#5B4636", size = 2.6) +
   scale_x_continuous(limits = c(700, 10600), breaks = seq(2000, 10000, 2000),
                      labels = scales::label_number(big.mark = ".", decimal.mark = ",")) +
   scale_y_continuous(limits = c(1.00, 1.40), breaks = seq(1.00, 1.40, 0.05),
